@@ -24,5 +24,480 @@ const OPPORTUNITIES = {
   "arts & design",
   "leadership & youth"
  ],
- "items": []
+ "items": [
+  {
+   "title": "VBC Summer School 2027 in Austria (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/vbc-summer-school-2027-in-austria/",
+   "posted": "2026-11-24",
+   "category": "exchange-programs",
+   "name": "VBC Summer School 2027 in Austria",
+   "organiser": null,
+   "country": null,
+   "type": "summer school",
+   "fields": [
+    "AI & computer science",
+    "neuroscience",
+    "biology & life sciences",
+    "medicine & health"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "HZDR Summer Student Program 2027 in Germany (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/hzdr-summer-student-program-2027/",
+   "posted": "2026-11-15",
+   "category": "exchange-programs",
+   "name": "HZDR Summer Student Program 2027 in Germany",
+   "organiser": null,
+   "country": null,
+   "type": "exchange",
+   "fields": [
+    "AI & computer science",
+    "biology & life sciences",
+    "medicine & health",
+    "physics"
+   ],
+   "levels": [
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "Summer Programs in Europe in 2027 (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/summer-programs-in-europe-in-2027/",
+   "posted": "2026-11-14",
+   "category": "exchange-programs",
+   "name": "Summer Programs in Europe in 2027",
+   "organiser": null,
+   "country": null,
+   "type": "summer school",
+   "fields": [
+    "AI & computer science",
+    "biology & life sciences",
+    "medicine & health",
+    "languages & culture"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-08-27",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "CERN OPENLAB Summer Program 2027 in Switzerland (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/cern-openlab-summer-program-2027/",
+   "posted": "2026-11-11",
+   "category": "exchange-programs",
+   "name": "CERN OPENLAB Summer Program 2027 in Switzerland",
+   "organiser": null,
+   "country": null,
+   "type": "exchange",
+   "fields": [
+    "AI & computer science",
+    "medicine & health",
+    "education"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "CERN Summer Student Program 2027 in Switzerland (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/cern-summer-student-program-2027/",
+   "posted": "2026-11-10",
+   "category": "exchange-programs",
+   "name": "CERN Summer Student Program 2027 in Switzerland",
+   "organiser": null,
+   "country": null,
+   "type": "exchange",
+   "fields": [
+    "AI & computer science",
+    "medicine & health",
+    "physics",
+    "engineering"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "UNIL Summer Program 2027 in Switzerland (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/unil-summer-program-2027/",
+   "posted": "2026-11-08",
+   "category": "exchange-programs",
+   "name": "UNIL Summer Program 2027 in Switzerland",
+   "organiser": null,
+   "country": null,
+   "type": "exchange",
+   "fields": [
+    "AI & computer science",
+    "biology & life sciences",
+    "medicine & health",
+    "environment & sustainability"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-08-27",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "OIST Internship in Japan (Fully Funded) (Fall 2027)",
+   "source_url": "https://opportunitiescorners.com/oist-internship-in-japan-fall-2027/",
+   "posted": "2026-11-15",
+   "category": "internships",
+   "name": "OIST Internship in Japan () (Fall 2027)",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "neuroscience",
+    "biology & life sciences",
+    "medicine & health"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-10-01",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "University of Tokyo Summer Internship 2027 in Japan (UTSIP Kashiwa)",
+   "source_url": "https://opportunitiescorners.com/university-of-tokyo-summer-internship-2027/",
+   "posted": "2026-11-13",
+   "category": "internships",
+   "name": "University of Tokyo Summer Internship 2027 in Japan (UTSIP Kashiwa)",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "biology & life sciences",
+    "medicine & health",
+    "physics"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-08-06",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "RC Trust Internship 2027 in Germany (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/rc-trust-internship-2027/",
+   "posted": "2026-11-13",
+   "category": "internships",
+   "name": "RC Trust Internship 2027 in Germany",
+   "organiser": null,
+   "country": null,
+   "type": "internship",
+   "fields": [
+    "AI & computer science",
+    "data science & statistics",
+    "psychology & cognitive science",
+    "environment & sustainability"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "UTRIP Summer Internship 2027 in Japan (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/utrip-summer-internship-2027-in-japan/",
+   "posted": "2026-11-12",
+   "category": "internships",
+   "name": "UTRIP Summer Internship 2027 in Japan",
+   "organiser": null,
+   "country": null,
+   "type": "internship",
+   "fields": [
+    "AI & computer science",
+    "engineering",
+    "humanities",
+    "languages & culture"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-08-03",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "Tsinghua Amgen Internship 2027 in China (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/tsinghua-amgen-internship-2027-in-china/",
+   "posted": "2026-11-11",
+   "category": "internships",
+   "name": "Tsinghua Amgen Internship 2027 in China",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "languages & culture",
+    "arts & design"
+   ],
+   "levels": [
+    "any"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "RIKEN CBS Summer Program 2027 in Japan (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/riken-cbs-summer-program-2027/",
+   "posted": "2026-11-09",
+   "category": "internships",
+   "name": "RIKEN CBS Summer Program 2027 in Japan",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "neuroscience",
+    "languages & culture"
+   ],
+   "levels": [
+    "any"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "Rockefeller University USA Summer Fellowship 2027 (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/rockefeller-university-usa-summer-fellowship-2027/",
+   "posted": "2026-11-10",
+   "category": "fellowships",
+   "name": "Rockefeller University USA Summer Fellowship 2027",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "neuroscience",
+    "biology & life sciences",
+    "physics"
+   ],
+   "levels": [
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-08-13",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "Asia Foundation Development Fellows Program 2027 (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/asia-foundation-development-fellows-program-2027/",
+   "posted": "2026-11-07",
+   "category": "fellowships",
+   "name": "Asia Foundation Development Fellows Program 2027",
+   "organiser": null,
+   "country": null,
+   "type": "fellowship",
+   "fields": [
+    "AI & computer science",
+    "medicine & health",
+    "leadership & youth"
+   ],
+   "levels": [
+    "any"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2026-12-01",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "MCW Young Leaders Fellowship 2027 in USA (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/mcw-young-leaders-fellowship-2027/",
+   "posted": "2026-11-05",
+   "category": "fellowships",
+   "name": "MCW Young Leaders Fellowship 2027 in USA",
+   "organiser": null,
+   "country": null,
+   "type": "fellowship",
+   "fields": [
+    "AI & computer science",
+    "medicine & health",
+    "education",
+    "arts & design"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "Purdue University Summer Fellowship 2027 in USA (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/purdue-university-summer-fellowship-2027/",
+   "posted": "2026-11-03",
+   "category": "fellowships",
+   "name": "Purdue University Summer Fellowship 2027 in USA",
+   "organiser": null,
+   "country": null,
+   "type": "camp",
+   "fields": [
+    "AI & computer science",
+    "leadership & youth"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-07-30",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "GovAI Summer Fellowship 2027 in London (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/govai-summer-fellowship-2027-in-london/",
+   "posted": "2026-11-01",
+   "category": "fellowships",
+   "name": "GovAI Summer Fellowship 2027 in London",
+   "organiser": null,
+   "country": null,
+   "type": "fellowship",
+   "fields": [
+    "AI & computer science",
+    "business & economics",
+    "law",
+    "politics & policy"
+   ],
+   "levels": [
+    "any"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": null,
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  },
+  {
+   "title": "FASPE Fellowship 2027 in Berlin and Poland (Fully Funded)",
+   "source_url": "https://opportunitiescorners.com/faspe-fellowship-2027/",
+   "posted": "2026-10-30",
+   "category": "fellowships",
+   "name": "FASPE Fellowship 2027 in Berlin and Poland",
+   "organiser": null,
+   "country": null,
+   "type": "fellowship",
+   "fields": [
+    "AI & computer science",
+    "medicine & health",
+    "business & economics",
+    "law"
+   ],
+   "levels": [
+    "any"
+   ],
+   "funding": "fully funded",
+   "covers": [],
+   "programme_dates": null,
+   "deadline": "2027-01-03",
+   "eligibility": null,
+   "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+   "official_url": null
+  }
+ ]
 };

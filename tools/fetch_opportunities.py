@@ -22,9 +22,10 @@ Re-running only reads posts it hasn't seen before (cached in tools/.cache/opport
 import argparse
 import hashlib
 import json
+import os
 import re
 import time
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -148,11 +149,119 @@ def ask_json(client, text: str, links: list[str]) -> dict:
     return json.loads(raw)
 
 
+def clean_listing_name(title: str) -> str:
+    title = re.sub(r"\s*\((?:fully|partially)?\s*funded\)\s*$", "", title, flags=re.I)
+    title = re.sub(r"\b(?:fully|partially)\s+funded\b", "", title, flags=re.I)
+    return re.sub(r"\s+", " ", title).strip(" :-")
+
+
+def infer_no_ai_facts(title: str, text: str, category: str) -> dict:
+    combined = f"{title}\n{text}".lower()
+
+    funding = "unknown"
+    if "fully funded" in combined:
+        funding = "fully funded"
+    elif "partially funded" in combined:
+        funding = "partially funded"
+    elif "self-funded" in combined or "self funded" in combined:
+        funding = "self-funded"
+
+    level_terms = []
+    if re.search(r"\bbachelor\b", combined):
+        level_terms.append("bachelor")
+    if re.search(r"\bmaster\b|\bmasters\b|\bgraduate\b", combined):
+        level_terms.append("master")
+    if re.search(r"\bphd\b|\bdoctoral\b", combined):
+        level_terms.append("phd")
+    if not level_terms:
+        level_terms = ["any"]
+
+    field_matches = []
+    keyword_fields = {
+        "AI & computer science": ("artificial intelligence", " ai ", "computer science", "machine learning"),
+        "data science & statistics": ("data science", "statistics", "big data"),
+        "psychology & cognitive science": ("psychology", "cognitive science"),
+        "neuroscience": ("neuroscience",),
+        "biology & life sciences": ("biology", "life science"),
+        "medicine & health": ("medicine", "health", "medical"),
+        "physics": ("physics",),
+        "chemistry": ("chemistry",),
+        "engineering": ("engineering",),
+        "mathematics": ("mathematics", " maths "),
+        "environment & sustainability": ("environment", "climate", "sustainability"),
+        "business & economics": ("business", "economics", "finance"),
+        "entrepreneurship": ("entrepreneurship", "start-up", "startup"),
+        "law": ("law", "legal"),
+        "politics & policy": ("politics", "public policy"),
+        "social sciences": ("social science", "sociology"),
+        "humanities": ("humanities", "history", "literature"),
+        "languages & culture": ("language", "culture"),
+        "education": ("education", "teaching"),
+        "arts & design": ("arts", "design"),
+        "leadership & youth": ("leadership", "youth"),
+    }
+    for field, keywords in keyword_fields.items():
+        if any(keyword.strip() in combined for keyword in keywords):
+            field_matches.append(field)
+        if len(field_matches) == 4:
+            break
+
+    deadline = None
+    deadline_patterns = [
+        r"\b(20\d{2})[-/](\d{1,2})[-/](\d{1,2})\b",
+        r"\b((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2})\b",
+    ]
+    for pattern in deadline_patterns:
+        match = re.search(pattern, text, re.I)
+        if match:
+            if len(match.groups()) == 3:
+                deadline = f"{match.group(1)}-{int(match.group(2)):02d}-{int(match.group(3)):02d}"
+            else:
+                try:
+                    deadline = datetime.strptime(match.group(1), "%B %d, %Y").date().isoformat()
+                except ValueError:
+                    try:
+                        deadline = datetime.strptime(match.group(1), "%B %d %Y").date().isoformat()
+                    except ValueError:
+                        pass
+            break
+
+    types = {
+        "exchange-programs": "exchange",
+        "internships": "internship",
+        "fellowships": "fellowship",
+    }
+    type_name = types.get(category, "other")
+    if "summer school" in combined:
+        type_name = "summer school"
+    elif "winter school" in combined:
+        type_name = "winter school"
+    elif "camp" in combined:
+        type_name = "camp"
+
+    return {
+        "name": clean_listing_name(title),
+        "organiser": None,
+        "country": None,
+        "type": type_name,
+        "fields": field_matches,
+        "levels": level_terms,
+        "funding": funding,
+        "covers": [],
+        "programme_dates": None,
+        "deadline": deadline,
+        "eligibility": None,
+        "summary": "Details are available on the original listing. Open the listing and official site before applying.",
+        "official_url": None,
+    }
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--categories", nargs="+", default=DEFAULT_CATEGORIES)
     parser.add_argument("--pages", type=int, default=3, help="listing pages per category (newest first)")
     parser.add_argument("--list-only", action="store_true", help="only list posts, no AI calls")
+    parser.add_argument("--no-ai", action="store_true", help="scrape and store only conservative keyless facts")
     args = parser.parse_args()
 
     print("Listing posts…")
@@ -168,22 +277,36 @@ def main():
             print(f"- {p['posted'] or '?':>18}  {p['title']}")
         return
 
-    import anthropic
-    client = anthropic.Anthropic()
+    api_key = os.getenv("ANTHROPIC_API_KEY")
+    no_ai = args.no_ai or not api_key
+    client = None
+
+    if no_ai:
+        print("No Anthropic key selected. Using keyless mode; limited facts only.\n")
+    else:
+        import anthropic
+        try:
+            client = anthropic.Anthropic(api_key=api_key)
+        except Exception as e:
+            raise SystemExit(f"Could not configure the Anthropic client: {e}")
     CACHE.mkdir(parents=True, exist_ok=True)
 
     items = []
     for i, p in enumerate(posts, 1):
-        cache = CACHE / (hashlib.sha1(p["source_url"].encode()).hexdigest()[:16] + ".json")
+        cache_name = ("no-ai-" if no_ai else "") + hashlib.sha1(p["source_url"].encode()).hexdigest()[:16]
+        cache = CACHE / (cache_name + ".json")
         if cache.exists():
             data = json.loads(cache.read_text(encoding="utf-8"))
             status = "cached"
         else:
             try:
                 text, links = post_text_and_links(get(p["source_url"]))
-                data = ask_json(client, text, links)
-                if data.get("official_url") not in links:
-                    data["official_url"] = None   # never trust a link the AI made up
+                if no_ai:
+                    data = infer_no_ai_facts(p["title"], text, p["category"])
+                else:
+                    data = ask_json(client, text, links)
+                    if data.get("official_url") not in links:
+                        data["official_url"] = None   # never trust a link the AI made up
                 data["fields"] = [f for f in data.get("fields", []) if f in FIELDS]
                 cache.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
                 status = "read"
@@ -192,6 +315,12 @@ def main():
                 continue
         items.append({**p, **data})
         print(f"[{i}/{len(posts)}] {status}: {p['title'][:70]}")
+
+    if not items:
+        raise SystemExit(
+            "\nNo opportunities could be read, so opportunities.js was not changed. "
+            "Check the error messages above and rerun after fixing them."
+        )
 
     OUT_FILE.write_text(
         "// Generated by tools/fetch_opportunities.py - don't edit by hand.\n"

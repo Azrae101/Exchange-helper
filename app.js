@@ -8,6 +8,35 @@ document.getElementById("feedback-link").href = FEEDBACK_URL;
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+const HOME_UNIVERSITY_KEY = "exchange-home-university";
+const STAGE_KEY = "exchange-stage";
+const LEVEL_KEY = "exchange-level";
+
+function loadChoice(key, fallback) {
+  try { return localStorage.getItem(key) || fallback; } catch { return fallback; }
+}
+function saveChoice(key, value) {
+  try { localStorage.setItem(key, value); } catch {}
+}
+function homeUniversityOptions() {
+  const reports = typeof REPORTS !== "undefined" && REPORTS.universities
+    ? REPORTS.universities.map((u) => u.name).filter(Boolean)
+    : [];
+  return ["Aarhus University", ...[...new Set(reports)].sort((a, b) => a.localeCompare(b)), "Other"];
+}
+function inferStage(sec) {
+  if (sec.stage) return sec.stage;
+  const title = (sec.title || "").toLowerCase();
+  if (/visa|insurance|moving|travel|arrival|before the camp|bring to registration|apps to download/.test(title)) return "Visa, insurance and moving";
+  if (/housing|stay|dorm|room/.test(title)) return "Housing";
+  if (/home|leave|leave japan|coming|transcript|recognition/.test(title)) return "Coming home";
+  if (/course|pre-approval|academic/.test(title)) return "Courses and pre-approval";
+  if (/money|grant|fund|budget|scholarship|tax/.test(title)) return "Money";
+  if (/host application|sophia application|documents|english/.test(title)) return "Apply to host university";
+  if (/au|home university|application|timeline/.test(title)) return "Apply at home university";
+  return "Decide";
+}
+
 // ---------- Router ----------
 function route() {
   const hash = location.hash.slice(1) || "guides";
@@ -27,11 +56,20 @@ window.addEventListener("hashchange", route);
 
 // ---------- Guide list ----------
 function renderGuides() {
+  const selected = loadChoice(HOME_UNIVERSITY_KEY, "Aarhus University");
   app.innerHTML = `
     <div class="hero">
       <h1>Exchange and camp guides from students who already went</h1>
       <p class="lede">The application steps, the courses that actually got approved back home,
       and what nobody tells you, written by students, per university.</p>
+    </div>
+    <div class="wiki-controls">
+      <label for="home-university">Home university
+        <select id="home-university">
+          ${homeUniversityOptions().map((name) =>
+            `<option value="${esc(name)}" ${name === selected ? "selected" : ""}>${esc(name)}</option>`).join("")}
+        </select>
+      </label>
     </div>
     <ul class="guide-list">
       ${GUIDES.map((g) => `
@@ -41,6 +79,9 @@ function renderGuides() {
         </a></li>`).join("")}
     </ul>
     <p style="margin-top:2rem">Been on exchange somewhere else? <a href="#share">Write a guide</a>.</p>`;
+  document.getElementById("home-university").addEventListener("change", (event) => {
+    saveChoice(HOME_UNIVERSITY_KEY, event.target.value);
+  });
   fixMissingLogos();
 }
 
@@ -90,7 +131,13 @@ function renderGuide(id) {
   const g = GUIDES.find((x) => x.id === id);
   if (!g) { app.innerHTML = `<h1>Guide not found</h1><p><a href="#guides">See all guides</a></p>`; return; }
 
-  const coursesHtml = !g.courses || !g.courses.length ? "" : `
+  const homeUniversity = loadChoice(HOME_UNIVERSITY_KEY, "Aarhus University");
+  let stage = loadChoice(STAGE_KEY, "Decide");
+  if (!EXCHANGE_STAGES.includes(stage)) stage = "Decide";
+  let level = loadChoice(LEVEL_KEY, "general");
+  if (!["general", "home", "destination"].includes(level)) level = "general";
+
+  const coursesHtml = stage !== "Courses and pre-approval" || !g.courses || !g.courses.length ? "" : `
     <section><h2>Courses and how they transfer</h2>
       <div class="table-wrap"><table>
         <thead><tr><th>Code</th><th>Course</th><th>Credits</th><th>ECTS</th><th>Counts as at home</th></tr></thead>
@@ -103,6 +150,23 @@ function renderGuide(id) {
       <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p>
     </section>`;
 
+  const stageSections = g.sections.map((sec, index) => ({ sec, index })).filter(({ sec }) =>
+    inferStage(sec) === stage &&
+    (sec.level || "general") === level);
+
+  let stageContent = stageSections.map(({ sec, index }) => renderSection(g, sec, index)).join("");
+  if (!stageContent) {
+    if (level === "home") {
+      stageContent = homeUniversity === "Aarhus University"
+        ? `<p class="empty">No verified Aarhus University information has been added for this stage. Check with your international office before making decisions.</p>`
+        : `<p class="empty">No verified home-university information has been added for ${esc(homeUniversity)}. Confirm requirements and deadlines with your international office.</p>`;
+    } else if (level === "destination") {
+      stageContent = `<p class="empty">No verified destination information has been added for this stage. Check the host university's official instructions.</p>`;
+    } else {
+      stageContent = `<p class="empty">No general information has been added for this stage. Use only official and verified sources until details are available.</p>`;
+    }
+  }
+
   app.innerHTML = `
     <article class="guide">
       <div class="guide-head">
@@ -112,13 +176,40 @@ function renderGuide(id) {
       <p class="byline">Written by ${esc(g.author)}</p>
       <p>${esc(g.summary)}</p>
       ${g.facts && g.facts.length ? `<dl class="facts">${g.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-      ${g.sections.slice(0, g.coursesAfter ?? 2).map((s, i) => renderSection(g, s, i)).join("")}
-      ${coursesHtml}
-      ${g.sections.slice(g.coursesAfter ?? 2).map((s, i) => renderSection(g, s, i + (g.coursesAfter ?? 2))).join("")}
+      <div class="wiki-controls guide-controls">
+        <label for="guide-home-university">Home university
+          <select id="guide-home-university">
+            ${homeUniversityOptions().map((name) =>
+              `<option value="${esc(name)}" ${name === homeUniversity ? "selected" : ""}>${esc(name)}</option>`).join("")}
+          </select>
+        </label>
+        <fieldset class="level-filter">
+          <legend>Information level</legend>
+          ${["general", "home", "destination"].map((value) =>
+            `<label class="inline"><input type="radio" name="guide-level" value="${value}" ${level === value ? "checked" : ""}> ${value === "home" ? "Home university and country" : value === "destination" ? "Destination" : "General"}</label>`).join("")}
+        </fieldset>
+      </div>
+      <nav class="stage-nav" aria-label="Exchange stages">
+        ${EXCHANGE_STAGES.map((name) =>
+          `<button type="button" class="stage-button ${stage === name ? "active" : ""}" data-stage="${esc(name)}">${esc(name)}</button>`).join("")}
+      </nav>
+      <div class="stage-content">${stageContent}${coursesHtml}</div>
       <p class="feedback"><a href="${FEEDBACK_URL}" target="_blank" rel="noopener">Was this guide useful? Tell us in 1 minute.</a></p>
     </article>`;
 
   fixMissingLogos();
+  document.getElementById("guide-home-university").addEventListener("change", (event) => {
+    saveChoice(HOME_UNIVERSITY_KEY, event.target.value);
+    renderGuide(id);
+  });
+  app.querySelectorAll(".stage-button").forEach((button) => button.addEventListener("click", () => {
+    saveChoice(STAGE_KEY, button.dataset.stage);
+    renderGuide(id);
+  }));
+  app.querySelectorAll("input[name='guide-level']").forEach((radio) => radio.addEventListener("change", () => {
+    saveChoice(LEVEL_KEY, radio.value);
+    renderGuide(id);
+  }));
   app.querySelectorAll(".checklist input").forEach((box) => box.addEventListener("change", () => {
     const v = loadChecks(g.id); v[box.dataset.key] = box.checked; saveChecks(g.id, v);
   }));

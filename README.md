@@ -16,9 +16,12 @@ Open `index.html` in a browser, or use VS Code's Live Server.
 The raw PDFs (`reports/`, `travel-reports/`) are in `.gitignore` and never get published. Only the summaries do.
 
 ## Opportunity finder
-1. Set your API key as above
-2. `python tools/fetch_opportunities.py --pages 1` for a quick test, then without `--pages 1` for the 3 newest pages per category
-3. This writes `data/opportunities.js`. Re-run every week or two. Posts it has already read are skipped.
+Without an API key:
+1. `python tools/fetch_opportunities.py --no-ai --pages 1 --categories exchange-programs internships fellowships` for a quick test.
+2. Without `--pages 1`, the script checks 3 newest pages per category.
+
+With an Anthropic API key set in `ANTHROPIC_API_KEY`, normal mode can add fuller AI summaries.
+This writes `data/opportunities.js`. Re-run every week or two. Posts it has already read are skipped.
 
 Only short facts in our own words are stored, always with links back to the listing and the official site.
 

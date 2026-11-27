@@ -4,6 +4,17 @@
 // logo: path to the university's logo file. If the file is missing, the site shows the code (e.g. TYO) as a stamp instead.
 // An item is either a string or { text, url }.
 
+const EXCHANGE_STAGES = [
+  "Decide",
+  "Apply at home university",
+  "Apply to host university",
+  "Courses and pre-approval",
+  "Money",
+  "Visa, insurance and moving",
+  "Housing",
+  "Coming home",
+];
+
 const GUIDES = [
   {
     id: "sophia",
@@ -22,14 +33,17 @@ const GUIDES = [
       ["Credits", "15 Sophia credits = 30 ECTS"],
       ["Language", "English-taught programme"],
       ["Class periods", "6 per day, 9:00 – 20:50"],
+      ["Minimum load", "More than 10 hours (6 periods) per week"],
       ["Application to arrival", "17 months"],
     ],
-    coursesAfter: 3,   // show the course table after the first 3 sections
+    coursesAfter: 11,   // show the course table after the first 11 sections (after the course sections)
 
     sections: [
       {
         title: "My timeline, from application to Tokyo",
         type: "timeline",
+        stage: "Decide",
+        level: "general",
         intro: "The months from my own exchange. Plan backwards from the semester you want. The whole process took me 17 months.",
         items: [
           { date: "November 2024", text: "Sent my exchange application to Aarhus University, with Japan as the destination." },
@@ -52,15 +66,19 @@ const GUIDES = [
       {
         title: "Also good to know at AU",
         type: "list",
+        stage: "Apply at home university",
+        level: "home",
         items: [
           { text: "An exchange can count as a 30 ECTS elective (tilvalg). Apply for the elective slot in DANS (in my year: late February to 15 April). You need 60 ECTS passed, and it's safest to add more than one priority, including one without admission requirements.", url: "https://bachelor.au.dk/tilvalg", label: "About tilvalg at AU" },
-          "Apply for pre-approval of your courses in MoveOn (my deadline was 1 October). Check how ECTS conversion works there before you choose.",
+          "Apply for pre-approval of your courses in MoveOn (my deadline was 1 October). Check how ECTS conversion works there before you choose. Steps and documentation are in the pre-approval sections below.",
           "Expect long quiet periods. Coordination between universities is slow, and silence usually doesn't mean something went wrong.",
         ],
       },
       {
         title: "Documents for the Sophia application",
         type: "checklist",
+        stage: "Apply to host university",
+        level: "destination",
         intro: "Tick them off as you go. Your progress is saved in this browser.",
         items: [
           "Application form (you can download it after finishing the online application in the portal)",
@@ -80,6 +98,8 @@ const GUIDES = [
       {
         title: "Watch out: English proficiency",
         type: "list",
+        stage: "Apply to host university",
+        level: "destination",
         items: [
           "In my year, a letter from AU's international advisor for Sophia was accepted as proof, because Cognitive Science is taught in English.",
           "The year after, a student was told late in the process that this was no longer enough and that an official English test score was required. A last-minute test costs more.",
@@ -87,8 +107,112 @@ const GUIDES = [
         ],
       },
       {
+        title: "Finding courses",
+        type: "list",
+        stage: "Courses and pre-approval",
+        level: "destination",
+        intro: "Course lists change every year, so use last year's list as a guide only and check again once the new one is out.",
+        items: [
+          { text: "Sophia's syllabus search. Choose the academic year, tick Undergraduate School and set the language of instruction to English to see the English-taught bachelor courses.", url: "https://piloti.sophia.ac.jp/eng/academic/syllabi/syllabus-inquiry/", label: "Syllabus search" },
+          { text: "The Bulletin of Information (course list) is updated each March. Until then, the previous year's list is the most current one.", url: "https://piloti.sophia.ac.jp/eng/studyabroad/exchangeprograms/course_info/", label: "Course information for exchange students" },
+          "Exchange students should mainly take courses from their own faculty (the Faculty of Liberal Arts for me) and a few English-taught courses from other faculties, listed in the 'Course List of English-Taught Non-FLA Courses'.",
+          "In each syllabus, check the line 'Other Faculty/School students'. Some courses say Yes, some say No, and one I checked said non-regular students (which exchange students are) may not take it.",
+          "Check the 'Level' of a course. Master's courses are marked 'Graduate' or 'Master's Program', and you need undergraduate level for a bachelor elective.",
+          "The syllabus search also lets you search by registration code and by day and period, which helps when you build a timetable.",
+        ],
+      },
+      {
+        title: "Sophia's registration rules for exchange students",
+        type: "list",
+        added: true,
+        stage: "Courses and pre-approval",
+        level: "destination",
+        intro: "Added from Sophia's course registration page for exchange students (read in October 2025). Check the current version before you plan.",
+        items: [
+          "You register online with the login you get at orientation. Late registration is not accepted under any circumstance.",
+          "You must register for more than 10 hours of class per week (600 minutes), which is 6 periods of 100 minutes. This is a requirement of the College Student visa.",
+          "Maximum credits per semester: Faculty of Liberal Arts 20, Faculty of Science and Technology 26, Graduate Program in Global Studies 12.",
+          "Not open to exchange students: FLA core programmes, FST laboratory classes, GPGS compulsory courses, foreign language courses (except Japanese), seminars, compulsory General Studies courses (the list includes 'Overview of Data Science' and 'Critical Thinking & Writing') and academic English courses (codes starting GSP, or numbering with ENG).",
+          "Some courses are lotteries and you may not get a place. Choose more courses than you plan to take.",
+          "Non-repeatable courses can't be retaken unless you failed. Introductory courses in IBE, such as Principles of Microeconomics and Macroeconomics, have special restrictions, so read the syllabus first.",
+          "To take a Japanese language course you need the Japanese Placement Test. Complete beginners who want 'Japanese 1' submit a survey instead. You can't change class after placement.",
+          "Credits: a lecture course gives 2 or 4 credits, and 1 credit is 675 minutes of class. For language courses and PE, 1 credit is 1,350 minutes.",
+          "Grades: A 100–90 (4.0), B 89–80 (3.0), C 79–70 (2.0), D 69–60 (1.0), F below 59 (0). P and X are used for pass/fail courses.",
+          { text: "Sophia's page on course registration, credits and transcripts", url: "https://piloti.sophia.ac.jp/eng/studyabroad/exchangeprograms/application_info/registration/", label: "Course registration, credit and ToR" },
+        ],
+      },
+      {
+        title: "Pre-approval in MitStudie, step by step",
+        type: "steps",
+        stage: "Courses and pre-approval",
+        level: "home",
+        intro: "AU's form is called 'Søg forhåndsgodkendelse for et kursus på en anden uddannelsesinstitution'. AU also has a short guide to filling it in, so ask your study administration for it.",
+        items: [
+          { text: "Open the form in MitStudie and fill in your basic details and your programme at AU.", url: "https://mitstudie.au.dk/da/applications/advanceapprovalnotau", label: "Pre-approval form" },
+          "Choose the semester you go abroad (Forårssemester and the year). Write 'Sophia University' in both the university and the programme fields.",
+          "Add one block per course: the course title and course number, then what it should replace in your study programme (for me: tilvalg).",
+          "Convert the credits to ECTS before you pick the number: 1 Sophia credit = 2 ECTS, so a 2-credit course is 4 ECTS and a 4-credit course is 8 ECTS. If your number isn't in the list, choose 'Andet antal'.",
+          "Upload the course description (syllabus) as a PDF for each course. Use 'Tilføj flere fag' to add more courses.",
+          "Use the supplementary information box for the documentation listed below, then send the application.",
+        ],
+      },
+      {
+        title: "Documentation I attached to the pre-approval",
+        type: "list",
+        stage: "Courses and pre-approval",
+        level: "home",
+        items: [
+          "The syllabus of every course, saved as a PDF.",
+          "Proof that the courses are undergraduate level: Sophia's list of English-taught undergraduate programmes, plus a screenshot of the syllabus search filtered to undergraduate courses. Master's courses show 'Graduate' or 'Master's Program' there.",
+          "Proof of how credits convert to ECTS: a credit conversion table for free movers, plus Sophia's registration page showing that 1 credit is 675 minutes of class. Sophia is no longer in the MoveOn database, so the conversion isn't there.",
+        ],
+      },
+      {
+        title: "Problems I ran into, and what fixed them",
+        type: "list",
+        stage: "Courses and pre-approval",
+        level: "general",
+        items: [
+          "Problem: the syllabus links don't work for AU. Since 29 August 2025, Sophia's system needs multi-factor login, and the links time out. Solution: while you are logged in, save each syllabus as a PDF and upload that. Don't send links.",
+          "Problem: Sophia isn't in MoveOn, so there is no automatic ECTS conversion. Solution: document the conversion yourself (1 credit = 2 ECTS) with the sources above.",
+          "Problem: courses I had pre-approved stopped being approved, among them Overview of Data Science, Basic Informatics, Communication and Network Engineering and Technology & Innovation. Some are closed to exchange students, and Sophia's course list changes every year. Solution: pre-approve more courses than you plan to take, and expect to update the list when the new course list is out.",
+          "Problem: different sections of one course have different registration codes. Thinking Processes has four (ATHP101A, C, E and F), with different instructors and time slots. I listed two by mistake, and my ECTS total came out wrong. Solution: pre-approve a course once, recount your ECTS before you send, and email your study administration to withdraw duplicates if it happens.",
+          "Problem: some of the courses I wanted were lotteries, and one of my four-credit courses was one. Solution: keep spare pre-approved courses ready, so you can still reach your credit total if you don't get a place.",
+          "Problem: a quarter course starts late. In 2025 the second quarter ran from 4 June to 23 July. Solution: check the term offered in the syllabus before you build a timetable around it.",
+        ],
+      },
+      {
+        title: "Course codes: what is what",
+        type: "list",
+        stage: "Courses and pre-approval",
+        level: "destination",
+        intro: "The same course can have a different code in Sophia's system and on AU's pre-approval list, which is confusing.",
+        items: [
+          "The registration code is what you use at Sophia, for example ACOM221B for Computer Studies 1, ACOM222A for Computer Studies 2, AIBE3000 for Principles of Management, AIBE3580 for Market Research and Analytics and ARPH3060 for Introduction to Ethics.",
+          "On some courses the last letter is the section. ATHP101A, ATHP101C, ATHP101E and ATHP101F are four sections of the same course, taught by different people at different times.",
+          "My pre-approval list used shorter codes: COM221, COM222, IBE300, ANT202 and THP101. They don't match the registration codes exactly, so match courses by title and not by code.",
+          "The syllabus search has a separate field for the registration code, which you can use once you know it.",
+        ],
+      },
+      {
+        title: "Notes on courses I looked at",
+        type: "list",
+        stage: "Courses and pre-approval",
+        level: "destination",
+        intro: "Course content changes with the instructor, so treat these as impressions.",
+        items: [
+          "Computer Studies 1 is about video games and society. It is analysis of games and not coding. Computer Studies 2 is actual programming.",
+          "Principles of Management (4 credits, Liberal Arts) is open to students from other faculties.",
+          "Mind and World (ARPH4200, 4 credits) covers metaphysics, philosophy of mind and consciousness. The syllabus recommends taking another philosophy course first.",
+          "Introduction to Cultural and Social Anthropology (AANT2020, 4 credits), Introduction to Cognitive Psychology (FES60500, 2 credits), Introduction to Statistics (HSCS2040, 2 credits) and Fundamentals of Artificial Intelligence (GSD20360, 2 credits) were on my shortlist too. I did not end up taking them.",
+          "Psychological Perspectives through Entrepreneurship (HPS63300, 2 credits) runs in the second quarter only.",
+        ],
+      },
+      {
         title: "Before you fly",
         type: "checklist",
+        stage: "Visa, insurance and moving",
+        level: "destination",
         items: [
           "Open an account with a travel-friendly card (I used Revolut), handy for paying people in Japan",
           "Bringing medication? Check Japan's import rules and fill in the online forms in time",
@@ -105,6 +229,8 @@ const GUIDES = [
       {
         title: "Money and grants",
         type: "list",
+        stage: "Money",
+        level: "general",
         items: [
           "At the pre-departure meeting we were told Arts students are considered automatically for an AU Arts travel grant if you meet the criteria (a one-time amount).",
           "Private foundations also give grants, some paid monthly instead of once. AU runs workshops on writing grant applications.",
@@ -114,6 +240,8 @@ const GUIDES = [
       {
         title: "How I chose housing",
         type: "list",
+        stage: "Housing",
+        level: "destination",
         intro: "I compared options on four things: distance to campus (km and transit time), social life, room price and room size.",
         items: [
           { text: "Sophia's own housing list (summary PDF)", url: "https://piloti.sophia.ac.jp/assets/uploads/2023/02/Housing-List-Summary_20230221.pdf" },
@@ -125,6 +253,8 @@ const GUIDES = [
       {
         title: "On campus",
         type: "list",
+        stage: "Visa, insurance and moving",
+        level: "destination",
         items: [
           "Exchange questions go to the Center for Global Education and Discovery, Building 2, 1st floor.",
           "Class periods: 1st 9:00–10:40, 2nd 10:55–12:35, 3rd 13:30–15:10, 4th 15:25–17:05, 5th 17:20–19:00, 6th 19:10–20:50.",
@@ -139,6 +269,8 @@ const GUIDES = [
       {
         title: "Before you leave Japan, so your credits get recognised",
         type: "checklist",
+        stage: "Coming home",
+        level: "destination",
         intro: "Some of these block your transcript. Without a transcript, AU can't recognise your credits.",
         items: [
           "Submit Sophia's departure notification (no transcript without it)",
@@ -159,11 +291,11 @@ const GUIDES = [
     // Courses I took. 1 Sophia credit = 2 ECTS.
     // status: planned | approved | pending | rejected
     courses: [
-      { code: "N/A", host: "Computer Studies 1", credits: 2, home: "Tilvalg", status: "approved" },
-      { code: "N/A", host: "Computer Studies 2", credits: 2, home: "Tilvalg", status: "approved" },
-      { code: "N/A", host: "Principles of Management", credits: 4, home: "Tilvalg", status: "approved" },
-      { code: "N/A", host: "Market Research and Analytics", credits: 4, home: "Tilvalg", status: "approved" },
-      { code: "N/A", host: "Introduction to Ethics", credits: 4, home: "Tilvalg", status: "approved" },
+      { code: "ACOM221B", host: "Computer Studies 1", credits: 2, home: "Tilvalg", status: "approved" },
+      { code: "ACOM222A", host: "Computer Studies 2", credits: 2, home: "Tilvalg", status: "approved" },
+      { code: "AIBE3000", host: "Principles of Management", credits: 4, home: "Tilvalg", status: "approved" },
+      { code: "AIBE3580", host: "Market Research and Analytics", credits: 4, home: "Tilvalg", status: "approved" },
+      { code: "ARPH3060", host: "Introduction to Ethics", credits: 4, home: "Tilvalg", status: "approved" },
     ],
     coursesNote: {
       text: "The final transcript lists 16 Sophia credits in total. Sophia credits are converted to ECTS by AU.",
