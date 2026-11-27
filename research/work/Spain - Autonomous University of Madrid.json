@@ -1,0 +1,72 @@
+{
+ "name": "Autonomous University of Madrid",
+ "country": "Spain",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Spanish Studies student (spring 2024) rated the stay 4 out of 5, valuing the green campus with its own train station, ESN Madrid, quick progress in Spanish and cheap food. Preparation was stressful because communication between AU and the host was poor, though the host's international coordinator helped a lot. The university is old-fashioned with pen-and-paper exams, later-year courses are hard to pass, and local students were not very open in class. Rent in the university-linked residence was above 5,000 DKK a month.",
+ "top_tips": [
+  "Contact the host university's international coordinator early; some deadlines may not reach AU.",
+  "Choose courses made for Erasmus students and avoid later-year courses, which are harder to pass.",
+  "Consider arriving in an Airbnb and finding a cheaper room on idealista.es, though the campus residence is pleasant.",
+  "Join ESN, whose volunteers are Spanish, to meet both Erasmus and local students.",
+  "Make a few friends in each class so you have someone to study with."
+ ],
+ "top_warnings": [
+  "Communication between AU and the host was poor, making preparation stressful.",
+  "Teaching is old-fashioned, with handwritten exams and limited technology.",
+  "Later-year courses are difficult to pass.",
+  "Local students were not very open in class, so you have to take the initiative.",
+  "University-linked residences are expensive."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found among residences the university collaborates with; staying in an Airbnb and searching on idealista.es would have been cheaper."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Spain - Autonomous University of Madrid - Spanish Studies (380609).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Communication between AU and the host university was poor and the process hard to figure out, making preparation stressful."
+  },
+  {
+   "report_file": "Spain - Autonomous University of Madrid - Spanish Studies (380609).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Had to stay in an Airbnb for two weeks before the residence flat was available, and the residence was expensive."
+  },
+  {
+   "report_file": "Spain - Autonomous University of Madrid - Spanish Studies (380609).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses from later years were clearly harder to pass."
+  },
+  {
+   "report_file": "Spain - Autonomous University of Madrid - Spanish Studies (380609).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The university is old-fashioned, with pen-and-paper exams and limited use of technology."
+  },
+  {
+   "report_file": "Spain - Autonomous University of Madrid - Spanish Studies (380609).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students were not very open in class, so contact had to be initiated by the student."
+  }
+ ]
+}

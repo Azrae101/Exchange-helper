@@ -1,0 +1,71 @@
+{
+ "name": "KIMEP University",
+ "country": "Kazakhstan",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Business Administration/Economics student (autumn 2024) rated the stay 4 out of 5, valuing the free airport pick-up, a helpful international office and buddy group, a modern central campus and hiking in the nearby mountains. Preparation outside the EU took many hours (visa, insurance, finances, accommodation, pre-approval), the visa fee was not fully disclosed, and course registration is manual with no overlaps allowed. The on-campus dorm cost 1,500-2,000 DKK and total costs were 3,000-4,000 DKK a month.",
+ "top_tips": [
+  "Ask host staff early for course certificates in the format AU needs for pre-approval.",
+  "Check the registration period in the academic calendar, avoid overlapping courses and have backup courses ready.",
+  "Apply for the on-campus dorm: exchange students are prioritised, though the residence hall was due for renovation from May 2025.",
+  "Install local apps such as 2GIS for maps, ONAY! for public transport and Yandex for taxis and food, as Google Maps works poorly.",
+  "A Revolut card worked fine, so a local bank account was not needed."
+ ],
+ "top_warnings": [
+  "Preparation outside the EU takes many hours: visa, finances, insurance, accommodation and pre-approval.",
+  "The full visa fee was not disclosed when applying.",
+  "Course registration is not automatic, and overlapping courses are not allowed.",
+  "Medical documents such as a chest X-ray are needed after arrival."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Affordable, central, and exchange students are prioritised; apply months ahead. Residents were to be moved off campus during renovation from May 2025."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Kazakhstan - Kazakhstan Institute of Management, Economics and Strategic Research - Business Administration, Economics (424561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "Leaving the EU required many hours of preparation for visa, finances, insurance, accommodation and pre-approval."
+  },
+  {
+   "report_file": "Kazakhstan - Kazakhstan Institute of Management, Economics and Strategic Research - Business Administration, Economics (424561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa fee was not fully disclosed at the time of applying."
+  },
+  {
+   "report_file": "Kazakhstan - Kazakhstan Institute of Management, Economics and Strategic Research - Business Administration, Economics (424561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Course certificates had to be requested from the host in the right format for AU pre-approval."
+  },
+  {
+   "report_file": "Kazakhstan - Kazakhstan Institute of Management, Economics and Strategic Research - Business Administration, Economics (424561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course registration is not automatic, overlapping courses are not allowed, and backup plans are needed."
+  },
+  {
+   "report_file": "Kazakhstan - Kazakhstan Institute of Management, Economics and Strategic Research - Business Administration, Economics (424561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Medical documents such as a chest X-ray had to be obtained after arrival, though the buddy group helped."
+  }
+ ]
+}

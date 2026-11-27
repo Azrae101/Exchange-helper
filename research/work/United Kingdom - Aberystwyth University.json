@@ -1,0 +1,253 @@
+{
+ "name": "Aberystwyth University",
+ "country": "United Kingdom",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "Five English students spent a spring semester (2023-2026) at Aberystwyth in Wales and rated it 4 or 5 out of 5. They loved the small seaside town, the green campus, guaranteed on-campus housing, free sports facilities, active societies such as the Erasmus Student Network, and literature and creative writing courses they could not take at home. The common complaints were few introduction events for exchange students, lectures that are pre-recorded online with only a few hours of in-person seminars, course changes after the learning agreement, and few grants for arts students. Rent was 2,500 to over 5,000 DKK a month and total costs mostly 4,000-6,000 DKK.",
+ "top_tips": [
+  "Apply for university housing, which is guaranteed for exchange students; email the accommodation team if you prefer a specific residence, and consider an en-suite room if you can afford it.",
+  "Sign up for courses as early as possible, since modules fill up, and be ready to choose again on arrival if a module is no longer available.",
+  "Join societies, especially the Erasmus Student Network, and use the free gym and pool.",
+  "If you take prescription medication, book a local GP appointment as soon as you arrive: a Danish doctor's note is not enough and waits can be two to three weeks.",
+  "Start applying for grants early and check whether the Erasmus grant covers Wales."
+ ],
+ "top_warnings": [
+  "Lectures are pre-recorded online, and students may only be on campus about six hours a week for seminars.",
+  "The university arranges few introduction or social events specifically for exchange students.",
+  "Courses in the learning agreement may change or be unavailable on arrival, requiring re-registration.",
+  "University accommodation must be paid for the whole stay in one payment at the start of February.",
+  "UK teaching strikes can affect the semester, and grants for arts students are scarce."
+ ],
+ "courses": [
+  {
+   "host_course": "Haunting Texts",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Victorian Childhoods",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "People, Power and Identity: Wales 1200-1999",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "The Mark of the Beast: Animals in Literature from the 1780s to the 1920s",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Lectures pre-recorded online, seminars in person.",
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Peering into Possibility: Speculative Fiction and the Now",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Seminars only, no lectures; included a lot of creative writing.",
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Contemporary Writing and Climate Crisis",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Lectures pre-recorded online, seminars in person.",
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Many accommodation options and an easy sign-up, done in December."
+  },
+  {
+   "type": "Halls of residence on campus (Pentre Jane Morgan, shared with five students)",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Rank the residences on the university website and get placed where there is room; accommodation is guaranteed, though you may not know where you live until January."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Housing is secured for exchange students but allocated first come, first served; living on campus spares you the big hill from town."
+  },
+  {
+   "type": "Halls of residence on campus (Rosser, own bathroom)",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Easy application; an own bathroom is strongly recommended if you can afford it."
+  },
+  {
+   "type": "Halls of residence on campus (Fferm Penglais)",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "You are assigned a residence, so email the accommodation team with preferences; the whole stay is paid in one go in early February."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "UK - Aberystwyth University - English (252734).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Started grant applications late and was unsure whether the Erasmus grant applied to Wales."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (252734).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was only one introduction day, with less introduction to the university and courses than expected."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (252734).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "All lectures were pre-recorded with very few in-person classes, which strongly affected the exchange experience."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (252734).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Teaching strikes in the UK affected the semester."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (255587).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "After a long wait came two months of intense preparation with little guidance, as AU did not know the process well."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (255587).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "health",
+   "severity": "minor",
+   "paraphrase": "Caught a bad flu on arrival and missed most introduction activities, though staff helped register with a GP."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (255587).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host may not send news until October, and students do not know where they will live until January."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "costly",
+   "paraphrase": "Did not know whether they were accepted until one month before departure, which was very stressful."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses had changed, so registration had to be redone manually on arrival in a slow session in a computer room."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Only two introduction events were held, and the university made no effort to connect the exchange students."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing was allocated first come, first served, which the students had not been told."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Few scholarships are open to arts students, and only one small grant was received."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (256447).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Some classes were online, which was unfortunate."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (498128).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Was only told on arrival that one module in the learning agreement was unavailable and had to choose a new one."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (498128).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There could have been more events just for exchange students beyond the introduction and a pub quiz."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (612875).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Email communication about getting the learning agreement signed by the host was difficult, though it was solved by phone."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (612875).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "A Danish doctor's note was not enough to get prescription medicine, and a two-to-three-week wait for a local GP meant running out of medication."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (612875).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "All lectures were pre-recorded and online, leaving only about six hours a week in person."
+  },
+  {
+   "report_file": "UK - Aberystwyth University - English (612875).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "University accommodation cannot be paid monthly; the whole stay had to be paid in one payment in February."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "name": "Nanyang Technological University",
+ "country": "Singapore",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One student rated the stay 5 out of 5, valuing the large campus with free buses and many facilities, a well-organised welcome programme in tutor-led groups, friendly locals and exchange students, and easy travel around Asia. The application to the host was long and confusing and its final answer came late, and the campus is about 1.5 hours by public transport from the city centre. Grades are built from midterms, participation and group work, with attendance taken in every class. Monthly costs were 6,000-7,000 DKK, with on-campus housing at 3,000-3,500 DKK.",
+ "top_tips": [
+  "Apply for an on-campus dorm when the housing email arrives; answers come in mid-December, but the student knew of no one who was refused.",
+  "Use the two-week add and drop period at the start of the semester to fix your courses, and get AU pre-approval in good time.",
+  "Join the welcome programme: the tutor groups were a lasting place to get advice and meet people.",
+  "Show up and take part: attendance and participation count, and grades are built from several components.",
+  "Apply early for grants, including local scholarships if you can find them."
+ ],
+ "top_warnings": [
+  "The host application is long and confusing, and the final acceptance comes late.",
+  "The campus is about 1.5 hours from the city centre and 2 hours from the airport by public transport.",
+  "Dorms are assigned randomly and not all have air conditioning.",
+  "No course changes are allowed after the two-week add and drop period."
+ ],
+ "courses": [
+  {
+   "host_course": "Business Operations & Processes (BE1402)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Leadership in Organisations (BU5604)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Not all courses have final exams.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Applied via the link in the housing email in early November and got an answer in mid-December; single or double rooms, assigned randomly, and not all have air conditioning."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Singapore - Nanyang Technological University - all subjects (492787).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Applying to the host university was long and confusing, and its final answer came late."
+  },
+  {
+   "report_file": "Singapore - Nanyang Technological University - all subjects (492787).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The housing answer came only in mid-December, shortly before most students fly out in early January."
+  },
+  {
+   "report_file": "Singapore - Nanyang Technological University - all subjects (492787).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is about 1.5 hours from the city centre by public transport."
+  },
+  {
+   "report_file": "Singapore - Nanyang Technological University - all subjects (492787).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is taken in every class and grades depend on midterms, participation and group projects, unlike in Denmark."
+  }
+ ]
+}

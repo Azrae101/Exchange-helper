@@ -1,0 +1,240 @@
+{
+ "name": "Universidad Anáhuac Mayab",
+ "country": "Mexico",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Arts students (Spring 2021-2026) rated their stay in Mérida 4 or 5 out of 5, valuing the large modern campus, the Mexican people, Spanish practice and travel around Mexico. The hard parts were a slow, paper-heavy admission with acceptance arriving late, chaotic course sign-up on arrival, few courses taught in English, and an academic level one student found very low. Monthly costs were mostly 4,000-6,000 DKK, with rent around 2,000-4,000 DKK.",
+ "top_tips": [
+  "Start grant applications early and explain in them if you have not yet been formally accepted, since acceptance can come late.",
+  "Do not over-plan pre-approval: your timetable is built on arrival with the international coordinator, so prepare backup courses for every time slot.",
+  "Spanish helps a lot: there are few courses in English, but the Spanish-taught courses are manageable with basic Spanish.",
+  "Housing Mérida rents rooms in shared houses; living nearer the centre is cosier than the car-centric north, and check for a grocery store nearby because of the heat.",
+  "Skip the university bus semester pass and use the cheap Va y Ven city buses (via the app) or Uber/DiDi instead."
+ ],
+ "top_warnings": [
+  "Admission is slow: students waited months after nomination and got acceptance only weeks before the semester.",
+  "Course sign-up on arrival is chaotic, courses fill up, and changes must go through the international coordinator while classes run.",
+  "Few courses are taught in English, and English courses are not always fully in English.",
+  "The academic level was described as low, and group work is graded collectively, so one member's mistake can hit the whole group.",
+  "Anáhuac requires its own partner insurance, which may make insurance bought at home redundant."
+ ],
+ "courses": [
+  {
+   "host_course": "Laboratorio postproducción digital (Digital Post-production)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in Spanish; practical video editing in Adobe Premiere Pro.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Laboratorio producción audio (Audio production lab)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in Spanish; podcast and radio editing in Adobe Audition.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Perspectivas norteamericanas de la comunicación y el entretenimiento",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in Spanish, online.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Canto Básico (Beginner Singing)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in Spanish.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Música en vivo y conciertos masivos (Live music and big concerts)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in Spanish.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Tourism consulting",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in English, online.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found through a friend; the university gave no help."
+  },
+  {
+   "type": "Private room in the city centre",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Arranged via a former exchange student a month before arrival; the centre is lively but about an hour from the university."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Found by searching online for housing in Mérida and booking through a company."
+  },
+  {
+   "type": "Shared house with eight people",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Rented through Housing Mérida, with lease and deposit settled before arrival."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (255531).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "The application phase took a lot of work."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (255531).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university offered no help finding housing."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "application",
+   "severity": "costly",
+   "paraphrase": "Acceptance took a long time and required many forms, a doctor's statement and many emails between AU and the host."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "The late acceptance made it harder to apply for scholarships that ask for proof of admission."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Found the academic level very low and not suited to advancing one's studies."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Group work is judged collectively, so the whole group is punished if one member makes an error or plagiarises."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Few in-person classes are taught in English, and many local students were too shy to speak English."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "With mostly online classes and few exchange students in the in-person ones, there was little contact with other international students."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (372054).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Living in the centre meant an hour's trip to the university."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (51492).pdf",
+   "semester": "Spring 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses chosen two months ahead had to be changed several times."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (51492).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Because of COVID-19, classes were online and the campus was visited only once."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "After nomination, the student waited a long time for the host to explain its application, and acceptance came only in late November for a January start."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Pre-approval was hard to plan because the actual timetable is only built on arrival, depending on availability."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "The university made its partner insurance mandatory, so the student cancelled travel insurance already paid for."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Most chosen courses were not granted, and building a non-overlapping timetable with enough ECTS through the coordinator was chaotic and time-consuming during classes."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "The recommended semester bus pass (about 1,800 DKK) was poor value, with over 100 tickets left unused, and the bus does not run for evening classes."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Few courses are in English and the English ones are not always taught fully in English."
+  },
+  {
+   "report_file": "Mexico - Universidad Anáhuac Mayab - Arts (602293).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It is easy to end up in an international bubble because many Mexican students speak little English."
+  }
+ ]
+}

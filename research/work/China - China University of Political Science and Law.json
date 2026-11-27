@@ -1,0 +1,256 @@
+{
+ "name": "China University of Political Science and Law",
+ "country": "China",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Law students (Autumn 2024-Spring 2026) rated their semester at CUPL in Beijing 4 or 5 out of 5, mainly for the cultural experience, the friendly local buddies and other exchange students, and travel within China. Preparation is heavy, with a visa obtained in person in Copenhagen and a health check whose reported cost ranged from about 1,800 to 12,000 DKK. Teaching was described as academically light, some professors' English is hard to follow, and the university arranges few social events. Living costs are very low: a shared on-campus dorm cost about 400-500 DKK for the whole stay, and monthly costs were mostly 2,000-5,000 DKK.",
+ "top_tips": [
+  "Before leaving, set up WeChat and a VPN, and use Alipay and DiDi for payments and transport once there.",
+  "Start early on the visa (an in-person trip to the visa centre in Copenhagen) and the health check with X-ray and other tests.",
+  "The student visa is single entry, so you cannot leave mainland China (including Hong Kong) during the stay; travel in Asia before or after, or put all courses in the first eight-week period and travel in China afterwards.",
+  "Live in the on-campus dorm, which is almost free and where social life happens; buy a proper mattress online rather than the thin one in the campus supermarket.",
+  "Use the first week to try courses before signing up; everyone gets the courses they want, and you can sit in on Chinese language classes without enrolling."
+ ],
+ "top_warnings": [
+  "Preparation takes a lot of work: a visa from Copenhagen, a medical certificate with tests, and sometimes high doctor's fees.",
+  "Teaching is light, with little reading or preparation, and several students found the academic level low.",
+  "Some professors' English is very hard to understand.",
+  "The university offers little introduction and almost no organised social events; the exchange group is small (about 30-40 students).",
+  "Dorm rooms are shared with another student, bathrooms are communal and not very clean, and cooking is not allowed."
+ ],
+ "courses": [
+  {
+   "host_course": "Chinese Constitutional Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Recommended for its Chinese perspective and engaging discussions; also taken in Autumn 2025.",
+   "semester": "Autumn 2024",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Investment Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "New and refreshing, though the teacher was a little hard to understand.",
+   "semester": "Autumn 2024",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Chinese Culture and Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taken by all exchange students and recommended.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Chinese Civil Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Property Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Human Rights",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Interesting to hear human rights taught by a Chinese professor.",
+   "semester": "Spring 2026",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Private Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Environmental Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Criminal Justice in China",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Law"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Shared room in on-campus halls of residence",
+   "monthly_cost": "Less than 1,500 DKK (about 500 DKK for the whole stay)",
+   "tip": "Bring or buy your own bedding; order online through Taobao with help from your host buddy. Shared toilets are not the cleanest."
+  },
+  {
+   "type": "Shared room in on-campus halls of residence",
+   "monthly_cost": "Less than 1,500 DKK (about 500 DKK for four months)",
+   "tip": "All exchange students are offered a room on arrival; cooking is not allowed, but canteens are open 7-22. Renting privately in Beijing is costly and hard without Chinese."
+  },
+  {
+   "type": "Shared room in on-campus halls of residence",
+   "monthly_cost": "Less than 1,500 DKK (about 400 DKK for half a year)",
+   "tip": "Offered to all exchange students; a pack with bedding, mattress, duvet and pillow can be bought on arrival."
+  },
+  {
+   "type": "Shared room in on-campus halls of residence",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "Provided by the campus; students who lived off campus regretted it. Buy a proper mattress online, not the thin one in the campus supermarket."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "China - China University of Political Science and Law - Law (434501).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Getting approved took a lot of work, including a health check from a doctor and a visa form."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (434501).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were few or no introduction activities; apart from the host buddy, the university gave little help."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (434501).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Some professors' English was hard to understand."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (434501).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Students share a bedroom, must buy their own bedding, and the shared toilets are not clean."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (434501).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There were hardly any social events, so it was difficult to meet people at first."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "The student visa had to be obtained in person at a Chinese visa centre in Copenhagen."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "The required medical certificate with ECG and other tests cost about 12,000 DKK at the student's own doctor."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The single-entry student visa meant the student could not leave mainland China, including to Hong Kong, during the stay."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The university planned no social activities and the exchange group was small, so students had to organise everything themselves."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses were rather superficial and not academically challenging."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (446569).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Very few people outside the university speak English, making daily life hard to navigate at first."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (558198).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation required several health examinations."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (558198).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Did not find the courses academically challenging compared with AU."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (620399).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa required a trip to the embassy in Copenhagen, along with vaccinations and a medical check costing about 1,800 DKK."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (620399).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was very low, with no homework and few expectations."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (620399).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The thin mattress sold at the campus supermarket gave students back pain, so many had to order another online."
+  },
+  {
+   "report_file": "China - China University of Political Science and Law - Law (620399).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Some professors were very hard to understand."
+  }
+ ]
+}

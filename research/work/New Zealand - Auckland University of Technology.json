@@ -1,0 +1,87 @@
+{
+ "name": "Auckland University of Technology",
+ "country": "New Zealand",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Business Administration and Economics student rated the stay 5 out of 5 for the experience of a new country, the central campus and a cheap cafeteria. Preparation was far more stressful than expected because of poor communication between AU, the host and contact persons, the introduction did little socially, and the courses were not academically challenging. Costs were over 7,000 DKK a month, with private rent of 4,500-5,000 DKK.",
+ "top_tips": [
+  "Expect to chase documents yourself and start early; you are largely on your own in preparation.",
+  "Apply early and pre-approve extra courses in case some are not approved.",
+  "University accommodation is poor value; finding a private room after arrival worked.",
+  "Living outside the CBD is pleasant and the city is easy to reach.",
+  "Apply for as many scholarships as possible."
+ ],
+ "top_warnings": [
+  "Communication between AU, the host university and contact persons before departure was poor.",
+  "The introduction does little to help you meet people; social life needs your own effort.",
+  "Courses were not academically challenging.",
+  "University accommodation is expensive for what it offers, and buses can be inconsistent."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found privately two days after arrival; the university's student accommodation was too expensive for what it offered."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Preparation was very stressful because communication between the host, AU and contact persons was poor and documents had to be chased repeatedly."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Some courses may not be approved, so extra courses should be found in advance."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university's student accommodation was too expensive for what it offered."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction day taught little and did nothing for the social side."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was little socialising unless students created it themselves."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The courses were not academically challenging."
+  },
+  {
+   "report_file": "New Zealand - Auckland University of Technology - Business Administration, Economics (323616).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Buses between campus and the city were frequent but inconsistent."
+  }
+ ]
+}

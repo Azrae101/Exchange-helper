@@ -1,0 +1,151 @@
+{
+ "name": "Insper - Instituto de Ensino e Pesquisa",
+ "country": "Brazil",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Business Administration and Economics students (2021-2024) went to Insper in São Paulo; all rated the stay 4 or 5 out of 5. They valued small classes, lots of group work with Brazilian students, a compact campus with many clubs and sports teams, welcoming locals, and travel around Brazil and South America. The hard parts were a visa that can only be applied for once the late acceptance letter arrives, a slow international office, imprecise course descriptions and ECTS, and safety and traffic in a huge city. Rent was 3,000-5,000+ DKK a month, with total costs mostly 4,000-6,000 DKK.",
+ "top_tips": [
+  "Apply for the Brazilian visa as soon as the original acceptance letter arrives; it goes through the embassy in Copenhagen and needs your passport.",
+  "Live within walking distance of Insper (around Vila Olímpia, Pinheiros, Itaim Bibi or Moema), as traffic is unpredictable and safety matters.",
+  "Agree credits with BSS yourself: Insper lists 40 hours as 3 ECTS and 80 hours as 6 ECTS, but students had these approved as 5 and 10 ECTS at BSS.",
+  "Join a sports team or club and the annual Economíadas trip to meet Brazilian students.",
+  "Airbnb works well and lets you move around without contracts; Insper also suggests agencies such as Housi and 4Student, and many students live at Uliving."
+ ],
+ "top_warnings": [
+  "The acceptance letter comes late, leaving little time for the visa.",
+  "Insper's international office is slow to respond and often cannot help much.",
+  "Course descriptions are imprecise about workload and credits, and Insper does not help with recognition.",
+  "Take care of your belongings; São Paulo has safety issues and very heavy traffic.",
+  "Grades are spread over many tests, presentations and group work, with deadlines throughout the semester."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation (Airbnb)",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Used Airbnb throughout, which allowed living in different places without contracts."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Insper recommends the agencies Housi and 4Student, and many students stay at Uliving; anything within 15-20 minutes' walk of campus is fine."
+  },
+  {
+   "type": "Private shared accommodation (Airbnb)",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Booked two months before arrival with a friend; start earlier for more choice and look for a pool, as it gets hot."
+  },
+  {
+   "type": "Hotel/hostel/pension",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Insper has no campus housing; former students run a room-sharing platform, and Airbnb is also good."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (112875).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Forgot to hand in the merit documentation to AU, which is an important step."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (112875).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Because of Covid the introduction was only online meetings."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (112875).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Warns to be careful with belongings and to choose the right area in the huge city."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (318219).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "The study visa could only be applied for with the original acceptance letter, which arrived close to departure, creating time pressure."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (318219).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction week had no social events in the afternoons, so students had to organise everything themselves."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (318219).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "The area around Insper is one of the most expensive in São Paulo, and campus food costs more than eating out."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (318219).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Insper's international office was very slow to respond and usually could not help much."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (318219).pdf",
+   "semester": "Autumn 2023",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "minor",
+   "paraphrase": "Insper's course descriptions only give hours and ECTS, so students had to work out the right credit amount with BSS themselves after seeing the workload."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (424504).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "The visa required waiting for a late acceptance letter and sending the passport and documents to the embassy in Copenhagen."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (424504).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Traffic in São Paulo is heavy and unpredictable, so living within walking distance is advised."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (424504).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Students need to be cautious and look after their belongings in the city."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (424504).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Grades are built from many tests, presentations and group work spread over the semester."
+  },
+  {
+   "report_file": "Brazil - Insper - Instituto de Ensino e Pesquisa - Business Administration, Economics (76729).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The school was closed because of Covid on arrival, though it opened soon after."
+  }
+ ]
+}

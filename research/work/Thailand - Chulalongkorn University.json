@@ -1,0 +1,155 @@
+{
+ "name": "Chulalongkorn University",
+ "country": "Thailand",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three students (autumn 2023 and 2025, Business Administration and Economics plus two master's students from other fields) rated Chulalongkorn 4 or 5 out of 5. They liked the modern, green campus with good libraries, food halls and free sports facilities, and travelling around Thailand and Asia. The hard parts were poor communication before arrival (a late acceptance letter and a missed invitation to the introduction), no help with housing, few events for international students, and a slow AU pre-approval in which several courses were rejected. Rent was 2,500-4,000 DKK a month and total monthly costs 3,000-6,000 DKK.",
+ "top_tips": [
+  "Start course pre-approval early and collect detailed course descriptions; AU can take months and may reject courses even at a partner university.",
+  "Sort out housing as early as possible, as on-campus housing may not answer; Airbnb condos were the fallback.",
+  "Live near a metro or BTS stop, since buses are unreliable and walking in the heat is exhausting.",
+  "Apply for scholarships; it is worth the time.",
+  "Be patient and polite when information is missing, as confrontation is frowned upon in Thailand."
+ ],
+ "top_warnings": [
+  "Communication before arrival can be poor: acceptance letters came late and one student was never invited to the introduction.",
+  "Several courses were not approved by AU, leaving one student short of credits within their own faculty.",
+  "The university offered no real help with housing.",
+  "Apart from an introduction day there are few events for international students, so social life can be thin.",
+  "The course system is complex, and access to other faculties' courses varies between students."
+ ],
+ "courses": [
+  {
+   "host_course": "Business Statistics",
+   "ects": null,
+   "recognised_as": "Not approved",
+   "note": "Statistics from a business point of view; the course did not get approved by AU.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Resources Recovery and Waste Recycling",
+   "ects": 7.5,
+   "recognised_as": null,
+   "note": "Master's courses are worth 7.5 ECTS each.",
+   "semester": "Autumn 2025",
+   "home_programme": "Chemical Engineering (master's)"
+  },
+  {
+   "host_course": "Petrophysics",
+   "ects": 7.5,
+   "recognised_as": null,
+   "note": "Master's courses are worth 7.5 ECTS each.",
+   "semester": "Autumn 2025",
+   "home_programme": "Chemical Engineering (master's)"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Chulalongkorn sent out recommendations for where to live."
+  },
+  {
+   "type": "Airbnb (hotel-type)",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on Airbnb; cheap and cleaning was included."
+  },
+  {
+   "type": "Shared condo with a friend",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "On-campus housing never answered, so the first month was in a hotel and then an Airbnb condo; the university did not help. Live near a metro or BTS stop."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Thailand - Chulalongkorn University - Business Administration, Economics (323574).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Pre-approval took a very long time, needed detailed course information that was hard to find and lecturers' signatures, and a rejection took three months."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - Business Administration, Economics (323574).pdf",
+   "semester": "Autumn 2023",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "blocked",
+   "paraphrase": "Many courses, including one already taken, were not approved, so the student could not reach 20 ECTS within their own faculty."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (323584).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Received no information before departure and was not invited to the introduction meeting, unlike other exchange students."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (323584).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "costly",
+   "paraphrase": "Missing the introduction activities left the student behind on course information and making friends."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (323584).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course system was very complex, and access to other faculties' courses differed between AU students."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (323584).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Social life was hard after missing the introduction, and there were few European students in classes."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (553295).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "application",
+   "severity": "costly",
+   "paraphrase": "Confirmation of acceptance arrived only a month before the semester started."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (553295).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The late acceptance meant the student visa also came late."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (553295).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "On-campus accommodation never replied, so a hotel had to be arranged days before arrival, and the university gave no help."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (553295).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Apart from one introduction day there were barely any events for international students."
+  },
+  {
+   "report_file": "Thailand - Chulalongkorn University - all subjects (553295).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Buses are unreliable and the heat makes walking more than 15 minutes hard."
+  }
+ ]
+}

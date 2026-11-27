@@ -1,0 +1,87 @@
+{
+ "name": "Goethe-Universität Frankfurt am Main",
+ "country": "Germany",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Political Science student (autumn 2025) rated the stay 5 out of 5, praising the beautiful campus, cheap cafeterias, interesting courses and a lively Erasmus community. Preparation felt burdensome, course sign-up came late (around early October) and course descriptions were published late and could change. The student did not get a dorm room and found a shared flat on Facebook for 4,000-4,500 DKK a month, with total costs of 6,000-7,000 DKK.",
+ "top_tips": [
+  "If course sign-up forms are not accessible, write to the lecturers directly and ask to join.",
+  "Look for a shared flat (WG) on Facebook in case you do not get a dorm room; some dorms are in poor condition.",
+  "Join Erasmus Stammtisch events and hikes to meet people.",
+  "Bring a winter jacket."
+ ],
+ "top_warnings": [
+  "Course sign-up is late, and course descriptions come out late and may change after the course has started.",
+  "Workload depends heavily on the individual lecturer.",
+  "The university gave little help with housing when no dorm room was available.",
+  "Preparation involves a lot of tasks to keep track of."
+ ],
+ "courses": [
+  {
+   "host_course": "Political theory and environmental crises",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "The New Techno-Fascism: Modernity, Masculinity, and Algorithmic Necropolitics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Global International Relations",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Ecological crises, economic fixes? Sociological perspectives on nature, economy and society",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room in a shared flat (WG)",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on Facebook after not getting a dorm room; the university was not much help, and some dorms (Ginnheimer) looked awful."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Germany - University of Goethe - Political Science (582765).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was unpleasant, with too many things to do and keep track of."
+  },
+  {
+   "report_file": "Germany - University of Goethe - Political Science (582765).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up was late, forms were sometimes inaccessible, and course descriptions came out late and could change after the start."
+  },
+  {
+   "report_file": "Germany - University of Goethe - Political Science (582765).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Did not get a dorm room and the university gave little help, so a shared flat had to be found on Facebook."
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "name": "Mary Immaculate College",
+ "country": "Ireland",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "Five students (four from English, one from History) spent a spring semester at Mary Immaculate College in Limerick between 2023 and 2026, rating it 4 or 5 out of 5. They praised the small, friendly campus, excellent lecturers and small classes, helpful coordinators, and travelling around Ireland. The hard parts were a confusing preparation phase, timetable clashes and a confusing tutorial sign-up, a much higher workload than at AU with essays bunched together, and few contacts with Irish students. Rent in housing arranged through the college was 3,000-5,000 DKK a month, with total costs from 2,000 to over 7,000 DKK.",
+ "top_tips": [
+  "Take the housing MIC offers: Ireland has a housing crisis, and City Campus, shared with other international students close to the college and city centre, was highly recommended.",
+  "Try many courses in the first two weeks before finalising your choice; registration happens after arrival.",
+  "Expect a heavy workload: 6 ECTS modules can feel like 10 ECTS, and essay deadlines tend to fall in the same week.",
+  "Join clubs to meet Irish students, as most of them go home at weekends.",
+  "Be flexible: timetables, exam dates and public transport change often."
+ ],
+ "top_warnings": [
+  "Many courses clash in the timetable, which you only see once you are there, leaving few choices.",
+  "Signing up for tutorials was complicated and confusing.",
+  "The workload is much higher than at AU, with several essays due at the same time.",
+  "It is hard to befriend Irish students, and social life is mostly with other internationals.",
+  "Preparation and documentation can feel chaotic, and housing may be in a private house with a family, which one student was not told in advance."
+ ],
+ "courses": [
+  {
+   "host_course": "Elizabethan Drama",
+   "ects": 6,
+   "recognised_as": null,
+   "note": "Modules are 6 ECTS but felt like 10 ECTS in workload.",
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Irish Poetry",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Literature and Society",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Romantic Literature",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "American History",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Language, Ideology, and Power",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Described as life-changing; covers critical discourse analysis.",
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Irish Poetry and Prose",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Storytelling and Poetry in Performance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Contemporary Theories of Performance",
+   "ects": null,
+   "recognised_as": null,
+   "note": "More academic than expected and about literature rather than stage.",
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Language in Context",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "TEAL (Teaching English as an Academic Language)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "History of 20th Century Ireland",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Music of the 20th Century",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  },
+  {
+   "host_course": "Literature and Society",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "English"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other exchange students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "A few broken things but cosy, and living with other exchange students creates a sense of community."
+  },
+  {
+   "type": "City Campus (shared with three international students)",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Offered by MIC; affordable, 15 minutes' walk from the college and close to the city centre. Students in private rentals far away missed social events."
+  },
+  {
+   "type": "Private shared accommodation with a family",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found with help from both universities; ask in advance whether you will live with a host family."
+  },
+  {
+   "type": "Room in a private house",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Assigned around November by the host coordinator."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "The host university put the student in contact with the landlord."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (370444).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "The preparation phase brought a lot of pressure and anxiety."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (370444).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Many courses clashed and tutorial sign-up was confusing, leaving few options and not the wanted classes."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (370444).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was mostly information about the city, with no activities to socialise."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (370444).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Most Irish students go home at weekends, so integration requires joining clubs."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (489406).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "The workload was much higher than at AU, with 6 ECTS modules feeling like 10 ECTS and essays bunched in the same week."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (489406).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to befriend Irish students; most socialised with other internationals."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (489406).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Timetables and exam dates changed frequently."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (602289).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was chaotic and the student was confused about what documentation was needed."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (602289).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Was not told beforehand that the accommodation was with a family."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (602289).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Did not integrate well and made few friends."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - English (612912).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There was a lot of practical paperwork to handle, which was unsettling."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - History (244345).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Hard to get the needed information because the student went abroad in the 4th rather than the usual 6th semester."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - History (244345).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The semester before departure was filled with preparations."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - History (244345).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses overlapped in time, which could only be seen once at the host university."
+  },
+  {
+   "report_file": "Ireland - Mary Immaculate College - History (244345).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Only integrated with other international students; the college did not help students get to know locals."
+  }
+ ]
+}

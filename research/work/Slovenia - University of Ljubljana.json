@@ -1,0 +1,456 @@
+{
+ "name": "University of Ljubljana",
+ "country": "Slovenia",
+ "report_count": 12,
+ "recommend_yes": 12,
+ "recommend_total": 12,
+ "summary": "Twelve students (Business/Economics, Education, Medicine and Political Science) all rated their stay 4 or 5 out of 5. They loved Ljubljana as a small, green, social city, the very active ESN, easy travel and hiking, free university sports and the subsidised student meal coupons (BONI). Hard parts were a somewhat chaotic administration with late information, ECTS that do not match workload, short closed-book handwritten exams, and little contact with local students; medical students also faced late confirmations and less hands-on clinical practice. Total monthly costs were mostly 4,000-7,000 DKK, with rent around 3,000-4,500 DKK (a university dorm room was 1,500-2,000 DKK).",
+ "top_tips": [
+  "Apply for a university dorm room when you apply in spring; places are first come, first served and cost under half of private rent.",
+  "Look for private housing early (HousingAnywhere and Facebook groups are used), and watch out for scams.",
+  "Arrive a week or more before classes and join the ESN Ljubljana WhatsApp group, where most events and trips are announced.",
+  "Get a few backup courses pre-approved: the first week is a drop-off period where you can try courses and switch easily.",
+  "Use the BONI meal coupons (eating out costs 0-4 euros), the free faculty fitness classes, and the cheap weekend public transport and rental cars to explore the country."
+ ],
+ "top_warnings": [
+  "ECTS figures say little about workload, which varies a lot between courses.",
+  "Administration can be chaotic and information comes late, so ask questions and keep your own overview.",
+  "Exams are often short, closed-book and handwritten, and some courses have mandatory lectures.",
+  "Most social life is with other exchange students; contact with Slovenian students is limited.",
+  "University dorms are too few to rely on, and course places are first come, first served."
+ ],
+ "courses": [
+  {
+   "host_course": "Gynaecology and Obstetrics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Gynaecology and Obstetrics clinical practice",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Three weeks of clinical practice.",
+   "semester": "Spring 2025",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "General paediatrics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Clinical paediatrics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Practical Medical Genetics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Lecture and exam dates are arranged with the professor and other students, so it is very flexible.",
+   "semester": "Spring 2025",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Cosmopolitan Democracy",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Indicators of social development",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "International protection of minorities",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "European Union as a global actor",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Booked alone on HousingAnywhere and paid more than many others; many students found places after arriving. Bezigrad is near the economics faculty."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found through websites provided by the host university."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Shared with two friends; the host gave very little guidance."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "The host offered little help; found through someone who had been to Ljubljana before."
+  },
+  {
+   "type": "Private shared accommodation with other students in the centre",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found via a tip from a former AU exchange student and signed in early November before confirmation; dorm rooms are mostly shared and scarce."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found through friends who had studied there the year before."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "The AU exchange coordinator connected the student with another exchange student looking for a roommate, three months before arrival."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Started in a shared student room and found a private room with other students within three weeks."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on HousingAnywhere in November; tutors in Ljubljana helped with general housing questions."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Found via a Facebook group; the university did not help."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Applied for a dorm room together with the university application in March; first come, first served."
+  },
+  {
+   "type": "Private room in the Krakova area, south of the centre",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found on HousingAnywhere, recommended by the university; ESN also helps people find housing."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Slovenia - University of Ljubljana - Business Administration, Economics (182286).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "AU's information about exchange and the course selection procedure could have been clearer."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Business Administration, Economics (182286).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up opens on one specific day and is first come, first served."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Business Administration, Economics (182286).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were very different from Danish ones: usually 45 minutes, closed-book and handwritten."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Business Administration, Economics (182286).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Level and workload varied greatly between courses, from weekly multi-hour assignments to almost nothing, with little reading."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Business Administration, Economics (182286).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Booking housing alone online meant paying more than many other students."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Education (458256).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There was a lot of paperwork back and forth between the host and home university."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Education (458256).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "It was somewhat difficult to find a place to stay, and the host gave very little guidance."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Education (458256).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses applied for no longer existed, so new ones had to be chosen after arrival."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Education (458262).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host university offered little help with housing."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Education (458262).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Lectures were mandatory."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "costly",
+   "paraphrase": "The AU coordinator was on sick leave with no replacement, so the paperwork was delayed from March to the end of June."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Confirmation from the host only arrived at the end of November, two and a half months before arrival."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "A changed schedule meant the extra clinical practice needed for enough ECTS required staying until mid July, with six weeks without courses during the semester."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing is in high demand with scams around, and the university dorms are too few to rely on even when applying early."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Clinical practice was much less hands-on than at home, especially on the gynaecology and obstetrics wards."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exam dates in the schedule were not always accurate and could extend beyond the stated weeks."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "The administration was somewhat chaotic and required patience."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255545).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local and international students in the courses stayed somewhat divided."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255563).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "The organisation was somewhat chaotic, so it helped to keep your own overview."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (255563).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There were few social activities with local students."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (380613).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Information arrived very late, which made some things confusing at first."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (380613).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The student felt they would have learned more academically by staying at home."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (380613).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Had little contact with local students."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (381665).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Applying for grants took longer than expected."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (381665).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Communication from the university to Erasmus students was lacking, so a lot spread by word of mouth."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (381665).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Was given a shared student room and moved to a private room within three weeks."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (381665).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integration with locals was harder than with Erasmus students."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (502090).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course places are first come, first served, although this is not stated."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Medicine (502090).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Information was sometimes lacking, so students had to email the course secretary or international office."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (142569).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Because of COVID-19 the introduction week was almost non-existent, which made the start at university hard."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (142569).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university did not help with housing."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (142569).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses carried different ECTS but seemed to require the same amount of work."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (142569).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Hardly interacted with Slovenians apart from a few classmates."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (344024).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Teacher quality and course demands varied a lot and ECTS made little sense, for example a 4 ECTS course needed a 15-page paper, a presentation, a defence and an exam."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (344024).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Had little contact with local students, and being far from home could feel lonely."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (618452).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Listed ECTS had no link to workload, and professors often did not know how many ECTS their course was worth."
+  },
+  {
+   "report_file": "Slovenia - University of Ljubljana - Political Science (618452).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Did not become close with Slovenian classmates."
+  }
+ ]
+}

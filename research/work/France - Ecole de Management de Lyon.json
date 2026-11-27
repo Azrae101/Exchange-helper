@@ -1,0 +1,301 @@
+{
+ "name": "Ecole de Management de Lyon",
+ "country": "France",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "Five Business Administration and Economics students (2021-2025) all rated emlyon 4 or 5 out of 5. They liked the new, well-equipped campus in the 7th arrondissement, specialised courses (sustainability, CSR, AI and business), many student and Erasmus events, and travelling around France from Lyon. Courses were found easier than at BSS, but attendance is mandatory, course lists come out late (July), the school is slow to answer emails, and private housing is hard to find. Rent was mostly 4,000-5,000+ DKK a month and total costs were often above 7,000 DKK.",
+ "top_tips": [
+  "Start looking for housing as soon as you are accepted: Airbnb in March/April worked well, while rooms from July onwards are nearly impossible to find. Urban Séjour, LiveInFrance, Studapart and Facebook were also used.",
+  "Live in central Lyon (the peninsula, Jean Macé, the 3rd arrondissement) and avoid La Guillotière.",
+  "Use the school's Zoom sessions with the international advisor instead of email; answers by email can take weeks, and she can help change courses.",
+  "Join the big WhatsApp group, the Erasmus network and the introduction days, and get the Lydia payment app early since event tickets are sold through it.",
+  "Book French trains well in advance or use Flixbus or BlaBlaCar to keep travel costs down."
+ ],
+ "top_warnings": [
+  "Host course lists and course registration come late (July), which delays AU pre-approval.",
+  "Finding private housing is hard and expensive, and some agencies charge large fees.",
+  "emlyon is slow to answer emails and requires a lot of administrative tasks before arrival.",
+  "Attendance is mandatory, and courses may not be changeable after they start.",
+  "It is harder to integrate with French students, and some international students found French students did little in group work."
+ ],
+ "courses": [
+  {
+   "host_course": "Organizing Social Innovation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "AI & Business",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Operations Strategy",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Personal Selling in the Age of AI",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Innovation & Entrepreneurship",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Negotiating Complex Trade Situations",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Green Finance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Entrepreneurial Finance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Global Strategy",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Leading Strategic Change",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Nonmarket Strategy",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economic Strategy and Competitiveness",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "CSR Reporting",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Especially engaging, with guest lectures.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Sustainable Corporate Governance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "One-bedroom apartment",
+   "monthly_cost": "About 8,000 DKK",
+   "tip": "Found in February and negotiated down from about 9,200 DKK; much cheaper places can be found on LiveInFrance or Facebook."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found on Airbnb and Booking.com in the summer, easier than expected."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Very hard to find; start as early as possible, as rooms from July are nearly impossible. The university's link was no help."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found through Urban Séjour; start the search early."
+  },
+  {
+   "type": "Private room in a long-term Airbnb rental",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Signed in April when there were many good offers; the school held webinars about Studapart, and some agencies charge hefty fees."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (424507).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host school was very slow to reply to emails, sometimes taking three weeks."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (424507).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The school arranged few activities, and the two-hour introduction day repeated information from earlier Zoom calls."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (424507).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Paid about 8,000 DKK a month for a one-bedroom apartment to avoid spending time searching for a cheaper one."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (424507).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Warns against living in the Guillotière area."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553316).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "The host's course list came out late, so preparation required patience."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553316).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was harder to integrate with local students than with internationals."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553316).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus area was not a nice place to live, so the student lived elsewhere."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553344).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Keeping up with all the administrative tasks emlyon required was stressful."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553344).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Finding accommodation was very hard, and the platform the university linked to did not help."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553344).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is mandatory, and courses could not be changed after arrival."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553443).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Course selection only opened in July, which delayed getting course approvals."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553443).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Finding accommodation was a jungle and needed an early start."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (553443).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Online courses are mainly reserved for full-time students, who get priority, and courses could not be changed on arrival."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (74886).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Event tickets are bought through the Lydia app, which ideally needs a French phone number and bank account."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (74886).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Some students still had no long-term housing after arriving, and some agencies charge hefty administration fees."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (74886).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Tickets for popular student events sold out quickly on a first-come basis."
+  },
+  {
+   "report_file": "France - Ecole de Management de Lyon - Business Administration, Economics (74886).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "French students contributed little to group work, leaving it to the international students."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "name": "Oikonomiko Panepistimio Athinon (OPA)",
+ "country": "Greece",
+ "report_count": 9,
+ "recommend_yes": 9,
+ "recommend_total": 9,
+ "summary": "Nine Business Administration and Economics students (autumn semesters 2021-2025) all rated their stay 4 or 5 out of 5. They valued the very active ESN AUEB student network with an introduction week, buddies and an island trip, free meals in the canteen for Erasmus students, warm weather and a low cost of living. The academic level was described as low, with mandatory attendance (about 4 absences allowed), paper exams, classes only with other international students and little contact with Greeks. Several warned about unsafe areas, demonstrations at the university and a late semester that runs into February; monthly costs were mostly 3,000-5,000 DKK, though a few spent over 7,000 DKK.",
+ "top_tips": [
+  "Get more courses pre-approved than you need: you can change courses in the first weeks, but there is no time to get new ones pre-approved then, and class schedules (where overlaps are not allowed) appear only after sign-up.",
+  "Find housing through the Erasmus Facebook groups, studyinathens, Erasmusu or Errathens; Kypseli and the streets near Victoria station are popular, but avoid the west side of Marni street and Omonia.",
+  "Join the ESN AUEB groups and take part in the introduction week and buddy programme: this is where the social life happens.",
+  "Apply for the free canteen meals and the student card early, and buy a monthly metro card of about 13 euros.",
+  "Apply for grants in good time; life with travel costs more than many expect."
+ ],
+ "top_warnings": [
+  "Attendance is mandatory for Erasmus students, with only about 4 absences allowed per course, and exams are on paper, often multiple choice.",
+  "The academic level is low and Erasmus students only have classes with other internationals, so there is little contact with Greek students.",
+  "The area around the university and parts of the city are unsafe at night, and demonstrations, a bomb threat and even tear gas on campus were reported.",
+  "The semester runs from late September to mid February and can overlap with the next semester at AU.",
+  "Greek administration is slow and informal, with information and course lists arriving late and at short notice."
+ ],
+ "courses": [
+  {
+   "host_course": "Public Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Recommended for its workload.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Innovation in Organizations",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Mainly a group project; recommended.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Recommended.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Entrepreneurship",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Mainly a group project; recommended.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Not recommended by one student; taken by another.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Advertising & Communication Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Retail",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Sales Promotion",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economics of Globalization",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Greek language course",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Can be attended without being in the learning agreement.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found late via a private landlord advertised through the university; paid about 600 euros while typical Athens rents are 300-350 euros."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found through the host university."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on AirBnB early in the process."
+  },
+  {
+   "type": "AirBnB shared with two other AU students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Cheaper than the new university-linked dorm (about 4,500-5,000 DKK); avoid Omonia and Marni street, many students live near Victoria station or in Exarchia."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found in an Erasmus housing group on Facebook in April; the flats on the university's housing website were not as nice. Kypseli, near the university, is recommended."
+  },
+  {
+   "type": "Private room in a flat shared with students",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Found via Facebook groups linked by the university about two months ahead; do a video call with the landlord to avoid scams. Others used stayinathens."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on HousingAnywhere, which had high fees; live within a 10-minute walk of the school or near a metro station."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found through Erasmusu; Errathens is good for big flats with many Erasmus students. Victoria, Kypseli and the bigger streets are popular; avoid the west side of Marni street."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "AirBnB apartment found a month before arrival; sites like studyinathens offer cheap rooms."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was confusing because of the many different deadlines and messages."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Did not realise how important grants were, as the stay cost far more than expected."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Found housing late and paid about twice the typical Athens rent."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was very low, and classrooms were noisy with no air conditioning."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Police warned about robberies around Victoria, and anarchists threw tear gas inside the school canteen during a demonstration."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (201155).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Barely spoke to any Greeks, and graffiti on campus told Erasmus students to go home."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (218476).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Received little information before departure, apart from contact from a buddy."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (218476).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Did not dare change courses after arrival because getting new courses approved takes so long."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (218476).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Greek students were not welcoming towards Erasmus students, and no courses were shared with them."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (218476).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Athens felt unsafe in parts, with demonstrations at the university and a bomb threat in the first week."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (329682).pdf",
+   "semester": "Autumn 2023",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "The Athens semester starts and ends late, which can interfere with studies back in Denmark."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (329682).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was little integration with local students."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (344028).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host university was slow to send information about courses."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (344028).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The learning agreement and other documents were confusing to navigate."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (344028).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Formal course sign-up happened during the semester, as the host was relaxed about times and deadlines."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (344028).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Lectures were compulsory, with only four absences allowed per course."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (344028).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Courses were only with other international students, so there was little contact with local students."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449952).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance was mandatory with only four absences before failing, and all exams were on paper."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449952).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Erasmus students do not usually share courses with Greek students."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449968).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course list was updated late, and the timetable only appeared after sign-up, with overlapping classes not allowed."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449968).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "The student card, needed for free meals, could take up to a month."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449968).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing found through Facebook groups carries a risk of scams."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449968).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Meeting local students took real effort because classes were not mixed and schedules differed."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (449968).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Course work was much less demanding, partly because many exams were multiple choice."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There were many documents and registrations, and the host sometimes asked for things at short notice."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses can be changed in the first three weeks, but new courses cannot be pre-approved within that window."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The housing platform charged high fees, and the flat was further from the school than ideal."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Greek society is less digital and organised, with more bureaucracy."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic standard was well below Danish level."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (559090).pdf",
+   "semester": "Autumn 2025",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "The semester runs until mid February and overlaps with the next AU semester, which was stressful."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (85597).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "The university was disorganised and information sharing was sometimes very poor."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (85597).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is compulsory for Erasmus students, and exams are on paper and mostly multiple choice."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (85597).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "All classmates were other Erasmus students; the only locals met were the buddies."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (89826).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Preparation was slow, with a lot of waiting."
+  },
+  {
+   "report_file": "Greece - Athens University of Economics and Business (AUEB) - Business Administration, Economics (89826).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "The area around the university can be shady at night."
+  }
+ ]
+}

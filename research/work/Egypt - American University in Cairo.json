@@ -1,0 +1,101 @@
+{
+ "name": "American University in Cairo",
+ "country": "Egypt",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two students went to the American University in Cairo in autumn 2022 and autumn 2024, and both rated the stay 5 out of 5. They valued meeting people from very different cultures, trips around Egypt, the beautiful campus with sports facilities, and in one case excellent graduate courses in Islamic studies. The hard parts were paperwork with little help, late admission, too few dorm places despite promises, a chaotic airport pickup, and New Cairo's remote, car-based location; one student found undergraduate teaching very low level. Monthly costs were 2,000-5,000 DKK, with rent 2,500-3,500 DKK.",
+ "top_tips": [
+  "Be ready to find your own housing: dorm places are scarce. Many stay in an Airbnb for the first month and view apartments locally; WhatsApp and Facebook groups help.",
+  "Consider living in Maadi or Heliopolis; New Cairo is quiet but car-based, while downtown or Zamalek means long commutes in heavy traffic.",
+  "Bring euros to pay for the visa; Danish kroner were not accepted.",
+  "Check the language of instruction for each course, since it may be Arabic, English or a mix.",
+  "Make sure yourself that your documents reach the host and that you apply on time."
+ ],
+ "top_warnings": [
+  "Dorm places were promised to all but given to very few, and admission came after the housing deadline.",
+  "The application paperwork is heavy and you get little help with it.",
+  "The university is in New Cairo, one to two hours' drive from central Cairo.",
+  "One student found the undergraduate teaching level very low, comparable to Danish upper secondary school.",
+  "The university airport pickup was chaotic, with drivers who did not speak English."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Housing was promised to everyone but fewer than 10% got a residence place; if not on campus, look for a flat in Cairo, preferably Zamalek."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Did not get into the dorms and found a place through a local contact; most people stay in an Airbnb for a month and view apartments before renting."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (218472).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "The paperwork was awful and the student had no help, having to make sure the documents were sent to the host on time."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (218472).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The university's airport pickup was a mess, with staff who did not speak English."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (218472).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The university promised residence places to everyone, but fewer than 10% got one."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (218472).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level of undergraduate courses was very low, comparable to Danish secondary school."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (218472).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus in New Cairo is one to two hours' drive from Cairo."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (424672).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "The admission answer came at the end of July, after the deadline for university housing, so the student had to find an apartment before arriving."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (424672).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa fee had to be paid in euros, even though kroner were said to be accepted."
+  },
+  {
+   "report_file": "Egypt - American University in Cairo - all subjects (424672).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "New Cairo is car-based and half-empty, while central areas mean long commutes in heavy traffic."
+  }
+ ]
+}

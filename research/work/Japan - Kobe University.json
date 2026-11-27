@@ -1,0 +1,295 @@
+{
+ "name": "Kobe University",
+ "country": "Japan",
+ "report_count": 7,
+ "recommend_yes": 6,
+ "recommend_total": 7,
+ "summary": "Seven students (Japan Studies and Business Administration/Economics, 2022-2024) rated Kobe 4 or 5 out of 5, except one who gave 3 because the academic and English level was lower than hoped. They valued the cheap university dorms (mostly under 2,500 DKK a month), the cheap cafeterias, the mountain campus with great views, the personal tutor and the easy travel to Osaka, Kyoto and the rest of Japan. The hard parts were stressful paperwork, pre-approving courses when the full course list only appears after arrival, few courses in English, a campus far from the city centre and difficulty befriending Japanese students. Monthly costs were mostly 3,000-5,000 DKK, though two spent over 7,000 DKK.",
+ "top_tips": [
+  "Do not over-plan your courses: the full list and availability are only known after arrival, so get extra courses pre-approved and make several possible timetables.",
+  "If you want courses from other faculties, ask early, since each faculty has its own deadlines and process and changing later is hard.",
+  "Apply for Japan-specific grants such as the Sasakawa Foundation grant and the JASSO scholarship, and ask former Kobe students about others.",
+  "Take the university dorm offer; it is cheap, and a dorm in Sumiyoshi lets you walk to campus instead of paying for transport.",
+  "Use your Japanese tutor, international events, language exchange and clubs to meet local students, and plan classes on a few days to free up time for travel."
+ ],
+ "top_warnings": [
+  "Course availability changes at the last minute and the full list comes only after arrival, so AU pre-approval often has to be redone.",
+  "Few courses are taught in English, and courses in Japanese are too advanced for most exchange students.",
+  "Little is done to integrate international students, and Japanese students are hard to befriend without fluent Japanese.",
+  "Much of the admin, dorm guidance and paperwork is only in Japanese, and dorm check-in has a short fixed window.",
+  "The campus is on a mountain far from the city centre, so commutes can be long."
+ ],
+ "courses": [
+  {
+   "host_course": "Japanese language courses",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Fourth-year Japan Studies students cannot get ECTS for them; choose a higher level if unsure, since stepping down is easier than moving up.",
+   "semester": "Spring 2023",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Chosen in the application by ranking three options from a university list before departure."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "University residence, applied for together with the rest of the application."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "A room is not guaranteed and the answer came only in mid March; the Sumiyoshi dorm is cheap and within walking distance of campus."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Provided by the university; guidance was mainly in Japanese, and the kitchen and bath were shared with three others."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "The university offered a room in a dormitory."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Assigned by the university without a choice of dorm, but good value for money."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Apply for university housing before departure."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Japan - Kobe University - All subjects (145086).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "COVID-19 entry procedures before settling in Japan were sometimes very trying."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (145086).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The orientation meeting did little to welcome international students."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (145086).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Very little was done to help international students into campus social life, compared with other universities."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (145086).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "School life was busier than the student was used to."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (283298).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The preparation phase was stressful."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (283298).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "There were few courses in English, and courses in Japanese are not aimed at exchange students and may be too advanced."
+  },
+  {
+   "report_file": "Japan - Kobe University - All subjects (283298).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students were harder to befriend than international students."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "Preparation was hectic, with many deadlines and official documents and sometimes little time to prepare them."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses changed during and after the application, despite the pre-approval."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The embassy said the visa would take a week, but it was ready the next day, so the second trip to Copenhagen was unnecessary."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Dorm rooms were not guaranteed and the answer came only in mid March, shortly before arrival."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Dorm check-in was limited to three days, no one at the dorm spoke English, and the introduction week's English level was low."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses run in quarters, so some must be signed up for twice, and each faculty has its own deadlines and process."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281536).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level and the English level of the courses were lower than hoped."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Pre-registering courses felt like a waste of time, as availability was only known after arrival."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "There is a hard divide between faculties, and courses from other faculties cannot be added on arrival without early permission."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Housing guidance was mainly in Japanese, and talking with local students was hard without fluent Japanese."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The university is on a mountain, far from the city centre."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "A small shared dorm unit gave few chances to meet new people."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (281540).pdf",
+   "semester": "Spring 2023",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "minor",
+   "paraphrase": "Fourth-year Japan Studies students cannot get ECTS for the Japanese language classes."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (367626).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "It was hard to get information on courses before arrival, which made pre-approval stressful."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (367626).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Many forms on arrival had to be written in Japanese, which needed the tutor's help."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (367626).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was difficult to meet local students."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (458274).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "The window for AU pre-approval did not line up with course registration at Kobe."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (458274).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course availability changed at the last minute."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (458274).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The commute to the university can be long."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (475152).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Few courses were available, and the detailed course descriptions AU requires were hard to obtain."
+  },
+  {
+   "report_file": "Japan - Kobe University - Business Administration, Economics (475152).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "The language barrier with local people was very present."
+  }
+ ]
+}

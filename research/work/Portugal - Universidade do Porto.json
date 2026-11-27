@@ -1,0 +1,290 @@
+{
+ "name": "Universidade do Porto",
+ "country": "Portugal",
+ "report_count": 6,
+ "recommend_yes": 6,
+ "recommend_total": 6,
+ "summary": "Six Business Administration and Economics students (2020-2025) at the economics faculty (FEP) all rated Porto 4 or 5 out of 5. They loved the city, the friendly Portuguese, low travel costs, the active ESN and Erasmus scene, and courses taught by practitioners or in new methods. The hard parts were a different system with mandatory attendance, paper and closed-book exams, and continuous-assessment tests that some found much harder than the classes (several Erasmus students failed Economic Growth and Financial Markets), plus little contact with local students and limited housing help. Rent ranged from 2,500 to over 5,000 DKK a month, with total costs mostly 5,000-7,000+ DKK.",
+ "top_tips": [
+  "Study steadily through the semester: most courses use two or three tests (each counting around half) rather than one final exam, and the tests can be harder than the classes.",
+  "Read course descriptions carefully for required prior knowledge, and check for timetable clashes between courses.",
+  "Join the buddy programme to meet local students, and get an ESN/ELP card for the Erasmus events.",
+  "Find housing early through Facebook groups, Airbnb or commercial dorms such as Nido; you may need a Portuguese tax number (NIF) to rent an apartment.",
+  "Houses often lack central heating, so bring warm clothes for the damp winter indoors."
+ ],
+ "top_warnings": [
+  "Exams are on paper and closed-book, attendance is mostly mandatory, and tests can be much harder than the exercises in class.",
+  "Many classes are only for Erasmus students, so contact with local students is limited.",
+  "The university offers little help with housing, and many housing websites are not transparent.",
+  "Course descriptions come out late, and both the host and AU can be slow to respond, so allow extra time for pre-approval and admin.",
+  "The FEP campus is outside the city centre, though well connected by metro and bus."
+ ],
+ "courses": [
+  {
+   "host_course": "Investment Banking (2MiF28)",
+   "ects": 3,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Numerical Methods (2ME22)",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economics of Organisations (2M3E01)",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Optimization (2MDA07)",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economic Modelling (2ME25)",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Business Analytics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economics and Public Growth",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Trade",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Financial Markets",
+   "ects": null,
+   "recognised_as": null,
+   "note": "An Autumn 2023 student reported that around a quarter of Erasmus students failed, as the exams were much harder than the lectures.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economics Seminar",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Economic Growth",
+   "ects": null,
+   "recognised_as": null,
+   "note": "An Autumn 2023 student reported that around a quarter of Erasmus students failed, as the exams were much harder than the lectures.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room in a new private dormitory",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found online; own kitchen and bathroom, with a shared pool and gym, close to campus."
+  },
+  {
+   "type": "Private apartment rented alone",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through a rental website without help from the university; a NIF may be needed to rent."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found through Facebook groups in June; the university also sends trustworthy housing websites. Expect cold, humid houses in winter."
+  },
+  {
+   "type": "Commercial dormitory (Nido)",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "The university offered limited help and many websites were not transparent, so a commercial dorm was chosen."
+  },
+  {
+   "type": "Private room in a shared apartment",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on Airbnb, shared with two other guests."
+  },
+  {
+   "type": "Private room in a private student residence",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found online and through the host's recommendation two months before leaving; most residents were Portuguese or Brazilian."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (323570).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "Exams were much harder than the classes, and around a quarter of Erasmus students failed Economic Growth and Financial Markets; the student nearly failed both."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (323570).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Erasmus students mostly kept to themselves rather than mixing with locals."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (446556).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university gave no help with housing, and renting an apartment may require a NIF."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (446556).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Several courses ran at the same time, so the schedule had to be adjusted."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (46592).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Most houses lack central heating, so homes are cold and humid in winter."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (46592).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is mostly mandatory and all exams are closed-book, unlike in Denmark."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (46592).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Many sports and student activities were cancelled or moved online because of Covid-19."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Responses from the host university took a long time, so extra time is needed."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Would have liked to know earlier how to correctly register the move abroad in the Danish CPR system."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Courses assumed prior knowledge that the student had to teach themselves after arriving."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university gave limited housing help and most rental websites were not transparent."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Contact with local students is limited unless you join the buddy programme."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558168).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is far from the city centre, though well served by metro and bus."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558238).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Getting enrolled in courses took a lot of emails back and forth with the host."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558238).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "All exams were on paper and attendance was mandatory, which the student wished they had known."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (558238).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Had no interaction with local students because all classes were only for Erasmus students."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (81946).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "AU took a very long time to decide on course approvals and judged courses mainly on listed literature, not other teaching methods."
+  },
+  {
+   "report_file": "Portugal - Universidade do Porto - Business Administration, Economics (81946).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Course descriptions were published rather late."
+  }
+ ]
+}

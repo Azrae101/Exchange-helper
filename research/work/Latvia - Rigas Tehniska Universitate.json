@@ -1,0 +1,135 @@
+{
+ "name": "Rigas Tehniska Universitate",
+ "country": "Latvia",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Engineering student (Nordtek) rated the stay 5 out of 5, mainly for the social life, a very active Erasmus team, cheap student-friendly city life and modern facilities. The paperwork was tough, courses can be cancelled or overlap, some teaching is old-fashioned, and it is hard to get close to Latvian students. Total costs were 4,000-5,000 DKK a month, with rent around 2,000-2,500 DKK.",
+ "top_tips": [
+  "Start the paperwork early; it is demanding but worth it.",
+  "Check your timetable for overlaps and have backup courses, since courses with too few students are cancelled.",
+  "Join the Erasmus team's weekly activities to build a social circle.",
+  "Take the initiative socially; locals tend to be reserved."
+ ],
+ "top_warnings": [
+  "The documentation process before departure is demanding.",
+  "Courses can be cancelled if too few students sign up, and timetables can overlap.",
+  "Some teachers use conservative, old-fashioned teaching methods.",
+  "Integrating with local students is hard; many are not comfortable in English."
+ ],
+ "courses": [
+  {
+   "host_course": "Start-up Development",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Technical Thermodynamics and Heat Exchange",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Engineering Mechanics Problems",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Construction of Machines and Mechanisms",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Introduction to Non-linear Dynamics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Resistance of Materials (part 1)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "History and Culture of Latvia",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  },
+  {
+   "host_course": "Latvian Language Course for Foreigners",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering (Nordtek)"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": null
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Latvia - Riga Technical University - Engineering (Nordtek) (615659).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The documentation process before departure was tough."
+  },
+  {
+   "report_file": "Latvia - Riga Technical University - Engineering (Nordtek) (615659).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "A grant from IDA had been awarded but not yet paid out at the time of the report."
+  },
+  {
+   "report_file": "Latvia - Riga Technical University - Engineering (Nordtek) (615659).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses can be cancelled if too few students sign up, and the student's courses overlapped at first."
+  },
+  {
+   "report_file": "Latvia - Riga Technical University - Engineering (Nordtek) (615659).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Some teachers preferred conservative, old-fashioned teaching that did not always work well."
+  },
+  {
+   "report_file": "Latvia - Riga Technical University - Engineering (Nordtek) (615659).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to integrate with Latvian students, many of whom are not comfortable speaking English."
+  }
+ ]
+}

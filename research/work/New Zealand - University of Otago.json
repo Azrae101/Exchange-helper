@@ -1,0 +1,138 @@
+{
+ "name": "University of Otago",
+ "country": "New Zealand",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three students (one from Business Administration and Economics) went to Otago in Dunedin in 2023-2025 and rated it 4 or 5 out of 5. They praised the smooth arrival and orientation week, UniFlats housing with a Kiwi host, the free gym and many clubs, easy courses that leave time to travel, and New Zealand's nature. The hard parts were a long preparation phase with visa and grant applications, old and run-down student housing in a party-heavy area, and getting used to assignments through the semester. UniFlats rent was 4,000-4,500 DKK a month, and total costs were 6,000 to over 7,000 DKK.",
+ "top_tips": [
+  "Apply for UniFlats: utilities and heating are included, you live with other internationals and Kiwis, and you get a Kiwi host. State your preferences (for example social and outgoing) clearly in the application.",
+  "Avoid private apartments where heating is not included; many students there freeze in winter because heating is expensive.",
+  "Get many courses pre-approved by AU so you can switch more easily after arrival; 100-level papers leave time to travel.",
+  "Join clubs such as the Snow Sports Club and use the international students' Facebook group to start activity group chats.",
+  "Book the airport shuttle in advance, consider buying a car to travel and selling it at the end, and wait to buy your return ticket."
+ ],
+ "top_warnings": [
+  "Preparation is long, with visa, housing and especially grant applications taking time.",
+  "Student housing in North Dunedin is old, and the area has a big party culture with litter around.",
+  "Switching UniFlats after arrival requires a very good reason.",
+  "Grades come from assignments through the semester plus a final exam, which takes some adjustment; some courses such as MANT252 are heavy."
+ ],
+ "courses": [
+  {
+   "host_course": "MANT252",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Described as quite extensive; think twice before choosing it.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "MFCO103 Introduction to Communication Studies",
+   "ects": null,
+   "recognised_as": null,
+   "note": "100-level paper; described as great with an engaging teacher.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "MFCO101 Screen Form and Culture",
+   "ects": null,
+   "recognised_as": null,
+   "note": "100-level film and media paper with weekly film screenings.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "GLBL110 Introduction to Global Studies",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Room for creative projects.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "GLBL202 Global Storytelling",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Room for creative projects.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "UniFlats (university-owned shared house)",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Apply early following the university's newsletters; heating, WiFi, water and electricity are included, unlike in private flats."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "The university offered the accommodation, which made it very easy."
+  },
+  {
+   "type": "UniFlats shared with other students and a Kiwi host",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Assigned by the university; a good way to build a network quickly."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "New Zealand - University of Otago - Business Administration, Economics (324442).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Flats are very old and living standards in North Dunedin are below Aarhus, with a heavy party culture and litter."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - Business Administration, Economics (324442).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The airport is far from the city, and a car is very useful for travelling around."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - Business Administration, Economics (324442).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The MANT252 course was quite extensive."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - all subjects (380631).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation became stressful and hectic towards the end, with deadlines to keep track of."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - all subjects (380631).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Social life and integration were only okay, not great."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - all subjects (498196).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Applying for grants and scholarships was the most time-consuming part of a long preparation phase."
+  },
+  {
+   "report_file": "New Zealand - University of Otago - all subjects (498196).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Had to adjust to internal assessment and assignments throughout the semester instead of only a final exam."
+  }
+ ]
+}

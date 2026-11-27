@@ -1,0 +1,61 @@
+{
+ "name": "Lietuvos sporto universitetas",
+ "country": "Lithuania",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Sports Science student rated the stay in Kaunas 5 out of 5, valuing the courses, the body-testing labs, free sports facilities and friends from the campus dorm. Preparation took longer because there was at first no agreement between AU and the university, and timetables can clash because courses come from four different programmes. Living is cheap: under 1,500 DKK for a dorm room and 2,000-3,000 DKK a month in total.",
+ "top_tips": [
+  "Fill out documents as early as possible and ask when in doubt; help is available.",
+  "Ask a coordinator about your specific courses before you go, since courses come from four programmes and can clash in time.",
+  "Take the on-campus dorm offered by the university: it is cheap and a good way to make international friends.",
+  "Watch a basketball or football match in Kaunas."
+ ],
+ "top_warnings": [
+  "Timetable clashes are possible because courses are drawn from four different programmes.",
+  "A course can be cancelled before the semester if too few students apply.",
+  "Contact with local students is limited because they study in Lithuanian."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "Offered by the university, which also suggested alternatives; easy to get."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Lithuania - Lithuanian Sports University - Sports Science (318296).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Preparation took extra time because the university did not yet have an agreement with AU; this was later fixed."
+  },
+  {
+   "report_file": "Lithuania - Lithuanian Sports University - Sports Science (318296).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "One course was cancelled over the summer for lack of applicants, though it was easy to switch."
+  },
+  {
+   "report_file": "Lithuania - Lithuanian Sports University - Sports Science (318296).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses come from four different programmes, so two courses can be scheduled at the same time."
+  },
+  {
+   "report_file": "Lithuania - Lithuanian Sports University - Sports Science (318296).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Interaction with local students was limited because they studied in Lithuanian."
+  }
+ ]
+}

@@ -1,0 +1,1408 @@
+{
+ "name": "University Luiss Guido Carli",
+ "country": "Italy",
+ "report_count": 36,
+ "recommend_yes": 34,
+ "recommend_total": 36,
+ "summary": "36 AU students (14 Business Administration and Economics, 9 Law, 13 Political Science, 2021-2026) wrote about LUISS in Rome; 34 rated it 4 or 5 out of 5 and two rated it 3. They loved Rome, the food and the very active ESN social programme, and valued practitioner teachers and courses not offered at AU. The hard parts are finding housing in a tight, scam-prone market, unreliable public transport, an academic level many found below AU combined with mandatory attendance, group presentations and midterms, and limited contact with Italian students. Most reported total costs above 7,000 DKK a month, with rent usually above 5,000 DKK.",
+ "top_tips": [
+  "Start the housing search months ahead; Spotahome, Uniplaces, CasaLUISS, Airbnb deals agreed directly with the host, and flats passed on by previous AU students all worked.",
+  "Live within walking distance of your campus (Viale Romania for business and political science, Viale Pola for law), for example in Trieste, Salario, Parioli or near Piazza Bologna, since buses are unreliable.",
+  "Register for courses the day sign-up opens, as many courses have caps, and keep backups; you can try out and change courses in the first week.",
+  "Buy the ESN intro week pack and join the welcome activities; that is where most friendships form.",
+  "Apply for grants early (many funds close in mid-March); most students who applied received several."
+ ],
+ "top_warnings": [
+  "Housing in Rome is hard to find, expensive and full of scams; university housing is scarce, and several students were still searching weeks before or after arrival.",
+  "Public transport is very unreliable, so commutes can take up to an hour.",
+  "Attendance is mandatory and grades depend on presentations, group work and midterms, though many found the academic level lower than at AU.",
+  "LUISS publishes course lists and information late, and AU may reject courses changed after arrival.",
+  "Contact with Italian students is limited; many are hesitant to speak English and do not join exchange events."
+ ],
+ "courses": [
+  {
+   "host_course": "Data Visualization",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Internet and Network Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Policy Evaluation and Implementation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Population, Environment and Sustainability",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "The EU External Action",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Digital Finance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Corporate Governance and Sustainability",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Strategic Negotiation and Conflict Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Data and AI Labs",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Ethics of AI",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Neuromarketing",
+   "ects": null,
+   "recognised_as": null,
+   "note": "A topic not offered at AU; very interesting and useful for the thesis.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Key Topics in Marketing",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Global Organizational Design and HRM",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Customer Relationship Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Strategic Negotiation Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Machine Learning",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Data Science track; challenging, especially the second part, but passable.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Data Science with Python and R",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Data Science track; quite challenging, so pair it with lighter courses.",
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Climate Neutral and Smart Cities",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Management of Circular Economies",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Financial Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Corruption as a Policy Problem",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Social and Labour Market Regulation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Healthcare Policies in Europe",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Industrial Policy in the EU",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Arbitration",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Described as a very good course.",
+   "semester": "Autumn 2023",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "EU Competition Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "By far the heaviest workload but also the most interesting; taught by practitioners.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Media Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Not much law, but a great course.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "EU Law Before Courts",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Good course on basic EU law.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Organizations",
+   "ects": null,
+   "recognised_as": null,
+   "note": "One student dropped it as too much work for their interest; another completed it.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "European Private Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "European Administrative Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "International Arbitration - Law and Practice",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Diplomatic Law and Practice",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Italian Language Course",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Foundations & Frontiers of Sustainable Development & International Cooperation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Geopolitical Scenarios & Political Risk",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Migration & Development in the Mediterranean",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Russia & the International Order: History & Challenges",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Sociology of Terrorism & Political Violence",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Demography",
+   "ects": null,
+   "recognised_as": null,
+   "note": "From the master's programmes Policy and Governance in Europe / International Relations.",
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "International Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Hard at times but very rewarding.",
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Policy Evaluation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  },
+  {
+   "host_course": "Comparative Public Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Political Science"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found on casa.it but listed on Airbnb; agreeing a price directly with the owner avoided Airbnb fees."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via Spotahome in January."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Applied for university housing on the LUISS website as soon as applications opened."
+  },
+  {
+   "type": "Apartment shared with two others",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Arranged a four-month deal with a landlord found on Airbnb, secured in July after a long search; CasaLUISS cannot find enough rooms for everyone."
+  },
+  {
+   "type": "Apartment alone",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Spent three weeks in hostels and Airbnbs before finding it; using the university's help to find a room is advised."
+  },
+  {
+   "type": "Airbnb",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked around March; live in Trieste or close to the university."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Got the room through a previous AU student; most find housing via LUISS, Idealista or Airbnb."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via SpotAHome, where a university agreement gave a discount on the administration fee."
+  },
+  {
+   "type": "Private room in a local's home",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found on Roomgo as a last resort; university housing was very expensive and often shared rooms."
+  },
+  {
+   "type": "Airbnb shared with another AU student",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "A Uniplaces booking was cancelled in May, after which Airbnb worked well."
+  },
+  {
+   "type": "Airbnb shared with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through friends who had been on exchange in Rome before."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on Spotahome, which gives Erasmus students a discount code by email; university housing was expensive and scarce."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found on Spotahome; university student housing was so limited that no peers got a place."
+  },
+  {
+   "type": "Apartment shared with a friend",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found early on SpotaHome, recommended by the host university."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Took over the apartment of the previous semester's AU students."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found on Uniplaces in April; Trieste is a good area to live."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found through personal contacts, far cheaper than what other exchange students paid."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on Uniplaces."
+  },
+  {
+   "type": "Apartment",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "The university could not help; found through a private contact in Italy."
+  },
+  {
+   "type": "Private shared accommodation (Airbnb)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked in April; not recommended because of high prices. LUISS offers help."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via housing websites recommended by the university; areas near campus are expensive and scarce."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on SpotAHome, which was very easy."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on Spotahome; living in Trastevere was recommended, with an e-scooter pass for commuting."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Rented from the previous AU students' Airbnb host; the university also provides a housing guide."
+  },
+  {
+   "type": "Private shared accommodation with other students (Airbnb)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Ask pricey Airbnb hosts for a discount on a fixed five-month stay; they paid 700 euro per person a month."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found only around 1 September, a week before classes, which was stressful."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through a rental agent after a long search; use sites that verify the landlord."
+  },
+  {
+   "type": "Apartment through a rental agency",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via the agency Rent in Rome; searching early saves money."
+  },
+  {
+   "type": "Airbnb apartment, agreed privately with the host",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Agreeing directly with the host avoided Airbnb fees; they paid about 6,000 DKK per person a month."
+  },
+  {
+   "type": "Private shared accommodation (Airbnb)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Asked Airbnb hosts whether they rent long term; others used CasaLUISS."
+  },
+  {
+   "type": "Private shared accommodation (Airbnb)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found at the start of the year with other students."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Took over the previous semester's AU students' apartment; LUISS also has some on-campus housing and recommends websites."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through a friend; Parioli near campus is posh and expensive, San Lorenzo was suggested."
+  },
+  {
+   "type": "Private shared accommodation with another AU student",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via an acquaintance and confirmed around July; living in Parioli meant walking to campus."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found six months before departure through previous exchange students, close to campus."
+  },
+  {
+   "type": "Private shared accommodation with other students (Airbnb)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Recommended by a previous Erasmus student; central areas such as Prati, Trastevere or Monti were recommended."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (196097).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "It was sometimes unclear what the next step in the preparation was."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (196097).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Apartments in Rome are extremely hard to find if you wait too long."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (196097).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Gyms and fitness in Rome were expensive."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (310576).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The quality of teaching did not match Danish standards."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (310576).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Italian students did not really interact with the international students."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (323591).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host university gave housing guidance only a few weeks after applications opened, so the student had to act early alone."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (323591).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses fill up, so it pays to register as soon as possible."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (323591).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Some Italian students were not very good at speaking English."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (424513).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing in Rome was hard to find; after a long search a place was only secured in July, and CasaLUISS could not help everyone."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (424513).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Courses are graded continuously through tests, presentations and assignments, and attendance is formally mandatory."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (424513).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Changing courses after arrival means updating both the pre-approval and the learning agreement."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (424513).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Getting around Rome by public transport is challenging, so living near campus matters."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (433116).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Did not find housing before arriving and spent three weeks in hostels and Airbnbs before finding an apartment."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (433116).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was little academic introduction; the welcome weeks were mostly social."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (433116).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Courses were unstructured, with grades split between several group presentations and an exam."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (433116).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses were easy and the student learned little academically."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (433116).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local Italian students did not take part in the exchange students' social activities."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (446545).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was stressful with many tasks: Erasmus paperwork, housing, grants and applications."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (446545).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course times are scattered with no fixed slots, making it hard to fit all courses into the timetable."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (446545).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was much lower than in Denmark."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (511431).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction week organised with the Erasmus network had to be paid for."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (511431).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "LUISS's system of course channels and groups was confusing."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553319).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Many grant funds close for applications in mid-March, earlier than expected."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553319).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "costly",
+   "paraphrase": "Unreliable buses made the commute to campus take 45-70 minutes."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553488).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Finding a room in Rome was extremely hard, with many scams and overpriced offers; university housing was very expensive and often shared rooms."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553488).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses were fully booked right after registration opened."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553488).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport is very unreliable, so trips around the city take much longer than expected."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (553488).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Many local students seemed hesitant to speak English, making contact harder."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558164).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "An apartment booked through Uniplaces in February was cancelled in May, after most good places were taken."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558164).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up has a short window and many courses have caps, so you must register on the first day."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558164).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The data science courses, especially machine learning, were quite demanding."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558164).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport is not reliable; a bike was the easiest way to get around."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558229).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There were surprisingly many things to do before departure."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558229).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The arrival process was somewhat confusing and getting the needed information took own effort."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (558229).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Only four courses were available to choose from."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Little information was received before departure."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The orientation was online because of Covid, with no campus tour, so students had to find classrooms themselves."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "All courses relied on group projects, sometimes with assigned Italian groups who wanted to meet at weekends."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "University accommodation was expensive and so limited that none of the student's friends got a place."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integrating with Italian students was hard; many live with their parents and are less comfortable in English."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (81451).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Buses were very unreliable and often did not show up."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (82685).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Not all LUISS courses get approved by AU."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (82685).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Communication of deadlines and assignments was chaotic, with lots of group work, presentations and tests during the semester."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (82685).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Student housing was so limited that none of the student's peers got a place."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (82685).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport in Rome is unreliable, so living within walking distance helps."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (85595).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Getting courses approved was hectic and took a lot of work."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (85595).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Introduction events were far away and students had to arrange their own transport."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Business Administration, Economics (85595).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses carry fewer ECTS, so more courses are needed, each with projects, presentations and midterms."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (142592).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Preparation was stressful, with little help from the home university and slow replies from the host."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (142592).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction activities run by the Erasmus organisation lacked information and planning."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (142592).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Some professors were not proficient enough in English to teach at university level."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (142592).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Professors often seemed unprepared and syllabi were outdated."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (142592).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was no integration with local students, partly because the assigned buddy was away for the first six weeks."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (196098).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Information from the host university was somewhat confusing."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (196098).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses are allocated on a first-come, first-served basis."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (318295).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation took a lot of work while also balancing study and a job at home."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (318295).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Finding housing can be quite challenging, so you need to be quick."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (318302).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Social life faded over time as people grouped by nationality."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (322476).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university could not help find accommodation; a private contact was needed."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (558246).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The Airbnb apartment was expensive."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (558246).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Lectures were weaker than at AU and many law courses focused on political and philosophical aspects."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (558246).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is mandatory and grades include presentations and class participation."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (558246).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Not all local students are fluent in English, which made socialising and group work harder."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (568784).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation involved a lot of documentation."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (568784).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing near campus is very expensive and hard to find, while cheaper areas are far from campus."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (568784).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exam forms and teaching methods vary a lot from course to course."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (76733).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The welcome week run by the student association was expensive and poor, likely due to Covid."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (76733).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "With many courses needed, timetable clashes were hard to avoid."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (77382).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "The course catalogue was not published when 30 ECTS had to be planned for the application."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (77382).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course descriptions and class times can change after arrival, causing overlaps."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) 'Guido Carli' - Law (77382).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Introduction events were held far from the centre, causing transport problems, and the paid welcome pack was poor value."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (142578).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The course catalogue was published late."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (142578).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was generally low."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (142578).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students mostly kept to themselves."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (185787).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "Preparation was chaotic, with endless tasks and an AU system described as hopeless."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (185787).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Pre-approval worked badly: a course chosen at LUISS could be rejected by AU a month later, when it was too late to change."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (185787).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course registration was messy, with many last-minute changes."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (185787).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport is almost non-existent, so the commute to campus can be long."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (185787).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was low compared to AU."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (322494).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was only found around 1 September, less than a week before classes began, which was very stressful."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (322494).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Course quality varied widely between the master's programmes they belong to."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (322494).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Ended up spending time mostly with other Danes."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (322512).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was found through a rental agent only after a long and difficult search."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (322512).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport is poor and cycling is dangerous, so living within walking distance is best."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (381661).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Political science courses fill quickly, overlaps are hard to avoid, and fewer courses are offered in spring."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (381661).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The level is lower than at AU, but there are many midterms and assignments."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (433119).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Course registration happened very late because the university released the courses late."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (433119).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There was a lot to do before departure."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (433146).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "LUISS published information closer to deadlines than students are used to at AU."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (433146).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "There is strong competition for housing in Rome."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (433146).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Transport in Rome makes it important to live within reasonable distance of campus."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (446552).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "LUISS published the course list late, so information on course choice came close to the deadline."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (446552).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "There is strong competition for housing in Rome."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (498137).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There were many documents and application deadlines to keep track of."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (498137).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Accommodation in Rome can be difficult to find."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (498137).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The academic system was quite different from Denmark and felt overwhelming at first."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (558134).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Some courses differed a lot from their descriptions, and the exam form was changed in two courses."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (558134).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The attendance policy is strict and classes run from 8 am to 8 pm."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (558134).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport is very bad, so the trip to campus can easily take an hour."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (558232).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Some courses had several exams, which made the exam period pressured."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (558232).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The housing-portal discounts offered via LUISS had little worth taking, and late searchers risk living far from campus."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (612984).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The number of required documents felt like a lot of work."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (612984).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Mandatory attendance, many classes and midterm exams take a lot of time."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (612984).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to get close to Italian students, who take their studies very seriously."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (84915).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Infrastructure in Rome is poor, so housing should be near transport to campus or within walking distance."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (84915).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Some courses have a heavy load of presentations during the semester."
+  },
+  {
+   "report_file": "Italy - Libera Università Internazionale degli Studi Sociali (LUISS) ‘Guido Carli’ - Political Science (84915).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Local students were friendly but sometimes struggled with English."
+  }
+ ]
+}

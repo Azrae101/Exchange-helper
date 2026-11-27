@@ -1,0 +1,172 @@
+{
+ "name": "Åbo Akademi University",
+ "country": "Finland",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "Five students (Spring 2021-2026, including one from Art History) rated their semester in Turku 4 or 5 out of 5. They valued the cheap, good student lunches, low rent in student housing found easily through the university's guidance, many ESN and tutor activities, and flexible, understanding teachers. The hard parts were a lot of preparation, a sometimes patchy introduction, course catalogue entries that were not actually offered, and great difficulty getting to know reserved Finnish students. Monthly costs were 3,000-6,000 DKK, with rent of 2,000-3,500 DKK.",
+ "top_tips": [
+  "Apply for student housing (for example TYS) when the university emails you in the autumn; the Student Village is close to campus and cheap.",
+  "Language courses can count towards your ECTS, and through the open university you can take courses at other Turku universities; ask before getting your courses pre-approved.",
+  "Do not stress too much about the learning agreement, since courses often change; teachers will often let you join their courses if you ask.",
+  "Eat at the student lunch cafeterias, which are cheap and good, and use the cheap sports facilities.",
+  "Pack light: there are many vintage shops, and student kitchens are already equipped."
+ ],
+ "top_warnings": [
+  "Finnish students are reserved, so most friends will be other exchange students; the friendship programme started late for one student.",
+  "Some courses listed in the catalogue run in another semester, and some are taught in Swedish.",
+  "Preparation involves many steps and a lot of information, and some housing information online was outdated.",
+  "The introduction was uneven: one student was left without the expected tutor group.",
+  "Grades are not transferred back to AU."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation with exchange students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "The university showed where to look; living near a lake in the outskirts turned out nicer than expected."
+  },
+  {
+   "type": "Halls of residence off campus (TYS)",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Applied in the autumn before leaving as instructed by the university; the Student Village is close to campus and cheap."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "The university emailed how and where to apply; an offer came in October or November."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Arranged via the university; very easy."
+  },
+  {
+   "type": "Exchange student housing off campus",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Lived in a dorm only for exchange students that has since closed; many others lived in TYS housing."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Finland - Åbo Akademi Universitet - Art History (380683).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There were many tasks before departure and a lot of information to take in."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi Universitet - Art History (380683).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Did not know language courses could count towards the ECTS and would have taken one."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi Universitet - Art History (380683).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Poor communication meant the student arrived without the expected tutor group and had to join another."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi Universitet - Art History (380683).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses listed in the catalogue were not available because they ran in another semester."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi Universitet - Art History (380683).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Few courses with local students and reserved locals made integration with Finns hard."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (245520).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Made more international than local friends, and the friendship programme started too late in the semester."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (380573).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was somewhat confusing with many things to be done."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (380573).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Only learned after pre-approval that courses at other universities could be taken, and did not want to redo the process."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (380573).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Had to be at the host on 2 January, and would have liked more social activities at the start."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (380573).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integrating with local students was almost impossible because they were very reserved."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (612981).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Some information on the host websites, especially about housing, was outdated."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (612981).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Some courses are taught in Swedish."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (62486).pdf",
+   "semester": "Spring 2021",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The Finnish semester started early, so the exchange overlapped with the bachelor thesis deadline and learning agreement changes."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (62486).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Because of COVID-19, all but one course was remote and there was little contact with locals."
+  },
+  {
+   "report_file": "Finland - Åbo Akademi University - all subjects (62486).pdf",
+   "semester": "Spring 2021",
+   "stage": "After",
+   "category": "grades",
+   "severity": "minor",
+   "paraphrase": "Grades are not transferred to AU, although top grades seemed easier to get."
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "name": "Thammasat University",
+ "country": "Thailand",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two Business Administration and Economics students (autumn 2023 and 2024) both rated Thammasat 5 out of 5, mainly for life in Bangkok, travel in Southeast Asia, cheap campus food and the social life in residences full of exchange students such as Amarin Mansion. Courses were generally easy and partly first-year level, with midterms, group work and mandatory attendance (about four absences per course), though Intermediate Accounting was described as very hard. The hard parts were a lot of paperwork, strict and inflexible course deadlines, scattered information and limited contact with Thai students. Rent was 1,500-2,000 DKK a month and total monthly costs 3,000-5,000 DKK.",
+ "top_tips": [
+  "Live in one of the residences the university recommends, such as Amarin Mansion, Borom 15 Mansion or Sivalai Place, where many exchange students live.",
+  "Meet course registration deadlines exactly; the university is strict and will not make exceptions.",
+  "Check both your AU and private email often, since information and documents come through different channels; the coordinator answers emails well.",
+  "Arrive early and say yes to activities in the first weeks, when friendships form.",
+  "Use the Grab app to get around, and wait a month before renting a motorbike because the traffic is chaotic."
+ ],
+ "top_warnings": [
+  "Attendance is mandatory, with only about four absences allowed per course.",
+  "Course deadlines are strict, and changing courses on arrival may not be possible.",
+  "Many courses are easy or first-year level, while Intermediate Accounting is very hard.",
+  "Weekly group assignments in some courses make travelling harder.",
+  "Most social life is with other exchange students, with limited contact with Thai students."
+ ],
+ "courses": [
+  {
+   "host_course": "Intermediate Accounting",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Not recommended: very difficult, all by hand without aids, and the most time-consuming course.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Global Environment of International Business",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Not difficult; some assignments, little teamwork and a strict teacher.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Retail Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Interesting and easy, but with group assignments and presentations almost every week.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "International Marketing",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Recommended; easy to pass, with some midterms.",
+   "semester": "Autumn 2023",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Consumer Behavior",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Many of this student's courses were first-year courses.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Retail Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Digital Technology for Business",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Pricing and Profitability",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Business Opportunities in Thailand",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Lived first in Borom 15 Mansion, recommended by the university, about 20 minutes away with other exchange students; Sivalai Place and Amarin Mansion are similar. Later shared a house with pool in Trinity Complex with two others for about 10,000 DKK in total."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Found through the university; Amarin Mansion is highly recommended, with around 120 exchange students, even though the rooms are basic."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (329678).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Many documents had to be handed in, so email had to be checked often."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (329678).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course deadlines are strict with no flexibility, and courses could not be changed on arrival."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (329678).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Intermediate Accounting was very difficult and took far more time than the other, easy courses."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (329678).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Weekly group assignments in one course made travelling difficult."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (424479).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "A very different way of working in Thailand caused some problems with choosing courses."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (424479).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Information was not centralised, so both the AU and the private email had to be checked."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (424479).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Many courses were first-year courses and academically too easy."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (424479).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Attendance is mandatory in business courses, with only four absences allowed per course."
+  },
+  {
+   "report_file": "Thailand - Thammasat University - Business Administration, Economics (424479).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was limited contact with local students."
+  }
+ ]
+}

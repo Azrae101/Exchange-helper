@@ -1,0 +1,79 @@
+{
+ "name": "Centenary College of Louisiana",
+ "country": "United States",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One English student (spring 2024) rated the stay 5 out of 5, praising engaged teachers, a pretty campus, caring American students and the chance to join research conferences and a book project. The US visa was complicated and expensive, there is little public transport, and students were advised not to leave campus alone. The college's administration was lacking: there was no budget or representative for exchange students, and the student organisation ISA filled the gap. Dorm rent was above 5,000 DKK and total costs above 7,000 DKK a month.",
+ "top_tips": [
+  "Start the US visa early; it is complicated and expensive.",
+  "Make American friends with cars, as public transport is rare.",
+  "You may need four courses to reach enough ECTS, so avoid picking too many demanding ones.",
+  "Write to individual professors to get into their classes when finalising your course selection.",
+  "Join campus clubs and the ISA student organisation, which arranges trips and events."
+ ],
+ "top_warnings": [
+  "The US visa process is complicated and expensive.",
+  "Without a car it is hard to get around, and students were advised not to leave campus alone.",
+  "The administration offers little support for exchange students, with no budget and, at the time, no exchange representative.",
+  "Housing and living costs are high."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "The college assigned a room in its dormitories and handled everything."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Getting a US visa was complicated and expensive."
+  },
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Finalising courses after arrival meant writing to individual professors to ask to join their classes."
+  },
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Four courses may be needed for enough ECTS, which gets hectic if several are demanding."
+  },
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Good public transport is rare, so getting around depends on friends with cars."
+  },
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Exchange students were advised early on not to leave campus on their own."
+  },
+  {
+   "report_file": "US - Centenary College of Louisiana - English (370435).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The administration was lacking, with no budget for exchange students and no representative after the previous one left."
+  }
+ ]
+}

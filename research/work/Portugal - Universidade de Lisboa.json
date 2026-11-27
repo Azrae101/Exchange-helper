@@ -1,0 +1,176 @@
+{
+ "name": "Universidade de Lisboa",
+ "country": "Portugal",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four students wrote about the University of Lisbon: one from Biology at the Faculty of Sciences and three from engineering (2023-2025); all rated the stay 4 or 5 out of 5. They valued helpful staff and professors, interesting electronics courses, the Alameda campus area, the weather and the many Erasmus events. The hard parts were finding housing (the university has very few rooms), weak integration with local students, a short introduction at the Faculty of Sciences, and a slow application process. Rent was 4,000-5,000+ DKK a month, and total costs were 5,000-7,000+ DKK.",
+ "top_tips": [
+  "Start the housing search early: the university has very few rooms, but its list of recommended private rental companies (such as Coolivin) helps avoid scams.",
+  "Alameda and Arroios near the engineering campus, and Estrela/Príncipe Real, were recommended places to live.",
+  "Get a Navegante public transport card by going in person to a metro ticket office, which avoids needing a NIF.",
+  "Join Erasmus events, the Erasmus bar or the IST surf club to meet people; a Portuguese A1 course is offered to Erasmus students for a 75 euro fee.",
+  "Apply widely for Danish grants; the Green Travel top-up grant is an option if you travel overland."
+ ],
+ "top_warnings": [
+  "The university has almost no housing of its own, so students must find private housing themselves, sometimes before being accepted.",
+  "Integration with local students is weak; most friends are other internationals.",
+  "The application and acceptance process felt slow, with late confirmation.",
+  "Introduction activities vary: the Faculty of Sciences had only a one-hour introduction and few social events.",
+  "Host calendars can differ from AU, and some programmes use trimesters."
+ ],
+ "courses": [
+  {
+   "host_course": "Digital Systems Design",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering"
+  },
+  {
+   "host_course": "Systems on Chip",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering"
+  },
+  {
+   "host_course": "Ultra Low Power Circuits",
+   "ects": 6,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering"
+  },
+  {
+   "host_course": "Portuguese A1",
+   "ects": 6,
+   "recognised_as": null,
+   "note": "Offered to all Erasmus students for a 75 euro fee.",
+   "semester": "Autumn 2025",
+   "home_programme": "Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found two weeks before arrival via links on the university website; supply is limited, so start early on a small budget."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found without help; the host had almost no rooms and told students to sort it out themselves."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found on a flat-share website; the university lists private and public options. Many exchange students live around Alameda."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found on Coolivin three months before departure, a company on the university's recommended list, two minutes from campus."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Portugal - University of Lisbon - Biology, Molecular Biology and Molecular Medicine (511428).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "There was no direct help to find housing and accommodation was very limited."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Biology, Molecular Biology and Molecular Medicine (511428).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction day lasted only an hour."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Biology, Molecular Biology and Molecular Medicine (511428).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The faculty's student association held very few social events, making it hard to get to know people."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Biology, Molecular Biology and Molecular Medicine (511428).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Two courses from the learning agreement were changed during the stay after the student disliked them."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (322492).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Choosing the university and courses and uploading documents felt slow and difficult."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (322492).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Acceptance came late, so housing had to be found before knowing for sure the stay would happen."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (322492).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host had almost no rooms available and told students to find housing themselves."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (553268).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was busy, combining grant applications, house hunting, finishing the semester and planning overland travel."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (553268).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integration between international and local students was poor."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (558126).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Interacted little with local students, who already had their own social groups."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (558126).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "The transport card officially requires a hard-to-get NIF number, which can be avoided by ordering it at a metro ticket office."
+  },
+  {
+   "report_file": "Portugal - University of Lisbon - Mechanical Engineering, Electrical Engineering, Civil and Architectural Engineering Ms (558126).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university had very few dorm rooms, so housing was found through a recommended private company."
+  }
+ ]
+}

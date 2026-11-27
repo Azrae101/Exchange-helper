@@ -1,0 +1,135 @@
+{
+ "name": "Universidade Católica Portuguesa",
+ "country": "Portugal",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Business Administration and Economics students (2021-2025) at Católica in Lisbon all rated the stay 5 out of 5. They valued the large international student community, Erasmus social activities, surfing, a modern campus with a good library, and lots of group work. The hard parts were finding housing in a popular student city, a campus outside the centre, information arriving late, mandatory attendance with first-come course registration, and making Portuguese friends. Rent was 3,500-5,000+ DKK a month and total costs mostly 5,000-6,000 DKK.",
+ "top_tips": [
+  "Look for housing well in advance, as good places in Lisbon go fast; students used Inlife, Spotahome, Uniplaces and the host's list of websites.",
+  "Live in central Lisbon close to a metro line rather than near campus, since the buses are not reliable.",
+  "Be ready when the course portal opens: registration is first come, first served, and full courses are hard to change later.",
+  "Make sure courses do not overlap, because attendance is mandatory, and check whether exams fall in December or January.",
+  "If you are 23 or under, book an appointment for a NIF early; it is used to get free public transport and has a long waiting time."
+ ],
+ "top_warnings": [
+  "Housing is competitive and must be organised on your own.",
+  "The campus is outside the city centre with little to do nearby.",
+  "Information and course sign-up come late by Danish standards, though the school answers emails quickly.",
+  "Attendance is mandatory and popular courses fill up quickly.",
+  "Making Portuguese friends is hard; most friends are other internationals."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Booked through Inlife; start planning housing earlier than you think."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on Spotahome after comparing several websites, some listed in documents from the host."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found through Uniplaces; live in central Lisbon near the metro."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found via one of the many websites the host listed; good housing in Lisbon is booked very fast."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (174807).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Information from the university seemed scarce because things are planned close to the start of the semester."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (174807).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Wished housing planning had started earlier."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (432996).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Had to organise accommodation alone and recommends starting as early as possible."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (432996).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is outside the city centre, so the metro or bus is needed for venues and activities."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (553308).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Getting a NIF, needed for free public transport for those 23 or under, involves a long wait for an appointment."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (553308).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Buses are unreliable, so living near the metro and inside Lisbon rather than near campus is advised."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (77123).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses are first come, first served, and it is hard to change once full; overlaps must be avoided since attendance is mandatory."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (77123).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Lisbon is popular with students, so good housing is booked very quickly."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (77123).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is about 45 minutes from the city centre in an area with little to do."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (77123).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Covid meant half the teaching was online at first, making it hard to get to know classmates and professors."
+  },
+  {
+   "report_file": "Portugal - Universidade Católica Portuguesa (Lisboa) - Business Administration, Economics (77123).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Made no Portuguese friends, as locals already had their own groups."
+  }
+ ]
+}

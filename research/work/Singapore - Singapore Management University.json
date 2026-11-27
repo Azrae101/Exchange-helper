@@ -1,0 +1,96 @@
+{
+ "name": "Singapore Management University",
+ "country": "Singapore",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three Business Administration and Economics students rated their stay 4 or 5 out of 5, valuing the city-centre campus, helpful and clear communication from the university, a large Danish student community, and the chance to travel around Asia with a compact timetable. The hardest part was housing: SMU has no student housing and gives little help, and rent in Singapore is high. Courses are won through a bidding system with virtual dollars, which is confusing at first, but the academic level was described as manageable. Monthly costs were 6,000 DKK to more than 7,000 DKK, with rent above 5,000 DKK.",
+ "top_tips": [
+  "Arrange housing before you arrive, for example a shared flat through Dash Living with other AU students, and live near SMU or an MRT station.",
+  "Learn the bidding system before the July round; you can keep bidding, dropping and switching courses in the first weeks after arrival.",
+  "Use AU's list of previously pre-approved courses, and remember that course changes also need AU approval.",
+  "Pick courses on a few weekdays, or courses without exams, to free up time for travel.",
+  "Apply for grants early, as many have deadlines as early as March, and save up: living and travel costs are high."
+ ],
+ "top_warnings": [
+  "SMU offers no on-campus housing and little help finding a place, and Singapore rents are very high.",
+  "The course bidding system with virtual dollars is confusing, and popular courses may take weeks to secure.",
+  "After a short introduction, exchange students are largely left to manage on their own."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found by browsing online; SMU offered no campus housing and could not help. A shared flat in a complex with pool and gym beats a student hostel room."
+  },
+  {
+   "type": "Shared apartment with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through Dash Living, which includes cleaning; five students shared a small central flat for nearly 30,000 DKK a month in total. Start early."
+  },
+  {
+   "type": "Shared apartment with other AU students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through Dash Living; SMU only gives suggestions. Live near the city centre or an MRT station."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (310564).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Finding housing was stressful and expensive, and SMU offered no campus housing or help."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (310564).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course bidding system is easy to underestimate."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (424681).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The bidding system with virtual dollars was confusing, and courses were only settled 2-3 weeks into the semester."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (424681).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "money",
+   "severity": "costly",
+   "paraphrase": "Singapore is very expensive, with rent of nearly 30,000 DKK a month for a small flat shared by five."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (424681).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "After a brief introduction, students were largely left to manage on their own."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (425650).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "SMU has no student housing and gives no help beyond suggestions."
+  },
+  {
+   "report_file": "Singapore - Singapore Management University - Business Administration, Economics (425650).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Bidding for courses with virtual dollars was stressful the first time."
+  }
+ ]
+}

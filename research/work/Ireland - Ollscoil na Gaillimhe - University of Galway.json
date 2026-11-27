@@ -1,0 +1,160 @@
+{
+ "name": "Ollscoil na Gaillimhe - University of Galway",
+ "country": "Ireland",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Business Administration and Economics students spent an autumn semester in Galway between 2022 and 2025, rating it 4 or 5 out of 5. They liked the single compact campus, the many societies and the Erasmus society, group work with Irish students, the lively student city with its pubs, and the nature of Ireland's west coast. The main difficulty was housing: it is very hard to find, on-campus places are allocated by lottery, and the old Corrib Village had mould. Course registration happens in the first weeks after arrival, which some found unclear. Rent was 3,500 to over 5,000 DKK a month and total costs 5,000 to over 7,000 DKK.",
+ "top_tips": [
+  "Start looking for accommodation very early; locals are advised to search up to a year ahead, and on-campus housing is given by lottery.",
+  "Use the first two weeks of teaching to attend lectures in courses you are considering; you can change freely and courses rarely fill up.",
+  "Join societies and the Erasmus society to meet both local and international students.",
+  "Expect lots of group work with Irish students and essay-based exams that are more theory-focused than at AU.",
+  "Bring hiking boots for the many hikes on the west coast, and ask the host when anything is unclear; they answer quickly."
+ ],
+ "top_warnings": [
+  "Housing in Galway is very hard to find, even with guidance from the university.",
+  "Corrib Village on-campus housing is old and had mould problems.",
+  "Course sign-up only happens after arrival, and some courses students were told they could take turned out to be unavailable.",
+  "Information about when and how to register for courses and use the university profile was unclear to some.",
+  "Integration between international and Irish students is limited outside group work."
+ ],
+ "courses": [
+  {
+   "host_course": "MG3124 Human Resource Management: Global Practice",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "EC388 Environmental and Natural Resource Economics",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "MS414 Business Intelligence Analytics",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "EC369 Money and Banking",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "EC345 Health Economics",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "MK314 Media & Marketing Communication",
+   "ects": 5,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Business Administration, Economics"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through Facebook; the university gave guidance but it was still very hard to find anything."
+  },
+  {
+   "type": "Halls of residence on campus (Corrib Village)",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Very old with mould issues; not recommended unless nothing else is available."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Housing was arranged through the university."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "The host university offered a lottery for on-campus accommodation, which the student won."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (174764).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Accommodation was very difficult to find despite guidance from the university."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (174764).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was only a welcome speech and no introduction activities."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (174764).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up was only four weeks after the start, and the student did not know a language course could be chosen."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (179432).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The on-campus residence was very old and had mould problems."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (318222).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Some students found it very hard to find a place to live."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (318222).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses the students had been told they could take turned out to be unavailable."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (318222).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was little integration between international and local students apart from group work."
+  },
+  {
+   "report_file": "Ireland - National University of Ireland, Galway - Business Administration, Economics (553378).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Host information was unclear about when to register for courses and how the university profile worked."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "name": "Pontificia Universidad Católica de Chile",
+ "country": "Chile",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three Arts students (Spring 2021-2024) rated their semester in Santiago 4 or 5 out of 5, praising the green campus, helpful teachers, Spanish practice and the friends they made. Preparation was stressful: the host website and multi-step course sign-up were confusing, and in 2024 the host answered late and admitted students only in November. Courses demand more than in Denmark, with frequent exams, and one student warned of theft and air pollution in Santiago. Monthly costs were 4,000-6,000 DKK, with rent of 2,000-4,000 DKK.",
+ "top_tips": [
+  "Expect frequent exams and a heavier workload than at AU; you need several courses to reach your ECTS, but most students pass if they study.",
+  "Sign up for one extra course at the start, since you can drop it later.",
+  "Book a short Airbnb first and find a room once in Santiago, as online apartment scams are common.",
+  "Bring warm clothes for winter, since buildings are poorly insulated.",
+  "Barrio Italia and Lastarria are good areas for social life; the campus itself sits by a highway."
+ ],
+ "top_warnings": [
+  "The host can be slow to answer and admit students, leaving little time to book housing and flights.",
+  "Course sign-up is a confusing multi-step process, and not all department courses are open to exchange students.",
+  "Phone and computer theft is common, also on campus, and Santiago has heavy air pollution.",
+  "Local students are busy with heavy workloads, so most social life is with other exchange students.",
+  "Chile can be about as expensive as Denmark."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found via websites the university recommended."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Booked through Santiago Exchange, which the student would not recommend; book an Airbnb and look locally instead."
+  },
+  {
+   "type": "Apartment shared with a partner",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Arranged before arrival."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (264609).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Finding suitable courses and getting them approved was complicated and stressful, partly because the host website was hard to understand."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (264609).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up was a confusing, badly organised multi-step process."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (264609).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The university demands more than AU, and many classes are needed to reach the required ECTS."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (264609).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Chile was found to be about as expensive as Denmark, sometimes more."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (389243).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "The host did not respond for months and admitted students only in November, without saying its international coordinator had left, so housing and flights were booked at the last minute."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (389243).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Phone and computer theft happens weekly, including on campus, and the air in Santiago is very polluted."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (389243).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "There are many online apartment scams, and the housing company used was not recommended."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (389243).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to connect with local students, who have heavier workloads, and there were few events to meet them."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (389243).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The expected workload varied a lot between courses and was not stated in advance."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (62530).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "There were more exams than the student was used to, with some very stressful weeks."
+  },
+  {
+   "report_file": "Chile - Pontifical Catholic University of Chile - Arts (62530).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "health",
+   "severity": "minor",
+   "paraphrase": "The student caught COVID-19 and quarantine meant everything moved online, limiting campus and social life."
+  }
+ ]
+}

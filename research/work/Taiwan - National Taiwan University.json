@@ -1,0 +1,154 @@
+{
+ "name": "National Taiwan University",
+ "country": "Taiwan",
+ "report_count": 3,
+ "recommend_yes": 2,
+ "recommend_total": 3,
+ "summary": "Three students rated their stay 4, 5 and 3 out of 5. They valued the beautiful park-like campus, cheap dorms and food, 24-hour library, lively surroundings in Taipei, and the culture; two spoke Chinese, which helped. The hard parts were a course selection in several lottery-like rounds (where you may need to ask professors in person for a place), hard courses with much homework and closed-book exams, and, for one engineering student, introductions in Chinese and little help to socialise. Monthly costs were 2,000-6,000 DKK, with dorm rent of 1,500-2,500 DKK.",
+ "top_tips": [
+  "Sign up for as many courses as you can in the first round, and go to the first class to ask the professor for a place if you missed out.",
+  "Contact professors before choosing courses, as the online course information is often thin.",
+  "Apply for every dorm option when you apply to NTU; dorms are cheap but not guaranteed. Gongguan, Shida and Da'an are popular areas.",
+  "Join university activities and WhatsApp or Facebook groups to build a social circle; basic Chinese is appreciated.",
+  "Talk to former exchange students and search legatbogen.dk for grants."
+ ],
+ "top_warnings": [
+  "Course selection is a multi-round lottery that differs a lot from AU and is poorly explained.",
+  "Some courses are very hard, with homework for every class counting towards the grade and closed-book, handwritten exams.",
+  "Faculty introductions can be in Chinese, and some locals are shy or reluctant to speak English.",
+  "Dorm places are not guaranteed."
+ ],
+ "courses": [
+  {
+   "host_course": "Behavior of Reinforced Concrete Structures",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Seismic Analysis and Design of Structures",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Advanced Structural Analysis",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Midterms and finals were closed book and handwritten, testing memory more than understanding.",
+   "semester": "Autumn 2025",
+   "home_programme": "Engineering"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "The university offered the dorm."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Signed up for NTU dorms in the application; the university also lists other housing. Choose a shared apartment if you want roommates."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Apply for all dorm options through the exchange portal, as places are not guaranteed; Prince House Shui Yuan is very close to campus."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (318232).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Some courses are very hard and take a lot of reading and homework."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (318232).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "There is a good chance of not getting courses, so many must be listed in the first round."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (380558).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Preparation was very stressful because the host's system differs from AU's and some information was confusing."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (380558).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Nobody explained that you must show up at the first class and ask the professor to get into a course."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (380558).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introductory campus tour was not very good."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "All research on universities, courses and grants had to be done by the student, which was a lot of work."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "The engineering faculty introduction was entirely in Chinese, even the part meant for exchange students."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses are allocated in a lottery-like system over several rounds, very different from AU."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were handwritten and closed book, testing memory rather than understanding."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Graded homework for every class took so much time that there was little free time."
+  },
+  {
+   "report_file": "Taiwan - National Taiwan University - all subjects (558242).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The university did nothing to help students socialise, and the student was the only exchange student in class with locals reluctant to speak English."
+  }
+ ]
+}

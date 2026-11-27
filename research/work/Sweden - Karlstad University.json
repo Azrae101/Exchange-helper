@@ -1,0 +1,99 @@
+{
+ "name": "Karlstad University",
+ "country": "Sweden",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two students (spring 2022 and spring 2025) both rated their stay 5 out of 5, mainly for the social life in the campus accommodation, where exchange students live close together. Housing is provided and guaranteed by the university. One felt they learned little academically, the first month in 2022 was online due to COVID-19, and the city is a 20-minute bus ride from campus. Rent was 3,000-4,000 DKK and total monthly costs 4,000-6,000 DKK.",
+ "top_tips": [
+  "Apply for the university's campus housing; it is guaranteed and is where most of the social life happens.",
+  "Bring or budget for your own duvet and pillow, as the accommodation may not provide them.",
+  "Join the university sports club or the commercial gym, and the many student union activities at the start.",
+  "Apply for extra grants, for example from IT-Vest."
+ ],
+ "top_warnings": [
+  "Little integration with local Swedish students; social life is mostly with other exchange students.",
+  "The city centre is about 20 minutes away by bus, so students went there less often.",
+  "Preparation involves many documents and approvals."
+ ],
+ "courses": [
+  {
+   "host_course": "Climate Change Mitigation and Adaptation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "International Business Communication",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Provided by the host university; basic but fine for a semester, and all exchange students live in the same area."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Applied through the host university, which guarantees housing; very social."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (159238).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There were many documents and approvals to handle before departure."
+  },
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (159238).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The first month of teaching was online because of COVID-19."
+  },
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (159238).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The housing could have been better, and students may have to buy their own bedding."
+  },
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (492853).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The student felt they did not really learn anything academically."
+  },
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (492853).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The city was a 20-minute bus ride from campus, so students rarely went there."
+  },
+  {
+   "report_file": "Sweden - Karlstad University - all subjects (492853).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was little integration with local students."
+  }
+ ]
+}

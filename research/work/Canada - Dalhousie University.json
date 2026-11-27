@@ -1,0 +1,262 @@
+{
+ "name": "Dalhousie University",
+ "country": "Canada",
+ "report_count": 7,
+ "recommend_yes": 7,
+ "recommend_total": 7,
+ "summary": "Seven students from different programmes (including psychology) went to Dalhousie in Halifax between 2021 and 2024, and all rated the stay 4 or 5 out of 5. They liked the engaged professors, the free gym and free lunch on campus, the cosy city and the nature of Nova Scotia. The hard parts were course sign-up (late access for exchange students, professors who do not answer, overrides needed), a thin introduction for exchange students, finding private housing, and Canadian students who are hard to befriend. Most paid 4,000-5,000 DKK or more a month for rent, and several spent over 7,000 DKK a month in total.",
+ "top_tips": [
+  "Start course registration as early as you can: courses fill up, many need overrides from professors, and some students only got their courses weeks before leaving.",
+  "When professors do not reply about course access, ask an international adviser at Dalhousie instead of waiting, and write from your Dal email.",
+  "Look for rooms on kijiji.ca or Airbnb, possibly together with other AU students; pay only the first month at first in case you want to move. The Atlantic School of Theology was recommended as a cheap option.",
+  "Avoid the residence halls unless you want to live with 18-year-olds and pay for an expensive meal plan.",
+  "Join the exchange society, Dalhousie Outdoors Society and the international WhatsApp group early, and use the free gym, pool and DalCard bus pass."
+ ],
+ "top_warnings": [
+  "Course sign-up can be slow and frustrating; one cohort could only register long after other students, when the wanted courses were full.",
+  "Dalhousie organises few introduction or social activities for exchange students, so you have to build a social life yourself.",
+  "Canadian students are young and can be hard to befriend, as there is little talk in class and no breaks.",
+  "Private housing gets no help from the university and can be expensive or of poor quality.",
+  "Assessment is spread over the semester with many smaller assignments, and the spring semester starts in early January, right after Aarhus exams."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private apartment through Airbnb",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Moved three times because of no heating and mice; pay only for the first month in case you want to change place."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "The university did not help; moved after ten days but found a cheap place. The Atlantic School of Theology was recommended as cheap and safe."
+  },
+  {
+   "type": "Airbnb shared with two other students",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Worked well; residence halls are noisy with a bad meal plan, so book an Airbnb or find a room on kijiji.ca."
+  },
+  {
+   "type": "Airbnb shared with other students",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found a month before departure; live close to downtown, the university or Point Pleasant Park."
+  },
+  {
+   "type": "Airbnb shared with three other AU students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": null
+  },
+  {
+   "type": "Airbnb shared with three other Danish students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Dalhousie did not help with housing, but teaming up with other Danish students worked well."
+  },
+  {
+   "type": "Shared house found on Kijiji",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Lived with six roommates, mostly exchange students; dorms are mainly for first-year students and require a meal plan."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (118598).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Had to move twice because the first Airbnb had no heating and the second had mice, and the final one was very expensive."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (118598).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Canadian students were shy and hard to befriend since people rarely talk in class."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (118598).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The start of the semester was online because of covid."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "Exchange students were only allowed to register for courses in late autumn, long after others, so none of the wanted courses were still available."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Information from Dalhousie was poor and contacting the coordinator did not help with earlier course access."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was almost no introduction apart from a few Zoom meetings, and the first month was online."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The university gave no help with housing; it was hard to find a place and the student moved after ten days."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The university did little to bring the exchange group together, so the student had to take the initiative."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121166).pdf",
+   "semester": "Spring 2022",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "The spring semester starts in early January, which clashes with late exams at home."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121167).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Getting into courses required personal contact with each professor, who often did not reply, and there was little help from either university."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121167).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The only introduction was a one-hour Zoom meeting because of covid."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (121167).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Covid restrictions meant no chance to meet Canadian students, and social life was mostly with other internationals."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (122201).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "It was a bit difficult to find courses that would be approved, fit the programme and be interesting."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (122201).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Friends were mostly other European internationals, and covid restrictions limited meeting people early on."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245546).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Some professors did not answer emails, so the last course was only secured a few weeks before departure."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245546).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were few activities for exchange students, which was disappointing."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245546).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses differed a lot in teaching quality and expectations, and some psychology courses were heavily focused on neuroscience."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245546).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Met few Canadian students, who were young and had no breaks during class."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245548).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "Little communication between AU and Dalhousie left the student with a lot of preparation work."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245548).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Dalhousie held few introduction activities and prioritised degree-seeking international students over exchange students."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (245548).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integrating with young local students was hard and the international centre did little to help."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (370440).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Got little help from AU, and it was hard to figure out the many steps of applying, which came at different times."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (370440).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Most courses needed overrides, which delayed sign-up until some interesting courses were full."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (370440).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing outside the dorms is hard to find in Halifax, and the dorms are for first-year students with an expensive meal plan."
+  },
+  {
+   "report_file": "Canada - Dalhousie University - all subjects (370440).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Grading is based on many smaller assignments through the semester rather than one final exam, which differs from the Danish system."
+  }
+ ]
+}

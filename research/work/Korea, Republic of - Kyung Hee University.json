@@ -1,0 +1,133 @@
+{
+ "name": "Kyung Hee University",
+ "country": "Korea, Republic of",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two Business Administration and Economics students (autumn 2022 and 2023) both rated Kyung Hee 5 out of 5, mostly for personal growth, friendships with other exchange students in the cheap on-campus dorm, the beautiful campus and travel. Both found the academic level low compared with AU. The hard parts were very competitive course registration with only a few seats for exchange students, a thin introduction, bilingual courses taught mostly in Korean, and difficulty befriending Korean students. Dorm rent was under 2,000 DKK a month; total monthly costs were 3,000-4,000 DKK for one student and over 7,000 DKK for the other.",
+ "top_tips": [
+  "Prepare a long list of backup courses: only a few seats open per course in the first round, but most students get their courses in the second round, and AU approves extra courses quickly.",
+  "Live in the on-campus dorm and apply with your university application; it is very cheap, and roommates are usually paired by nationality.",
+  "Avoid courses labelled bilingual, as they are mostly taught in Korean.",
+  "Start preparing well in advance and look up information yourself, since the host may not contact you until around May.",
+  "Health insurance is mandatory in Korea; you can use your own Danish insurance instead of buying the Korean one."
+ ],
+ "top_warnings": [
+  "Course registration is very competitive, with only a few seats per course for exchange students.",
+  "There are few introduction activities and campus gatherings, and paid buddies may not be very engaged.",
+  "Korean students can be hard to approach, partly because of limited English.",
+  "The academic level is lower than at AU, and some teachers taught online or with pre-recorded lectures.",
+  "Information from the host comes late, so preparation can feel slow and then rushed."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Applied at the end of May together with the application to the university."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "Applied together with the university application; very cheap, roommates are usually paired by nationality, and master's students may find the age gap large."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host university made contact late, around May, so the student had to find information independently."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Registration was very competitive with only a few seats per course, and only one course was secured in the first round."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were hardly any introduction activities, and the buddies were slow and not very engaged."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students were difficult to approach, partly because many did not speak English well."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was low compared with AU."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (244367).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Some teachers chose online or pre-recorded classes, giving less interaction with classmates."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Nothing happened for a long time after nomination, and then everything came late and fast."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "health",
+   "severity": "minor",
+   "paraphrase": "Korean health insurance is mandatory, but the student advises using the Danish one instead to save money."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The university offers few campus gatherings compared with Denmark."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Courses labelled bilingual are mostly taught in Korean."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was low, with little to use in further studies at AU."
+  },
+  {
+   "report_file": "Korea (Republic) - Kyung Hee University - Business Administration, Economics (310620).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Dorm roommates are paired by nationality, and master's students may face a large age gap."
+  }
+ ]
+}

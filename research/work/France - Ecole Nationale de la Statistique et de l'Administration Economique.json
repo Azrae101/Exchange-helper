@@ -1,0 +1,62 @@
+{
+ "name": "Ecole Nationale de la Statistique et de l'Administration Economique",
+ "country": "France",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Mathematics student rated the stay 4 out of 5, praising friendly professors and staff and the small group of Erasmus students. The semester was very intense and many courses are at a high level, the introduction day was largely irrelevant and partly in French, and there was almost no contact with French students. Costs were over 7,000 DKK a month, with rent in a residence above 5,000 DKK.",
+ "top_tips": [
+  "Only choose courses where you meet all the prerequisites; the level is high.",
+  "Consider taking fewer than 30 ECTS, as semesters are very intense.",
+  "Late course sign-up can be sorted by emailing the international coordinator.",
+  "Most Erasmus students live at the ECLA residence in Palaiseau, but there are cheaper options."
+ ],
+ "top_warnings": [
+  "The course level is high and the semester very intense.",
+  "The introduction day was shared with another programme, mostly irrelevant, and partly in French.",
+  "There are very few Erasmus students and almost no contact with local students.",
+  "Costs are high, with rent above 5,000 DKK and total costs above 7,000 DKK a month."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence off campus (ECLA, Palaiseau)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Recommended by the university and used by almost all ENSAE Erasmus students, though cheaper options exist."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "France - École nationale de la statistique et de l'administration économique (ENSAE Paris) - Mathematics, Mathematics-ec (185805).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The single introduction day was shared with another programme, mostly irrelevant, and partly held in French."
+  },
+  {
+   "report_file": "France - École nationale de la statistique et de l'administration économique (ENSAE Paris) - Mathematics, Mathematics-ec (185805).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Many courses are at a high level and the semester was very intense."
+  },
+  {
+   "report_file": "France - École nationale de la statistique et de l'administration économique (ENSAE Paris) - Mathematics, Mathematics-ec (185805).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The residence recommended by the university cost over 5,000 DKK a month although cheaper options exist."
+  },
+  {
+   "report_file": "France - École nationale de la statistique et de l'administration économique (ENSAE Paris) - Mathematics, Mathematics-ec (185805).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There were only a handful of Erasmus students and almost no contact with local students."
+  }
+ ]
+}

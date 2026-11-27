@@ -1,0 +1,146 @@
+{
+ "name": "McMaster University",
+ "country": "Canada",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three Business Administration and Economics students (2023-2025) rated McMaster 4 or 5 out of 5. They liked the helpful and skilled teachers, the active, practical teaching with group work, the free bus pass and the closeness to Toronto. The hard parts were finding housing (few university options in autumn and many scammers), Hamilton's problems with homelessness and drugs, and the separate Burlington campus for master's students with less introduction and poorer transport. Rent was 4,500 DKK or more a month, and total costs ranged from 3,000 to over 7,000 DKK.",
+ "top_tips": [
+  "If you are a master's student, your classes are at the Burlington campus, about 45 minutes from Hamilton; there is a free shuttle, and living in Burlington or Toronto are alternatives.",
+  "Avoid downtown Hamilton when choosing where to live; ask your assigned mentor which areas are best.",
+  "Look for housing early on Facebook groups, kijiji.ca or Airbnb, and watch out for scammers.",
+  "Check that the courses you request are actually taught in your semester, and write to the university if a prerequisite blocks a course you want; they may open it.",
+  "Take the GO train or bus to Toronto for baseball, basketball and ice hockey games."
+ ],
+ "top_warnings": [
+  "Housing is hard to get through the university in the autumn semester, and housing groups are full of scammers.",
+  "Hamilton has visible problems with homelessness and drug use.",
+  "Master's students at the Burlington campus get less introduction and fewer activities than bachelor students at the main campus.",
+  "Many courses require prerequisites, which makes course choice difficult.",
+  "Teaching expects active participation and grades come from many smaller exams and assignments instead of one final exam, which can mean busy periods."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Airbnb",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "The university helped a little, but housing is hard to find, with many scammers and rising prices."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found through Facebook groups and kijiji.ca; the university's roommate sign-up page was hardly used. Lived near Appleby GO in Burlington, which was quiet with no other exchange students."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "University housing is almost impossible for autumn exchange students; most found housing through Airbnb, and a mentor gave advice on which areas to choose."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (301394).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was hard to find, with many scammers and rising prices, and the student ended up paying over 5,000 DKK a month for an Airbnb."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (301394).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "As a master's student at the Burlington campus, there was confusion, missing emails and little introduction compared with the main campus."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (301394).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Public transport to the Burlington campus is poor and distances in the area are long."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (301394).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Many courses require prerequisites, which made it very hard to choose courses until the university opened some of them on request."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (424731).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Business students study at the Burlington campus, 45 minutes from Hamilton, and living in Burlington was quiet with no other exchange students nearby."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (424731).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Hamilton has notable problems with homelessness and drugs, so the student advises against living there."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (424731).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Did not get all first-choice courses."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (424731).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local MBA students were friendly but busy and not inclined to socialise, so social life was mostly with other internationals."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (553383).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "University housing was almost impossible to get as an autumn exchange student, and the recommended Facebook groups were full of scammers."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (553383).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Downtown Hamilton has many homeless people and drug users, so the student advises living elsewhere."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (553383).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course list includes spring-only courses, so students must check that requested courses run in the autumn."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (553383).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Many smaller exams instead of one final exam made some periods heavy, and active participation in class is expected."
+  },
+  {
+   "report_file": "Canada - McMaster University - Business Administration, Economics (553383).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was one introduction day before classes, and after that students were on their own."
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "name": "Politecnico di Milano",
+ "country": "Italy",
+ "report_count": 16,
+ "recommend_yes": 14,
+ "recommend_total": 16,
+ "summary": "Sixteen students (fourteen from Engineering, two from IT Product Development) mostly rated their stay 4 or 5 out of 5, valuing the well-run welcome week, the active Erasmus Student Network, the lively Leonardo campus, the wide course choice and trips around northern Italy. The hard parts were finding housing in an expensive city with full university dorms, and demanding, unpredictable exams on paper, which led to one rating of 1 and one of 3. Italian students were hard to get to know. Most reported monthly costs above 7,000 DKK, with rent over 5,000 DKK.",
+ "top_tips": [
+  "Start looking for housing early on sites such as Spotahome, HousingAnywhere or Idealista, and watch out for scams and extra utility fees.",
+  "Choose courses with care: check prerequisites with the professor, mix oral exams with written ones, and get backup courses pre-approved.",
+  "Each exam is offered twice in the exam period, so plan to stay for the whole period and check the end date against your next AU semester.",
+  "Join the welcome week, the ESN events and the buddy programme early to build a network.",
+  "Apply for Danish grants several months ahead, for example via legatbogen.dk; many students received several."
+ ],
+ "top_warnings": [
+  "Milan is expensive, university housing fills up immediately and the university gives little help with private housing.",
+  "Written exams are on paper, short and hard, with formats that vary by teacher; workload peaks in the exam period.",
+  "Course descriptions and prerequisites do not always match what is taught.",
+  "Local students can be hard to befriend, and English levels vary.",
+  "Some rules, such as a 10 ECTS cap on courses from other departments, are not explained in advance."
+ ],
+ "courses": [
+  {
+   "host_course": "Methods for Biomedical Imaging and Computer Aided Surgery",
+   "ects": 10,
+   "recognised_as": null,
+   "note": "Integrated course with two written and two oral exams; the student found it the hardest exam they had ever taken and advises against it.",
+   "semester": "Spring 2025",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Computer Graphics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Digital Forensics and Cybercrime",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Formal Methods for Software Engineering",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Software Engineering for HPC",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Code Transformations and Optimizations",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Course on compiler optimisation; very interesting but hard without prior compiler experience.",
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through Spotahome; the university did not help and its dorms went to Italian students."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found through Spotahome; many students got scammed, so be careful."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via Spotahome and HousingAnywhere a month before departure; the university only recommended housing portals."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on HousingAnywhere, recommended by the university; contract signed a month before arrival."
+  },
+  {
+   "type": "Airbnb",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Book long-term stays far in advance; some hosts decline, so keep trying."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found a private landlord on Idealista 1-2 months before arrival; suburbs near metro lines, such as Turro, are cheaper."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through HousingAnywhere; university housing exists but places go immediately. Rent is about 800-1,000 euro."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on an Italian rental site 2-3 months before arrival; Turro and Gorla in the north have good transport."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on Facebook a few weeks before arrival; places in the halls of residence are very hard to get."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through Spotahome; Città Studi near campus is popular but expensive."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found online."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "University housing was full; found a room on Spotahome and signed in July for a September start."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on HousingAnywhere; the university sent a useful guide to neighbourhoods. The acceptance letter came late, so the search started late."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on Idealista; check whether utilities are extra. Living near metro line 2 is handy for Leonardo campus."
+  },
+  {
+   "type": "Two Airbnb apartments",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "The university gave no help; the second apartment was found after three weeks in Italy."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked through a third-party site; the provider cancelled the contract and the student paid double rent. Look very early."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (196090).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "The host university and the embassy were slow to answer emails, so preparation dragged on for months."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (196090).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university gave no help with housing and the student dorms went to Italian students."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (196090).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "Was not told beforehand that only 10 ECTS could be taken outside the home department, so could not take the planned course mix."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (196090).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "Exams were chaotic, with a different format for each teacher, and the student regretted not choosing more oral exams."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (196090).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Low English levels among Italian students meant information got lost in group work and made locals hard to befriend."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (218471).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was hard to find and many students were scammed."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (218471).pdf",
+   "semester": "Autumn 2022",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "costly",
+   "paraphrase": "The host semester ended late, so exams overlapped with writing the master's thesis."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (218471).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were mostly on paper with very short time to answer."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (218471).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Did not get a buddy and mostly socialised with other exchange students rather than locals."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (255593).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses and priorities changed on arrival, so courses had to be approved by AU again."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (255593).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host university gave no housing help beyond recommending housing portals."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (255597).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "One course had not been updated, so a course had to be changed just before the semester."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256449).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Choosing courses was hectic because of the large number of engineering courses to go through."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256449).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Course descriptions did not match the courses, which expected prior knowledge not listed as prerequisites."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256469).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Got little help from the university with finding housing."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256475).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Milan is very expensive and university housing places are taken immediately."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256475).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Project work is placed in the exam period, so the workload piles up at the end."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256475).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus for mechanical engineering is about 30 minutes from the city."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256766).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host university gave no help with finding housing."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (256766).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students were less interested in getting to know exchange students."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (272615).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation felt overwhelming, with many practical tasks and many emails to both universities."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (272615).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Got no housing help before arrival and found halls of residence very hard to get into."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (318262).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "An exam was cut from 3.5 to 2 hours just before it started, covered untaught material and only one student passed; a complaint went unanswered."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (318262).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Teaching was old-fashioned and focused on memorising proofs, and the workload left no time for anything but studying."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (318262).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local Italians were reserved and hard to get to know."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (407011).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Course schedules were unknown at pre-approval time, so many courses had to be pre-approved, which AU disliked."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (407011).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Registration on arrival involved signing paper forms rather than doing it online."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (446561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "University student housing was full."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (446561).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Frequent public transport strikes are a nuisance if you live far from campus."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (511498).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The final acceptance letter came only 1.5 months before departure, delaying the housing search."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (511498).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "blocked",
+   "paraphrase": "Exams were so hard and heavy that taking them all in one session was not feasible, and the student ended up with only 25 ECTS."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (511498).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "Written exams were on paper with no aids except a calculator, and everything had to be memorised."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (511498).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students in class showed little interest in exchange students."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (615554).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Rent listings often leave out extra fees for heating, electricity and other utilities."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (615554).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Information about exams was lacking in some courses."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (615554).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "All student housing was booked and the university did not help."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - Engineering (615554).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Buses and trams are unreliable and the metro closes around midnight."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - IT Product Development (39087).pdf",
+   "semester": "Autumn 2020",
+   "stage": "Before",
+   "category": "application",
+   "severity": "costly",
+   "paraphrase": "Covid made it uncertain whether the exchange could go ahead, and the student was first placed at a different university."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - IT Product Development (39087).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The university gave no help with housing, so the student moved between two short Airbnb rentals."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - IT Product Development (39087).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were very few introduction activities and almost all were online."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - IT Product Development (39087).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "social",
+   "severity": "costly",
+   "paraphrase": "With nearly all teaching online, it was very hard to get to know local or other exchange students."
+  },
+  {
+   "report_file": "Italy - Politecnico di Milano - IT Product Development (458281).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "A rental booked through a third-party site was cancelled, the student had to pay double rent, and the university did not help."
+  }
+ ]
+}

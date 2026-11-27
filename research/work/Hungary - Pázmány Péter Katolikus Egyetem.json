@@ -1,0 +1,168 @@
+{
+ "name": "Pázmány Péter Katolikus Egyetem",
+ "country": "Hungary",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Law students (2021-2025) rated their semester in Budapest 4 or 5 out of 5. They liked the central campus, the tutors' welcome programme for Erasmus students, helpful teachers and human rights and European law courses taught in English. The main difficulties were course levels that do not map neatly onto AU's bachelor/master split, a troublesome course sign-up for one student, little help before departure and with housing, and Erasmus+ paperwork deadlines. Monthly costs were 4,000-7,000 DKK, with rent of 3,000-4,500 DKK.",
+ "top_tips": [
+  "Check the level of each course: the host runs a five-year law degree, so courses do not split into bachelor and master courses as at AU.",
+  "Statelessness as a Human Rights Issue was recommended by two students, and Professional Terminology in the Practice of Law by one.",
+  "Find housing yourself, for example a shared flat through Airbnb; the 7th district is close to campus and nightlife.",
+  "Join the Erasmus Life Budapest Facebook group for trips, parties and events with exchange students from across the city.",
+  "Keep track of all the Erasmus+ document deadlines from the start."
+ ],
+ "top_warnings": [
+  "Course levels differ from AU's bachelor/master structure, which complicates course choice and approval.",
+  "Little help from the university before departure or with finding housing.",
+  "The Erasmus+ grant comes with a lot of paperwork and deadlines that were not clear up front.",
+  "Large groups of Spanish and French exchange students tend to keep to themselves.",
+  "One student warned against renting through Anitas Apartments."
+ ],
+ "courses": [
+  {
+   "host_course": "Professional Terminology in the Practice of Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Described as very good.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Statelessness as a Human Rights Issue",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Described as very good; also recommended by an Autumn 2021 student for an inspiring teacher.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "The electoral law, as a fundamental right",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "EU Environmental Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught in English.",
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Fight Against Money Laundering and Terrorist Financing in the Public Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": "Law"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Airbnb",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found without help from the university."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found through Airbnb."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on their own; do not rent through Anitas Apartments."
+  },
+  {
+   "type": "Shared flat in the 7th district",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Booked with a friend through Airbnb; the university did offer help with accommodation."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (252782).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Felt alone in the preparation, with very little help from the university."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (252782).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "The host's five-year law degree does not divide courses into bachelor and master level as AU does."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (252782).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up only went through in early March after a lot of trouble."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (252782).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university offered no help with housing."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (558216).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was hectic, and the student advises keeping a close eye on deadlines."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (558216).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Advises against renting through a particular apartment agency."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (81461).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "The Erasmus+ grant involved a lot of paperwork, and the deadlines for its documents were not clear."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (81461).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses vary in level, so they count as either bachelor or master subjects in Denmark."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (81461).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to integrate with the large Spanish and French groups, who kept to themselves."
+  },
+  {
+   "report_file": "Hungary - Pázmány Péter Catholic University - Law (81461).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Masks were required and the last two weeks were taught online because of COVID-19."
+  }
+ ]
+}

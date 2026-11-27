@@ -1,0 +1,62 @@
+{
+ "name": "Universität Bern",
+ "country": "Switzerland",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Political Science student rated the stay 4 out of 5, enjoying the nature, the city in summer, ESN events and weekend trips. Course registration opened late, the introduction week was modest and the buddy inactive, and getting to know Swiss students took effort. It is costly: rent over 5,000 DKK and total costs over 7,000 DKK a month.",
+ "top_tips": [
+  "Join ESN events and weekend trips to meet other international students quickly.",
+  "Consider a private room through wg.ch instead of studentlodge.ch: it is cheaper and you live with Swiss people.",
+  "If you use studentlodge.ch, the Wankdorf and Bümpliz residences were the best.",
+  "Join Unisports for activities and to meet locals.",
+  "Apply for scholarships, focusing on medium-sized and large funds."
+ ],
+ "top_warnings": [
+  "Bern is expensive, with rent above 5,000 DKK and total costs above 7,000 DKK a month.",
+  "Course registration opened late (around 20 January for the spring semester).",
+  "Getting to know Swiss students is harder than meeting other exchange students."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence off campus (studentlodge.ch)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Recommended by the university, but there were issues with management; a room via wg.ch is cheaper and more social."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Switzerland - University of Bern - Political Science (142979).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course registration did not open until around 20 January, which was quite late."
+  },
+  {
+   "report_file": "Switzerland - University of Bern - Political Science (142979).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction week was limited, partly online, and the assigned buddy was not active."
+  },
+  {
+   "report_file": "Switzerland - University of Bern - Political Science (142979).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Had some problems with the management of the student residence."
+  },
+  {
+   "report_file": "Switzerland - University of Bern - Political Science (142979).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Getting to know Swiss students was harder than meeting other internationals."
+  }
+ ]
+}

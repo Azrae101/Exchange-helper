@@ -1,0 +1,140 @@
+{
+ "name": "Tel Aviv University",
+ "country": "Israel",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two students (Spring 2022 and Spring 2023) rated their semester at Tel Aviv University 5 out of 5, praising the green campus, good professors, many activities for exchange students and the close friendships they formed. One faced a hectic application with almost no answers from the host, a course catalogue published two weeks before the semester and cancelled seminars, ending with only 20 ECTS and making up the rest at Aarhus Summer University. Both stress that Tel Aviv is extremely expensive: rent over 5,000 DKK and total costs over 7,000 DKK a month.",
+ "top_tips": [
+  "Start early: there is a long security process, and the host can be slow to answer emails before arrival.",
+  "Apply early for grants; one student needed a 15,000 DKK grant from the Danish-Israeli study fund (Josef og Regine Nechemsohn), whose application required six copies of about 50 pages.",
+  "Have backup courses ready, as the spring catalogue may only be published shortly before the semester and seminars can be cancelled.",
+  "The university only helps with its dorms (shared rooms); for a private room, look on Facebook or Tel Aviv Housing for Students.",
+  "The campus is in the north of the city; go to the centre for nightlife, sports and clubs."
+ ],
+ "top_warnings": [
+  "Tel Aviv is extremely expensive, with prices 1.5-3 times Danish levels and private rooms from about 6,000 DKK a month.",
+  "The host answered emails poorly before arrival, leaving uncertainty right up to departure.",
+  "Course information came late, and course changes and cancellations can cost credits.",
+  "Some courses have only exchange students, so contact with Israelis takes effort."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through Facebook after a period of short-term rentals and hostels; the university's housing was only shared rooms."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through Tel Aviv Housing for Students; the university only helps students in its dorms."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "The host barely responded during a hectic application, so a week before the semester the student still did not know whether the exchange could start."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "COVID-19 rules closed entry to Israel a month before departure, and there was a long security process."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Repeated IT problems with VPN addresses and course catalogue changes complicated preparation."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "The spring catalogue appeared two weeks before the semester and two relevant seminars were cancelled, leaving only limited master's courses."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "costly",
+   "paraphrase": "Ended up with only 20 ECTS and had to earn the remaining 10 ECTS at Aarhus Summer University."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Moved between short-term rentals and hostels before finding a private room via Facebook, as university housing was shared."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "money",
+   "severity": "costly",
+   "paraphrase": "Tel Aviv was extremely expensive, with prices 1.5-3 times higher than in Denmark."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "costly",
+   "paraphrase": "The grant that made the stay possible required six applications of about 50 pages each."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (156220).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Many courses had only exchange students, so there was little interaction with Israelis."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (247423).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There was a lot to prepare, although the guidelines were clear."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (247423).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Information about courses could have been given further in advance."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (247423).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university only helped students staying in its dorms."
+  },
+  {
+   "report_file": "Israel - Tel Aviv University - all subjects (247423).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Tel Aviv is an extremely expensive city."
+  }
+ ]
+}

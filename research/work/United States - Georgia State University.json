@@ -1,0 +1,184 @@
+{
+ "name": "Georgia State University",
+ "country": "United States",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Law students went to Georgia State's College of Law in downtown Atlanta between 2023 and 2025; three rated the stay 5 and one 4 out of 5. They praised the friendly, helpful professors, the modern law building, the many free activities and sports events, and how easy it was to befriend Americans. The hard parts were a confusing preparation phase with visa and pre-approval, finding housing (waitlists, leads falling through, guarantor requirements), and getting money transferred to US landlords. Everyone spent over 7,000 DKK a month, with rent above 5,000 DKK.",
+ "top_tips": [
+  "Start the visa process as soon as you are admitted; one student got the visa only two weeks before the flight.",
+  "Get on the university housing waitlist early (University Lofts housed most exchange students), or secure off-campus housing before arrival, for example in Midtown along the MARTA line.",
+  "GSU has no public syllabi, so email professors directly for the material you need for pre-approval and to ask about waiving prerequisites.",
+  "Go to the university-wide international orientation, since the College of Law has little introduction for exchange students; ask for the orientation information if it does not reach you.",
+  "Prefer day classes, and use the free campus police escort if you study late in downtown."
+ ],
+ "top_warnings": [
+  "Preparation is confusing, with no clear checklist from the host and many steps (visa, pre-approval, insurance) to figure out yourself.",
+  "Housing is a struggle: the university housing office was unreliable for one student, and off-campus leases often require an American guarantor.",
+  "Transferring money from a Danish bank to a US leasing firm can take a long time.",
+  "You may be required to buy the host university's health insurance even if told otherwise.",
+  "Many law courses fill up before exchange students register, and downtown Atlanta is not pleasant late at night."
+ ],
+ "courses": [
+  {
+   "host_course": "Family Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Pre-approved before arrival; professors described as very helpful.",
+   "semester": "Spring 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Public Health Law",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Law"
+  },
+  {
+   "host_course": "Professional Responsibility",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Law"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students (sublease)",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Started in an Airbnb, then found a sublease through a Facebook group; GSU housing rarely offers a private bedroom."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "A housing lead fell through and the student stayed ten days in a hotel; get on the on-campus waitlist early or secure an off-campus place before arrival, ideally north or east of downtown on the MARTA line."
+  },
+  {
+   "type": "Halls of residence on campus (shared room)",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Sign up for university housing yourself; after a long waitlist, contacting staff helped. Most exchange students lived in University Lofts."
+  },
+  {
+   "type": "Private room in an off-campus student apartment building",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found by searching online and checking reviews; next time the student would sublease rather than sign an own lease."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "US - Georgia State University - Law (272623).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "costly",
+   "paraphrase": "Transferring rent from a Danish bank account to the US leasing firm was a complicated process that took a stressful week."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (272623).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Scholarships were hard to get despite many applications, and one only came through after returning home."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (310662).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "The visa arrived only two weeks before the flight, in a confusing preparation process."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (310662).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "GSU has no accessible syllabi, so the student had to contact professors for pre-approval material and about irrelevant prerequisites."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (310662).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "A housing lead fell through on arrival, so the student stayed about ten days in a hotel; the university housing office was unreliable."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (310662).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Never received information about the orientation events and had to contact the school to get it."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (310662).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Night classes downtown are not pleasant for everyone, since people tend not to be out there late."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (360916).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Preparation was very confusing, with students having to do everything themselves and find out whom to contact."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (360916).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Many courses were already full because American students had chosen first."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (360916).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Was on the university housing waitlist for a long time until contacting a staff member."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (360916).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The College of Law held no introduction activities for exchange students."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (520690).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host gave no clear outline of the steps after acceptance, which made preparation confusing and stressful."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (520690).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "Was required to use the host university's insurance despite first being told they could choose their own."
+  },
+  {
+   "report_file": "US - Georgia State University - Law (520690).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Most off-campus leases require an American guarantor, which is hard for international students, and having an own lease brought some issues."
+  }
+ ]
+}

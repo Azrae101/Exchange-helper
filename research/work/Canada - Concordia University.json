@@ -1,0 +1,113 @@
+{
+ "name": "Concordia University",
+ "country": "Canada",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "Three students (linguistics and psychology among them) went to Concordia in Montreal in 2021-2022, and all rated the stay 5 out of 5. They valued the international, club-rich university, the easy social life with both exchange and local students, the downtown campus and life in Montreal. The hard parts were covid-era paperwork (study permit, biometrics, TOEFL), few introduction activities, and the distance between the two campuses, with psychology at the quieter Loyola campus. Rent was 3,000-4,000 DKK a month and total costs 4,000-7,000 DKK.",
+ "top_tips": [
+  "As a Danish citizen you can get free Quebec health insurance instead of the paid international student plan, but apply several months ahead.",
+  "Find housing through Facebook groups or Airbnb; downtown is expensive, while areas like the Plateau, Côte-des-Neiges or near a metro line further out are good options.",
+  "Check which campus your courses are on: psychology is at Loyola, far from downtown, though a shuttle bus connects the two.",
+  "Join clubs and exchange or international events (for example Concordia Outdoors) to meet people; a beginner French class is also a good place to make friends.",
+  "Ask in the student Facebook group about professors and courses, and expect midterms, finals and assignments that all count towards the grade."
+ ],
+ "top_warnings": [
+  "Preparation can involve a lot of paperwork, such as a study permit, biometrics and a TOEFL test.",
+  "There were few introduction activities for exchange students, especially at the Loyola campus.",
+  "Living near Loyola means a long commute to downtown, where most things happen.",
+  "Some courses have prerequisites and not all department courses are open to exchange students."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private apartment shared with a partner",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found on Facebook after a university Zoom meeting about finding housing in Montreal; living near Préfontaine metro is cheaper and calmer than downtown."
+  },
+  {
+   "type": "Airbnb apartment with six other people",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Booked three months before; Côte-des-Neiges, Le Plateau or downtown are good areas."
+  },
+  {
+   "type": "Shared accommodation with a working Canadian",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found in August through a Facebook group; on-campus housing is very expensive, and living midway between Loyola and downtown would cut commuting."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Canada - Concordia University - all subjects (121179).pdf",
+   "semester": "Spring 2021",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Covid added paperwork, including a study permit even for a stay under six months, and preparation took a very long time."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (121179).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "Did not know that free Quebec health insurance for Danes must be applied for months ahead, so had to pay for insurance."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (121179).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arrived during lockdown with only a Zoom event as introduction and the first month of classes online."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (121179).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Not all courses in the department were open, and some had specific prerequisites."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (245526).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were no real introduction activities; the student just showed up on the first day of class."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (245526).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The two campuses are far apart, and the Loyola campus where psychology is taught has little social life."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (74904).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "Needed a TOEFL test, a student visa and biometrics because of the pandemic."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (74904).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Living near Loyola campus meant a long commute downtown, where the student spent most time."
+  },
+  {
+   "report_file": "Canada - Concordia University - all subjects (74904).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "With classes online there was no proper introduction, and the student paid for a Frosh event that turned out to be unnecessary."
+  }
+ ]
+}

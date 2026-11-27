@@ -1,0 +1,398 @@
+{
+ "name": "National University of Singapore",
+ "country": "Singapore",
+ "report_count": 10,
+ "recommend_yes": 10,
+ "recommend_total": 10,
+ "summary": "Ten students from a range of programmes rated their stay 4 or 5 out of 5, praising the huge campus with free sports facilities, cheap food, many clubs and residential halls, and the chance to travel around Southeast Asia. The hard parts were a long, deadline-heavy preparation, course registration in several rounds where popular courses fill up (at least three courses are needed for the student pass), and on-campus housing that is not guaranteed. Teaching involves much more attendance, midterms and assignments than at AU, with bell-curve grading. Monthly costs were reported at 3,000-7,000 DKK, with on-campus rent of about 2,000-5,000 DKK.",
+ "top_tips": [
+  "Apply for on-campus housing in the first round and watch your email: the windows are short, places are not guaranteed, and campus living is far cheaper and more social.",
+  "Pick a residential college or hall with mostly local students and a meal plan if you want to meet Singaporeans.",
+  "List many backup courses, attach descriptions of prerequisite courses, and secure at least three courses first; you can add and drop in later rounds and the first weeks.",
+  "Check exam forms and dates on NUSMods: some courses end with papers instead of exams, so you can finish earlier.",
+  "Start grant applications early, for example via legatbogen.dk, and note that the semester starts earlier than in Denmark."
+ ],
+ "top_warnings": [
+  "Preparation involves many forms and deadlines (student pass, courses, housing) and can be stressful.",
+  "Popular courses, especially in engineering, fill up, so you may not get your courses in the first round.",
+  "On-campus housing is not guaranteed and some students got it only shortly before departure.",
+  "Expect around 25 hours a week on campus, attendance and midterms counting towards grades, and a demanding five-course load.",
+  "Contact with local students takes effort outside the residential halls, as many locals are busy with their studies."
+ ],
+ "courses": [
+  {
+   "host_course": "High-Dimensional Statistical Analysis (DSA4211)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Survey Methodology (ST3239)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Computer Intensive Statistical Methods (ST4231)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Multivariate Statistical Analysis (ST4250)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Difficulty of 4000-level courses varied a lot with the professor.",
+   "semester": "Autumn 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Public Finance",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Statistical Models (Actuarial Science)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Simulation",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Demographic Methods",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Applied Time Series Analysis",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Final exams can count for as little as 40% of the grade.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Photonics - Principles and Applications (EE4437)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Linear Algebra I (MA2001)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Power Electronics for Sustainable Energy Technologies (EE4503)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Calculus (MA2002)",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Electronic Properties of Materials (MLE2105)",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Engineering courses are popular and fill up quickly in the first round.",
+   "semester": "Spring 2026",
+   "home_programme": "Engineering"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Applied in the official NUS round; getting a campus place is random but makes a big financial and social difference."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Applied through the NUS housing system; UTown is the nicest location."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "About a 50/50 chance of a campus place; if you miss out, ask the administration on arrival. Halls such as Temasek are best for meeting Singaporeans."
+  },
+  {
+   "type": "Residential college on campus (UTown)",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Applied around November after an email from housing services; residential colleges in UTown have mostly local students."
+  },
+  {
+   "type": "Halls of residence on campus (UTown)",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Exchange students are prioritised but not guaranteed; the place came less than a month before the semester."
+  },
+  {
+   "type": "Hall of residence on campus",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Applied in September/October and got an answer in December; some options cost more than in Denmark, so a hall with shared meals is good value."
+  },
+  {
+   "type": "Residential college on campus with meal plan",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "There are two seven-day application rounds; missing the first means getting housing close to departure."
+  },
+  {
+   "type": "Halls of residence on campus (UTown)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Applied through the university with guidance by email, but the portal offered only one dorm option."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Applied on the university website; rent included breakfast and dinner six days a week."
+  },
+  {
+   "type": "Hostel on campus (PGP)",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Apply after admission via the portal link the university sends; PGP is close to the MRT and mostly local students."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (245536).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was stressful, with many deadlines that start early."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (245536).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Most classes are mandatory, with about 25 hours a week of physical attendance."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (247428).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Application information was chaotic and not accurate enough about the steps and the school's systems."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (247428).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Little was organised for arrival, and introduction activities came before most students had arrived."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (251191).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Lots of administration for courses, visa and housing, with worry about missing a deadline."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (251191).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "On-campus housing is only a 50/50 chance, and living off campus costs about four times as much."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (251191).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The university organised little beyond a couple of campus tours and one party."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (255507).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "There was a lot of paperwork for the university and grant applications."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (310618).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Finding courses, getting them approved and waiting for both NUS and AU was a lot of stressful work."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (310618).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was not guaranteed and the place was confirmed less than a month before the semester."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (310618).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Course difficulty depended on the professor, and one course was extremely hard."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (310618).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Missed several grant deadlines by starting the search too late."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (380531).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation had many tedious steps that competed with assignments and work."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (380531).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Requests to change, add or drop courses are not always approved without a good reason."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (380531).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was much easier to befriend international students than locals."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (424516).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "After acceptance there were many forms and deadlines to track, with nobody from the faculty to ask."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (424516).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "The agreement requires five courses, about 50 hours a week, with bell-curve grading against other students."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (424516).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Did not get all courses in the first round, so new courses had to be pre-approved at AU and applied for again."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (424516).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Missed the first seven-day housing window and only got campus housing close to departure."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (424516).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is some way from the main districts of the city."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (433034).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Expected to choose a dorm but was offered only one option in the portal."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (433034).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Without detailed descriptions of prerequisite courses, students may not get all five courses in the first round."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (492773).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Did not secure the three courses needed for a place in the first round, which caused anxiety."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (492773).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The semester starts much earlier than in Denmark and may overlap with the winter exams."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (492773).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "As a graduate student, was left out of some exchange activities until writing to the administration."
+  },
+  {
+   "report_file": "Singapore - National University of Singapore - all subjects (612941).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Got only one of ten requested courses in the first round, which delayed both course registration and housing."
+  }
+ ]
+}

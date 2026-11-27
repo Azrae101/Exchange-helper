@@ -1,0 +1,245 @@
+{
+ "name": "Eidgenössische Technische Hochschule (ETH) Zürich",
+ "country": "Switzerland",
+ "report_count": 5,
+ "recommend_yes": 4,
+ "recommend_total": 5,
+ "summary": "Five Physics and Astronomy students (2021-2025) wrote about ETH; four rated the stay 4 or 5 out of 5 and one gave 3. They valued the high ranking, advanced and research-near courses not offered at AU, free sports through ASVZ, and life in WOKO dorms with other exchange students. The hard parts were a very demanding level (ETH students have more maths), a heavy workload, few re-exam options, spring exams in August that clash with the next AU semester, and difficulty getting to know local students. Rent was typically 3,500-5,000+ DKK a month, with total costs mostly 5,000-7,000+ DKK.",
+ "top_tips": [
+  "Sign up for more courses than you need: the first weeks are introductory, and you can drop courses freely until the exchange office deadline a few weeks into the semester.",
+  "Check past exam statistics on the VMP website once you have an ETH login, and avoid courses you may not pass, since re-exams are generally not possible.",
+  "Spring exams are in August/September: apply early to move them earlier or take them as distance exams, and tell AU in time.",
+  "Apply for housing through WOKO as soon as ETH emails you; it is easy and the dorms are social, while private shared flats can take 50-100 applications.",
+  "Exchange students get free access to ASVZ sports and VSETH events, and some received an ETH scholarship of about 2,000 CHF; apply for Danish grants early, even before acceptance."
+ ],
+ "top_warnings": [
+  "Master courses assume more advanced maths than AU bachelors teach, and the workload is among the heaviest students had experienced.",
+  "Exams for the spring semester fall in August/September and can overlap with the next AU semester.",
+  "It is hard to connect with local students; most friends came from the dorm.",
+  "Zürich is expensive, with dorm rents often above 5,000 DKK a month.",
+  "Course prerequisites in the catalogue are not always accurate, and courses can be cancelled, so check the language of instruction and have backups."
+ ],
+ "courses": [
+  {
+   "host_course": "Quantum Field Theory II",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Physics and Astronomy"
+  },
+  {
+   "host_course": "Ultrafast Methods in Solid State Physics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Physics and Astronomy"
+  },
+  {
+   "host_course": "Quantum Information Theory",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Physics and Astronomy"
+  },
+  {
+   "host_course": "Quantum Computational Physics",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": "Physics and Astronomy"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "ETH emailed instructions on how and where to apply a few weeks after acceptance."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through WOKO, a student housing organisation that works with ETH; apply right after getting the university offer."
+  },
+  {
+   "type": "Dormitory off campus with about 160 residents",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Offered with the acceptance letter; very social, but one shared kitchen and a less safe neighbourhood. Private shared flats are hard to get."
+  },
+  {
+   "type": "Dormitory off campus with about 130 residents",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Applied via WOKO after ETH got in touch; no influence on location."
+  },
+  {
+   "type": "Dormitory off campus with about 170 residents",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Applied through WOKO in June via ETH's housing office and got an offer in July."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (353845).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The study material was tough and needed a month of exam preparation."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (353845).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Meeting people was hard at the beginning."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (380505).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "Entering Switzerland required quite a lot of paperwork, though ETH's guides helped."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (380505).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "One chosen course was cancelled and another was too difficult, so both had to be replaced after arrival."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (380505).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integrating with local students was difficult because of sharing few classes with anyone."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (380505).pdf",
+   "semester": "Spring 2024",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "Session exams are in August, so many exchange students move them earlier or take them as distance exams."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (492774).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was stressful because it overlapped with the exam period."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (492774).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were no physics-specific introduction events."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (492774).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The dorm had one kitchen for 160 people and was in an unsafe area where residents had run-ins with a street gang, leading to security guards."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (492774).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Classes left little time for interaction, making it hard to connect with fellow students."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (492774).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Master courses presumed advanced maths that AU students have not necessarily met."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (51504).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The whole semester was taught online during the Covid lockdown, with no social arrangements on arrival."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (51504).pdf",
+   "semester": "Spring 2021",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Courses were very hard because ETH students have stronger maths, and five courses gave the biggest workload the student had ever had."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (51504).pdf",
+   "semester": "Spring 2021",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "Spring exams take place in August/early September, cutting into the summer and possibly overlapping with the next AU semester."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "The application process was long, with confirmation from ETH arriving months after AU's nomination."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Course requirements in the catalogue were not always accurate, and re-taking a failed exam is unlikely to be possible."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Found the lecturers not very good compared with Aarhus."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "Caught Covid and could not go to campus for more than a week."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Socialised almost only within the dorm and got to know very few fellow students."
+  },
+  {
+   "report_file": "Switzerland - Swiss Federal Institute of Technology Zurich - Physics and Astronomy (76098).pdf",
+   "semester": "Autumn 2021",
+   "stage": "After",
+   "category": "exam-timing",
+   "severity": "minor",
+   "paraphrase": "Exams overlapping with the next Aarhus semester had to be moved earlier or taken as distance exams, which must be arranged early."
+  }
+ ]
+}

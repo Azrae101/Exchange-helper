@@ -1,0 +1,232 @@
+{
+ "name": "Seoul National University",
+ "country": "Korea, Republic of",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four students (2020-2026, across subjects) rated SNU 4 or 5 out of 5, praising the beautiful mountain campus, good libraries and professors, the SNU Buddy programme and life in Korea. Preparation was described as stressful, with many deadlines, late or unclear information from SNU, a visa trip to Copenhagen and a complicated dorm application that needed a chest X-ray. Course registration is first-come-first-served against fast Korean students, few courses are taught in English, and little English is spoken by staff. Campus dorms cost under 1,500 DKK a month, while private housing cost 3,000-5,000 DKK; total monthly costs ranged from 2,000-3,000 DKK to over 7,000 DKK.",
+ "top_tips": [
+  "Learn some basic Korean before you go: staff, even at the IT service centre, speak little English, and a translation app like Papago helps.",
+  "Be online the moment course registration opens (it can be 1 AM Danish time), since places go first-come-first-served and Korean students are fast.",
+  "Apply for the campus dorms: they are cheap and good, but the application is confusing, needs a chest X-ray and a deposit paid on a Korean website during Korean office hours.",
+  "Start the visa application early; it requires going to Copenhagen, though someone else can pick up the passport.",
+  "Join the SNU Buddy programme to make both Korean and international friends."
+ ],
+ "top_warnings": [
+  "Preparation is long and stressful, and information from SNU can be late and in poor English.",
+  "Few courses are taught in English, and courses can be cancelled or switch language from one semester to the next.",
+  "Teaching and grading differ a lot from AU, with closed-book exams that reward memorising.",
+  "The campus lies outside central Seoul, so getting to the city takes time by bus and metro.",
+  "Local admin takes time: the Foreigner Registration Card can be slow, and you must apply for an exemption from National Health Insurance if you have your own."
+ ],
+ "courses": [
+  {
+   "host_course": "Topics in Algorithms: Advanced Algorithms",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Passed by attending the midterm and final, handing in all assignments and attending two thirds of lectures, regardless of scores.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  },
+  {
+   "host_course": "Linear Systems Theory",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Passed by attending the midterm and final, handing in all assignments and attending two thirds of lectures, regardless of scores.",
+   "semester": "Spring 2026",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Airbnb",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "The university gave no help with private housing, but on-campus housing can be applied for; living near Seoul National University Station is practical, with a bus from there to campus."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "Applied through the SNU website; the process was complicated and required a chest X-ray, but emails from the university helped along the way."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "Information arrives soon after the acceptance letter; the application is confusing and the deposit must be paid via a Korean website during Korean office hours, but the dorms are worth it."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found after arrival through an acquaintance; recommends looking beforehand on housing websites and Facebook pages."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The preparation phase was long and required being well organised."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "University staff spoke surprisingly little English, and few courses were taught in English."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Getting the Foreigner Registration Card took longer than expected."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "health",
+   "severity": "minor",
+   "paraphrase": "Students with their own insurance must apply for an exemption from the Korean National Health Insurance."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up is very competitive because Korean students register very quickly."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university offered no help finding private housing, and the Airbnb was relatively expensive."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (324450).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is far from the popular student areas and needs a bus from the nearest station."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (380535).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was intense, with a lot to figure out and many deadlines."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (380535).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Getting a dorm room was complicated and required a chest X-ray."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (380535).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Teaching and grading were very different from Denmark, which caused worry about failing."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (380535).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students rarely approach exchange students, so integration with them was limited."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "It was not possible to check the courses before choosing the university."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "The acceptance letter came late, the process was needlessly complicated, and SNU's information was lacking and in poor English."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa required travelling to Copenhagen to apply and again to collect the passport."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "First-come-first-served course registration opened at 1 AM Danish time."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The dorm application was very confusing, with the deposit paid through a dubious-looking Korean website only during Korean office hours."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Closed-book exams rewarded memorising rather than understanding."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (612876).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus lies outside the city, so trips into Seoul take time."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (74758).pdf",
+   "semester": "Autumn 2020",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was stressful with a lot of paperwork, made harder by COVID-19."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (74758).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "A planned course was cancelled and another was no longer taught in English."
+  },
+  {
+   "report_file": "Korea (Republic) - Seoul National University - all subjects (74758).pdf",
+   "semester": "Autumn 2020",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "All classes were online for the whole semester because of COVID-19."
+  }
+ ]
+}

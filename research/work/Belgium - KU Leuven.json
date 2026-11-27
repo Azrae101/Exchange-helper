@@ -1,0 +1,925 @@
+{
+ "name": "KU Leuven",
+ "country": "Belgium",
+ "report_count": 21,
+ "recommend_yes": 15,
+ "recommend_total": 21,
+ "summary": "Twenty-one students (10 Business Administration/Economics, mostly at the Brussels campus, 10 Engineering and 1 Comparative Literature in Leuven) gave ratings from 2 to 5; 15 rated it 4 or 5. They valued the international student life, Leuven as a student city, Pangaea, ESN and the cheap sports card, and the central location for travel. The hard parts were the old-fashioned handwritten, closed-book exams, a heavy workload spread over many small 3-6 ECTS courses, scarce housing, and a chaotic introduction at the Brussels campus. Total monthly costs were mostly 4,000-7,000 DKK or more, with rent between 2,500 and over 5,000 DKK.",
+ "top_tips": [
+  "Start looking for housing as soon as you are nominated; apply for university residences early (with a ranking and short motivation letter), and always video-call a landlord before paying to avoid scams.",
+  "Consider taking a summer course at AU so you only need 20-25 ECTS at KU Leuven, and prefer 6 ECTS courses over 3 ECTS ones.",
+  "Use the first weeks to try courses, check timetables for overlaps and prerequisites, and get backup courses pre-approved; engineering students recommend the VTK wiki for course reviews and old exam questions.",
+  "Several Brussels-campus students recommend the Leuven campus instead, as student life, sports and activities are concentrated there.",
+  "Practise writing by hand and memorising for closed-book exams, and use Pangaea, ESN and the cheap sports card to meet people."
+ ],
+ "top_warnings": [
+  "Exams are traditional: handwritten, closed-book and memorisation-based, even in programming courses, and failing a course is not unusual.",
+  "Small 3-6 ECTS courses carry heavy workloads, which means many courses and a dense January exam period.",
+  "Housing is scarce and expensive; residences fill up, many private rooms require one-year leases, and scams occur.",
+  "The introduction at the Brussels campus was described as chaotic or absent, and getting to know Belgian students is hard.",
+  "Course registration is finalised late, and timetable clashes often force course changes after the semester has started."
+ ],
+ "courses": [
+  {
+   "host_course": "Data management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2022",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Business Intelligence",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2022",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Financial Statement Analysis",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Listed by the student as FSA.",
+   "semester": "Autumn 2022",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Entrepreneurship",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2022",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Systems development",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2022",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Leadership and Behavioural Decision Making",
+   "ects": null,
+   "recognised_as": null,
+   "note": "One of the courses the student learned the most from.",
+   "semester": "Autumn 2023 and Spring 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Environmental Economics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "One of the courses the student learned the most from.",
+   "semester": "Autumn 2023 and Spring 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Strategic Financial Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Useful for the student's bachelor project.",
+   "semester": "Autumn 2024",
+   "home_programme": "Business Administration, Economics"
+  },
+  {
+   "host_course": "Neural Computing and Brain-Computer Interface",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Interesting content but frustrating due to poorly structured course and lectures.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Biomaterials",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Easy, and relevant if you are interested in implants.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Biomedical Measurements and Stimulation",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Very interesting but heavy on calculations in instrumental electronics; stated prerequisites understate what is needed.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Data Mining and Neural Networks",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Good mix of theory and applied cases, though some material is dated.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Biomedical Data Processing",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Heard from others to be very tough but instructive.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Numerical Modelling",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Heard from others that few enjoyed it.",
+   "semester": "Autumn 2022",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Fluid Dynamics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Interesting subject, but some lectures were poorly explained.",
+   "semester": "Autumn 2024",
+   "home_programme": "Engineering"
+  },
+  {
+   "host_course": "Erasmus Dutch course",
+   "ects": "up to 4",
+   "recognised_as": null,
+   "note": "Recommended; relatively easy for Danish speakers who attend regularly.",
+   "semester": "Autumn 2025",
+   "home_programme": "Engineering"
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students in Brussels",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found through the Danish network in Brussels; the Danish Church has dorms for students and interns."
+  },
+  {
+   "type": "Private shared accommodation with other students in Brussels",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found through a friend; Ixelles is recommended as an area."
+  },
+  {
+   "type": "Private shared accommodation with other students in Brussels",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found on Facebook days before the start; the university offers no help and short leases are hard to find."
+  },
+  {
+   "type": "Private room in central Brussels",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found by the student about a month after arrival with some guidance from the university; the centre felt unsafe."
+  },
+  {
+   "type": "Halls of residence off campus (Van Orley Student House, Brussels)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Partner residence applied for in the summer; good location and a great social life."
+  },
+  {
+   "type": "Halls of residence on campus in Leuven",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Booked in mid-August through the university's accommodation portal; the most affordable and hassle-free option."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through Facebook groups."
+  },
+  {
+   "type": "Halls of residence on campus in Leuven",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Applied through KU Leuven's own website; apply early."
+  },
+  {
+   "type": "Private room in a shared house in St. Gilles, Brussels",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "No help from the university; St. Gilles, Ixelles and Flagey are recommended areas."
+  },
+  {
+   "type": "Private shared accommodation with other students in Brussels",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on HousingAnywhere; the university showed where to look and how to apply for dorms."
+  },
+  {
+   "type": "Private shared accommodation with other students in Leuven",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found in a Facebook group; university-listed places mostly need one-year leases. Subletting from locals going abroad is an option."
+  },
+  {
+   "type": "Private room in Leuven",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Dorms were full; found two days before departure. Arrive early since landlords want viewings in person."
+  },
+  {
+   "type": "Halls of residence on campus in Leuven",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Applied on the university website by ranking three residences and writing a one-page letter before the deadline (around April)."
+  },
+  {
+   "type": "Private shared accommodation with other students in Leuven",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Too few residence places; the university only recommended a website."
+  },
+  {
+   "type": "Halls of residence off campus in Leuven",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found in Facebook groups for student housing; university residences fill up quickly."
+  },
+  {
+   "type": "Private shared accommodation with other students in Leuven",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found by searching online with a bit of help from the university."
+  },
+  {
+   "type": "Halls of residence off campus in Leuven",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Applied via the university housing page in good time; residences are great socially. Beware of rental scams."
+  },
+  {
+   "type": "Private room in Leuven",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found on Facebook; residence rooms often open up close to semester start, so avoid paying a private deposit too early."
+  },
+  {
+   "type": "Private room in Leuven",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on Facebook; apply well in advance."
+  },
+  {
+   "type": "Halls of residence off campus in Leuven",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Hard to find; besides university residences, students are referred to a third-party site for private student rooms ('kots')."
+  },
+  {
+   "type": "Private room in Leuven",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found in a Facebook group; start as soon as you get your place and request a video call to avoid scams."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182292).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "The process takes time, especially getting courses approved."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182292).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course registration deadline was mid October, weeks after classes had started."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182292).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses of 3 or 6 ECTS each carried a workload like a 10 ECTS course at AU, so there were many classes."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182292).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Introduction activities were about Belgian culture and languages rather than bonding with other international students."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182292).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The university did little to help international students connect, and local students were very young."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182830).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "The same information had to be typed into several forms in different systems, and preparation was time-consuming and inefficient."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182830).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course registration could not be completed before the semester started."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182830).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was poorly planned, with no separate introduction for Erasmus students."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182830).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The Brussels campus has no sports options, and most activities take place in Leuven."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182830).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were old-fashioned: almost all handwritten without aids, even in coding courses."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "The Erasmus process was confusing and exhausting."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Affordable housing in Brussels for less than 12 months was nearly impossible to find; housing was found on Facebook days before the start, with no help from the university."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arrival was confusing, with nobody to guide new students to the introduction."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses had to be changed on arrival because of timetable overlaps and cancelled courses."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Small courses give only 3 ECTS, so at least five courses are needed for a full semester."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (182845).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Found Brussels dirty and unpleasant, and lived about 30 minutes from campus."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation involved a lot of documents and administrative work."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Brussels was more expensive than expected."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was very unorganised."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The exam format and what was expected were often unclear and very different from AU."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Living in central Brussels felt fairly dangerous."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (318254).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Did not integrate with local students, only with Erasmus students."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322500).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction on the Brussels campus was very unorganised and far below what AU offers."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322500).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Integration organised by the university was very poor, so social life came from the student dorm."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322500).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Some courses require prior knowledge that exchange students may not have."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322500).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Brussels is not safe at night, and some districts are best avoided."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322506).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Finding housing was a struggle for most students the student met."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (322506).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The workload is heavy, so taking more than 20 ECTS is not advised."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (329698).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was very bureaucratic, with many online meetings that felt unnecessary."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (329698).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was no introduction for exchange students."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (329698).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Belgian students spent their time with family and friends at home, so contact was mainly with internationals."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (434510).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Preparation took many hours of pre-approvals, emails, applications and separate deadlines."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (434510).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "The academic level was very high and required a lot of study time."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (434510).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "Exams were handwritten, closed-book and based on memorisation, and every exchange student the student spoke to had failed at least one course."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (434510).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students go home at weekends and the student bars close, so the city empties out."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (434510).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Prices were similar to Denmark and supermarkets were expensive with short opening hours."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (446573).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was difficult and unnecessarily time-consuming."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (446573).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was badly planned and chaotic, with almost no social activities."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (446573).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course sign-up was only possible three weeks after the first day."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (446573).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university gave no help in finding housing."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (446573).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was almost no integration with other students unless you took the initiative yourself."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Business Administration, Economics (558185).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "A lot of time went into applying for grants alongside insurance, subletting and registration."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Comparative Literature, Aesthetics and Culture (441242).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "University-listed housing in Leuven nearly all required a one-year lease and cost at least 800 euros, so housing had to be found via Facebook."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Comparative Literature, Aesthetics and Culture (441242).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "The academic culture is strict and old-school, for example professors must be addressed formally."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Comparative Literature, Aesthetics and Culture (441242).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses give fewer credits for the same or more work than at AU, which means more exams."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (195506).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "Acceptance from the host came so late that the AU semester had already started, causing stress about a possible rejection."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (195506).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "University dorms were full and the university could not help, even advising not to come without housing; a room was found two days before departure."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (195506).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course list was only final a couple of weeks after the semester began, after several rounds of changes."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (195506).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were memorisation-based and on paper, including writing code by hand, and exam rooms were noisy."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (195506).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Some courses were poorly structured, and stated prerequisites did not match what was actually needed."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (197553).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Should have discussed course choices much more with the AU supervisor before choosing."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (197553).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The 3-credit courses are quite heavy, and many courses mean many exams in the last two weeks of January."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (197553).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was harder to get to know local students than internationals."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322484).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "A lot of paperwork and confirmations were needed before departure."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322484).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams are mainly written and closed-book, requiring a lot of memorisation."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322484).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "There are too few student residence places, and the university only recommended a website."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322502).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Overlaps between courses forced course changes."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322502).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "University residences fill up quickly, so housing had to be found in Facebook groups."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322502).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students kept to themselves in lectures and events."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322502).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The exam period is known among students as very hard, which matched the student's experience."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322508).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Preparation was long, and the AU international coordinator was often slow to respond."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322508).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "University exchange websites were hard to navigate and gave little practical information about arriving."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322508).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was so much information that some activities and deadlines were only heard of by word of mouth."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (322508).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Lectures covered only a small part of what the exams demanded."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (344040).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Was scammed on the rental market and lost money."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (344040).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Courses had to be changed because of scheduling problems."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (344040).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was difficult to socialise with Belgian students through classes."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (353841).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was tedious, with many documents to fill in."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (353841).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "After paying a deposit for a private apartment, the student was offered a residence room but could no longer accept it."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (353841).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "The workload was so heavy that the student advises taking at most 25 ECTS there for the sake of mental health."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (353841).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Internationals and locals rarely mixed, and course groups were split by Dutch or English track."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (380682).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing must be applied for well in advance."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (380682).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The study load left no time for social life."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (446562).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Getting the learning agreement approved took time."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (446562).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Registering with the city office required printing a lot of documents."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (446562).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing in Leuven is hard to find, and outside university residences students are referred to a third-party site."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (446562).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Some courses were poorly planned or explained, teaching assistants do not review exercises, and exams contain unexpected questions."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "KU Leuven was slow and the acceptance letter came so late that housing deposit and first rent were paid before the place was confirmed."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Many 3 ECTS courses felt like double the workload, ending in seven January exams, six in a row, one finishing at 19:00 and the next starting at 08:00."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Exams were handwritten and memorisation-based, oral exams were written exams with a short defence, the grading scale differs, and failing is common."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Timetable overlaps found after arrival forced changes into courses without full prerequisites, with little help from the KU Leuven coordinator, so exam dates had to be arranged with professors directly."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing in Leuven is scarce, many landlords do not answer or want one-year contracts, and scammers are common."
+  },
+  {
+   "report_file": "Belgium - KU Leuven - Engineering (568822).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Belgian students were reserved and already had their own circles, so close friendships with them were hard."
+  }
+ ]
+}

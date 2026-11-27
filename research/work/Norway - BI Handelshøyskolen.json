@@ -1,0 +1,132 @@
+{
+ "name": "BI Handelshøyskolen",
+ "country": "Norway",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "Five Business Administration and Economics students (2021-2025) at BI Norwegian Business School in Oslo all rated the stay 5 out of 5. They praised the modern, central campus, practical teaching, a wide course choice, easy setup for Danes (no visa), and a strong introduction weekend and week for meeting people. The hard parts were AU pre-approval (BI publishes its schedule late, and one student had courses rejected repeatedly), shorter and more intense courses, high Oslo prices, and making local friends. Rent was usually 4,000-5,000+ DKK a month, with total costs of 6,000-7,000+ DKK.",
+ "top_tips": [
+  "Apply for housing through BI before its deadline; the school then finds you a room with one of its housing providers.",
+  "Attend the international intro weekend and the intro week, which are the easiest way to make friends.",
+  "Start AU pre-approval early and have backup courses, since BI publishes its schedule late and some courses get turned down.",
+  "If you miss a course at registration, you can apply again during the intro days and change courses for a while after they start.",
+  "Make an effort to meet Norwegian students, for example through clubs and sports, not only internationals."
+ ],
+ "top_warnings": [
+  "Course pre-approval can be stressful: BI's schedule comes late and AU rejected several courses for some students.",
+  "Oslo is expensive, and the Erasmus grant may not even cover student housing.",
+  "Courses are shorter and more intense than at AU.",
+  "It is easier to befriend internationals than local students, who already know each other.",
+  "Some students did not get all their chosen courses at first registration."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Apply through BI by its deadline and it helps you find a room with a housing provider; living in the city centre is recommended."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on the host university's housing page."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "Less than 1,500 DKK",
+   "tip": "Signed up for student housing through the student association; bills included and no deposit."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Arranged through the university."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found on the private market; BI offers a lot of help to those who need it. Find housing early."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (112065).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was easier to get to know exchange students than locals, who already knew each other."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (112065).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "health",
+   "severity": "minor",
+   "paraphrase": "Covid forced the student to go home a week earlier than planned."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (175884).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "AU had problems with most chosen courses, and some were still turned down after the fifth pre-approval application."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (175884).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "The Erasmus grant for Norway did not even cover the student accommodation."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (360913).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Preparation was long and frustrating because approvals did not come in time."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (360913).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses are shorter and therefore more intense than at AU."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (553367).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Did not get some chosen courses and had to apply again during the intro days."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (553367).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It can be hard to make local friends as an exchange student."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (74887).pdf",
+   "semester": "Autumn 2021",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "BI publishes its class schedule just before sign-up, long after AU pre-approval has opened, making pre-approval a struggle."
+  },
+  {
+   "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (74887).pdf",
+   "semester": "Autumn 2021",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction week was shortened because of Covid and most information was given online."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "name": "Institut Barcelona d’Estudis Internacionals, Fundacio Privada",
+ "country": "Spain",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two Political Science students (Autumn 2023 and Spring 2026) rated IBEI in Barcelona 4 out of 5. They liked the international master's-level courses in international relations, security and development, small classes, good teachers and the central campus near the metro and a park. The downsides were late acceptance and information in one year, an almost non-existent introduction for a very small exchange group, small courses so that many courses and exams are needed to reach 30 ECTS, and hard changes after arrival. Barcelona is expensive: rent was 4,500 DKK or more and total monthly costs 6,000-7,000+ DKK.",
+ "top_tips": [
+  "Plan for many courses: electives carry few credits, so reaching 30 ECTS takes around seven or eight courses and a busy exam period.",
+  "Start writing exam papers early; one student had six exams in three weeks.",
+  "Join ESN UPF and the IBEI student WhatsApp group for introduction activities, sports and trips.",
+  "IBEI sends a list of housing websites such as BCU housing; Gràcia and Barceloneta were good areas, and rooms can be found from about 300 EUR.",
+  "Changing courses after arrival is only allowed if AU confirms it is necessary for credit transfer, so choose carefully."
+ ],
+ "top_warnings": [
+  "Acceptance and practical information can come very late.",
+  "The introduction for exchange students is minimal, a short meeting for a group of only a handful of students.",
+  "Courses carry few credits, so many courses and exams are needed, with a heavy exam period.",
+  "Course changes after arrival are restricted, and pre-approval may come after classes start.",
+  "Barcelona housing is expensive, and IBEI does not help directly."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private apartment shared with other AU students in Barceloneta",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Contacted by other Aarhus students on a list of Danes in Barcelona; IBEI only sends a list of housing websites."
+  },
+  {
+   "type": "Whole flat in Gràcia shared with a friend",
+   "monthly_cost": "More than 5,000 DKK",
+   "tip": "Found through BCU housing, which IBEI recommends; prices vary a lot and single rooms can be about 300 EUR."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Acceptance, practical information and the application process all came very late."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There were almost no introduction activities, just two short meetings."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses were signed up for in the first week, so classes started before AU had pre-approved them."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "costly",
+   "paraphrase": "Electives carry few credits, so many courses and exams run at once, ending with six exams in three weeks."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "IBEI only sent a list of housing websites and did not help directly."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (326287).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Did not get to know any local students."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (606684).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "The course structure across four master's programmes and the credit size of courses were not clear in advance."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (606684).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses are small in credits, so seven or eight courses are needed to reach 30 ECTS."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (606684).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was 20 minutes on the first day of classes, with little useful information for the seven exchange students."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (606684).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Could not change a course a week into the semester unless AU confirmed the change was needed for credit transfer."
+  },
+  {
+   "report_file": "Spain - IBEI - Political Science (606684).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "There was little contact with local students, as most students at IBEI are international."
+  }
+ ]
+}

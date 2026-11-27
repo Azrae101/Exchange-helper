@@ -1,0 +1,53 @@
+{
+ "name": "Universität Basel",
+ "country": "Switzerland",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Mathematics, Statistics and Data Science student rated the stay 5 out of 5, drawn by Basel's pharma industry and valuing project work in a research group. Preparation was a bit stressful because the host university's systems were hard to navigate, and the introduction was limited. Switzerland is expensive: rent was over 5,000 DKK and total costs over 7,000 DKK a month.",
+ "top_tips": [
+  "Look for housing on WGzimmer.ch or Unimarkt, the easiest places to find rooms in Switzerland.",
+  "If you can afford it, rent an Airbnb for the first month and find a room once you know the city.",
+  "Courses are chosen during the stay, and you can take courses from other departments and change on arrival.",
+  "Speaking German helps with social life."
+ ],
+ "top_warnings": [
+  "Basel is expensive, with rent above 5,000 DKK and total costs above 7,000 DKK a month.",
+  "The host university's systems are hard to navigate during preparation.",
+  "The introduction programme is small, and the university's housing guidance is weak."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "The university's housing guidance was not very good; WGzimmer.ch or Unimarkt work best."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Switzerland - University of Basel - Mathematics, Statistics and Data Science (218469).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Preparation was a bit stressful because the host university's systems were hard to navigate."
+  },
+  {
+   "report_file": "Switzerland - University of Basel - Mathematics, Statistics and Data Science (218469).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "There was some introduction, but not much."
+  },
+  {
+   "report_file": "Switzerland - University of Basel - Mathematics, Statistics and Data Science (218469).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host university offered housing guidance, but it was not very helpful."
+  }
+ ]
+}

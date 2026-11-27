@@ -1,0 +1,102 @@
+{
+ "name": "National Chengchi University",
+ "country": "Taiwan",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One student, who took computer science and social data courses, rated the stay 5 out of 5, valuing a warm welcome from the international office, a compact campus, student clubs and learning some Mandarin. Preparation was chaotic because of different systems and the time difference, housing guidance came close to the semester start, and the student wanted clearer rules from AU on which courses could be approved. The campus is a little outside downtown Taipei. Monthly costs were 2,000-3,000 DKK, with on-campus housing under 1,500 DKK.",
+ "top_tips": [
+  "Learn basic Mandarin phrases; English is less widely spoken than in many other destinations.",
+  "Join student clubs and talk to classmates: it works better for meeting locals than the department's own events.",
+  "Check carefully where and what your housing options are before you go.",
+  "Ask AU early and clearly which course levels and subjects you are allowed to take."
+ ],
+ "top_warnings": [
+  "Preparation can be chaotic, with different systems and a time difference that slows correspondence.",
+  "Housing guidance arrives close to the semester start, causing uncertainty before departure.",
+  "The campus is outside downtown Taipei, so you need the metro to get into the city."
+ ],
+ "courses": [
+  {
+   "host_course": "Statistics 1",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Big Data for Social Analysis",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Platform Economy",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Technoscience and Contemporary Society",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2023",
+   "home_programme": null
+  },
+  {
+   "host_course": "Machine Learning and Database",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2023",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "The university gave a lot of guidance, but only close to the semester start."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Taiwan - National Chengchi University - all subjects (255588).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Preparation was chaotic because the host does things differently and the time difference made correspondence hard."
+  },
+  {
+   "report_file": "Taiwan - National Chengchi University - all subjects (255588).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "AU's pre-approval did not make clear which course levels and subjects the student was allowed to take."
+  },
+  {
+   "report_file": "Taiwan - National Chengchi University - all subjects (255588).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing guidance came very close to the semester start, causing uncertainty before travelling."
+  },
+  {
+   "report_file": "Taiwan - National Chengchi University - all subjects (255588).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is outside downtown Taipei, so the metro is needed to get into town."
+  }
+ ]
+}
