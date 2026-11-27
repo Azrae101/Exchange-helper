@@ -1,0 +1,377 @@
+{
+ "name": "Adelaide University",
+ "country": "Australia",
+ "report_count": 9,
+ "recommend_yes": 9,
+ "recommend_total": 9,
+ "summary": "All nine Medicine students (2023 onwards) rated the stay 4 or 5 out of 5. They praise the welcoming Australian students and doctors, small-group teaching and simulation training at the Women's and Children's Hospital, and life in Adelaide. The hard parts are the long preparation (visa, health checks, language test, paperwork), a tight start just after Aarhus exams, and a heavy clinical workload with mandatory attendance. It is expensive: most reported over 7,000 DKK a month in total, with rent above 5,000 DKK.",
+ "top_tips": [
+  "Take the English test early if you need one. Medicine requires higher scores, and several students found the PTE (Pearson) test easier to pass than TOEFL.",
+  "The visa needs a tuberculosis screening with chest X-ray at the only approved clinic in Copenhagen, so plan one or two trips there.",
+  "Make a group chat with the other AU medical students going, to keep track of forms, deadlines and practical steps.",
+  "Apply for many grants early. Students who applied widely got several, including from funds they were unsure they qualified for.",
+  "Pack smart, presentable clothes for the hospital, since there are no uniforms, and remember your stethoscope."
+ ],
+ "top_warnings": [
+  "The workload is heavy: attendance at lectures, tutorials and clinic is expected, there are many assessments and sign-offs, and little free time.",
+  "The semester starts in mid January, only days after the Aarhus exams, which made departure and arrival stressful.",
+  "Adelaide is expensive. Student housing such as UniLodge and Scape is costly, and UniLodge leases were described as inflexible.",
+  "The introduction for exchange students was thin in some years, with a formal welcome only months after arrival.",
+  "Courses come as a fixed, pre-approved package and cannot be changed on arrival."
+ ],
+ "courses": [
+  {
+   "host_course": "Women's and Children's Health",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Fixed course package for AU medical students, with a lot of mandatory clinic and sign-offs.",
+   "semester": "Spring 2026",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Gynaecology",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Part of 18 weeks of clinical rotation with no separate exam period.",
+   "semester": "Spring 2027",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Obstetrics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Part of 18 weeks of clinical rotation with no separate exam period.",
+   "semester": "Spring 2027",
+   "home_programme": "Medicine"
+  },
+  {
+   "host_course": "Paediatrics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Part of 18 weeks of clinical rotation with no separate exam period.",
+   "semester": "Spring 2027",
+   "home_programme": "Medicine"
+  }
+ ],
+ "housing": [
+  {
+   "type": "UniLodge apartment shared with other AU students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Inflexible lease: they had to buy kitchen items and pay rent after moving out."
+  },
+  {
+   "type": "UniLodge apartment shared with other AU students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Pricey. Consider sharing a furnished house or flat instead."
+  },
+  {
+   "type": "UniLodge City Gardens apartment shared with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Good location but expensive and inflexible. University-booked options often meant sharing a room. Renting privately is suggested."
+  },
+  {
+   "type": "Private room in North Adelaide",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Walking distance to the Women's and Children's Hospital, quieter and cheaper than the CBD."
+  },
+  {
+   "type": "Private room in a shared flat with a local, found on Flatmates",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Cheaper than campus housing and flexible on move-in and move-out dates."
+  },
+  {
+   "type": "Scape student accommodation in the CBD",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via an email from the host. About 20 minutes walk to the hospital and 5 to campus."
+  },
+  {
+   "type": "Scape student accommodation shared with another AU student",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Nice but very small and expensive. Cheaper options exist."
+  },
+  {
+   "type": "Shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Little help from the host beyond pointing to one option."
+  },
+  {
+   "type": "Rooms in two different flats found on Flatmates",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "No guidance from the host. Flatmates is recommended."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Australia - Adelaide University - Medicine (255521).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation felt stressful and disorganised, with worry about forgetting something like the visa."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (255521).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arrived at the weekend with teaching starting Monday and no proper introduction to the Australian health system."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (255521).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "The UniLodge lease could not be broken, so rent was paid for 1.5 months after moving out."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (256473).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "english-test",
+   "severity": "costly",
+   "paraphrase": "Needed an English test with higher scores for medicine, and it was stressful when the first attempt failed."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (256473).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Many administrative tasks before departure, including visa, language test, online courses and course sign-up."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (256473).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "UniLodge was quite expensive, and shared houses for a large group were hard to find."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (266931).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "english-test",
+   "severity": "costly",
+   "paraphrase": "Failed TOEFL once, and others failed several times, before passing with the Pearson test."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (266931).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "A lot of preparation was required, including medical examinations and online courses."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (266931).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "The Adelaide term began only a few days after the Aarhus exams, which caused stress around departure."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (266931).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "UniLodge was expensive and inflexible, and university-booked options often meant sharing a room."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "The visa required a tuberculosis screening at the single approved clinic in Copenhagen, meaning one or two trips."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Hard to keep track of all the approvals sent back and forth between the universities."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host could be slow in processing the steps before course sign-up."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "Students rushed from their last Aarhus exam to fly the same night to make O-week, which was hard on mental health."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Nothing much happened during O-week, so the rush to arrive was unnecessary."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "No hospital uniforms, so they had to buy a new set of presentable clothes."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (380697).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local medical students form tight cliques, though the exchange students found their own group."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (389254).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction for exchange students was postponed until two months after arrival."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (389254).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Host housing information covered only campus housing, which a non-student partner could not use."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (389258).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Many steps to prepare, such as vaccinations, visa and indemnity insurance, with fear of forgetting something."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (389258).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "No introduction at the university, lectures started straight away and the formal welcome came in April."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (389258).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Confirmation that there would be no OSCE exam came only at the end of March, and full attendance was expected."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (615627).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Quite a lot of paperwork had to be started a couple of months in advance."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (615627).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Small problems arose because the university had just merged and the course had been revised."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (615627).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Heavy workload with frequent assessment and many sign-offs."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (615627).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Scape accommodation was very small and very expensive."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (618498).pdf",
+   "semester": "Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The preparation process was very long."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (618498).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Surprised by the amount of mandatory clinic and school work."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (618498).pdf",
+   "semester": "Spring 2026",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Little housing help from the host."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (621641).pdf",
+   "semester": "Spring 2027",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparing many documents during an exam period was stressful, with few good contacts to check things."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (621641).pdf",
+   "semester": "Spring 2027",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "Because of exams and a flight delay, arrived only the day before the semester started after a three-day trip."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (621641).pdf",
+   "semester": "Spring 2027",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Academically demanding with 18 weeks of rotation and little free time."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (621641).pdf",
+   "semester": "Spring 2027",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "No housing guidance from the host."
+  },
+  {
+   "report_file": "Australia - Adelaide University - Medicine (621641).pdf",
+   "semester": "Spring 2027",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Adelaide is fairly expensive, like Australia in general."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Hokkaido University",
+ "country": "Japan",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Both students (spring 2023 and spring 2024) would recommend Hokkaido University in Sapporo, rating it 5 and 4 out of 5. They liked the large green campus, cheap university dorms (1,500-2,000 DKK a month) and travelling around Hokkaido, with total monthly costs of 3,000-6,000 DKK. One found preparation smooth, while the other got visa information very late and missed social introduction activities; meeting local students can be hard because they take few classes in English.",
+ "top_tips": [
+  "The Certificate of Eligibility needed for the visa may only arrive about two weeks before departure, so plan for a late visa application.",
+  "Housing is provided by the university: you rank a few dorms and are assigned one.",
+  "You can try many courses in the first weeks before locking in your choices around the end of the month; just make sure you end up with enough credits for AU.",
+  "Join one of the many university clubs to meet people, and rent a car to explore Hokkaido.",
+  "Apply for specific scholarships, for example ones linked to Japan such as the Sasakawa Foundation, since flights are expensive."
+ ],
+ "top_warnings": [
+  "Information before departure, including on the visa, can come very late.",
+  "There may be few social introduction activities on arrival.",
+  "It is hard to get to know Japanese students, who take few English-taught classes and are busy.",
+  "Temperatures in April and May swing a lot, with cold evenings."
+ ],
+ "courses": [
+  {
+   "host_course": "Japanese Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Enjoyable but not very academically challenging.",
+   "semester": "Spring 2024",
+   "home_programme": null
+  },
+  {
+   "host_course": "Psycholinguistics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Very interesting for a student interested in linguistics.",
+   "semester": "Spring 2024",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "University dorm on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Required to live in university housing; you list dorm priorities and get one offered."
+  },
+  {
+   "type": "University dorm on campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Provided by the university; rooms are assigned at random from your priorities."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Japan - Hokkaido University - all subjects (277970).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Visa information came very late and the Certificate of Eligibility only arrived about two weeks before departure, causing worry and stress."
+  },
+  {
+   "report_file": "Japan - Hokkaido University - all subjects (277970).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "No social introduction activities, only one practical information meeting."
+  },
+  {
+   "report_file": "Japan - Hokkaido University - all subjects (405380).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Hard to get to know local students, who take few English classes and are busy."
+  }
+ ]
+}

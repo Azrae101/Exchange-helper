@@ -1,0 +1,26 @@
+{
+ "name": "Masaryk University",
+ "country": "Czech Republic",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Education Science student (autumn 2024) rated the stay 3 out of 5 but still recommended going, mainly for the experience of living abroad and how easy it was to make friends, both Erasmus students and locals. The hard part was the academic side: the teaching and exam methods were unfamiliar, and some teachers were seen as unhelpful, although the coordinators helped a lot. Living in a private apartment, monthly costs were above 7,000 DKK.",
+ "top_tips": [
+  "Check before you choose that you can handle the host's teaching and exam methods.",
+  "Use the housing websites the university recommends to avoid being cheated.",
+  "Expect to adjust your course sign-up after arrival, as courses can change.",
+  "The faculty is in the city centre, and Erasmus parties and bars make it easy to meet both internationals and locals."
+ ],
+ "top_warnings": [
+  "The school system and exams were very different and made the coursework harder than expected.",
+  "A private apartment fell through shortly before arrival, and private housing cost over 5,000 DKK a month."
+ ],
+ "courses": [],
+ "housing": [
+  {"type": "Private apartment", "monthly_cost": "more than 5,000 DKK", "tip": "Use the websites the university recommends; have a backup in case a booking falls through."}
+ ],
+ "problems": [
+  {"report_file": "Czech Republic - Masaryk University - Education Science (446572).pdf", "semester": "Autumn 2024", "stage": "During", "category": "housing", "severity": "costly", "paraphrase": "The first apartment fell through, so new housing had to be found a week before arrival."},
+  {"report_file": "Czech Republic - Masaryk University - Education Science (446572).pdf", "semester": "Autumn 2024", "stage": "During", "category": "teaching", "severity": "costly", "paraphrase": "Unfamiliar teaching and exam methods, and teachers who showed little trust in students, made the work much harder."}
+ ]
+}

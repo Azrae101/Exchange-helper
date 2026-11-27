@@ -1,0 +1,51 @@
+{
+ "name": "Koc University",
+ "country": "Türkiye",
+ "report_count": 3,
+ "recommend_yes": 2,
+ "recommend_total": 3,
+ "summary": "Three Business Administration and Economics students (autumn 2021, 2022 and 2025) all loved the social life, the mentors and the introduction week, and describe the campus as a small city of its own. Two rated the stay 5 out of 5, but one rated it 2 because getting courses approved at AU was stressful and the Turkish system of participation grades, midterms, finals and projects was a shock. The campus is far from central Istanbul, and visa and residence permit paperwork is slow. Total costs were about 4,000 to 6,000 DKK a month.",
+ "top_tips": [
+  "Sort out course pre-approval at AU early: the host course list only comes out in September, so get approval based on courses offered in earlier years.",
+  "Write a short letter with your AU transcript to professors of advanced courses before enrolment, and ask even if a course says it is closed to exchange students.",
+  "Living in the West Campus dorms keeps the commute short; free shuttles run to the main campus. Rent for the whole semester is paid upfront.",
+  "Check visa requirements early and start the residence permit soon after arrival, and be patient, as processing is slow.",
+  "Learn some basic Turkish before you go and join ESI (Erasmus Social Istanbul) events."
+ ],
+ "top_warnings": [
+  "Getting courses approved at AU can be stressful and slow.",
+  "The teaching system is very different, with mandatory attendance, participation grades, midterms, finals and projects, and some professors will not let you withdraw.",
+  "The campus is far from the city centre; commuting from central areas takes about an hour.",
+  "The visa and residence permit process can be messy.",
+  "Many local people speak little English."
+ ],
+ "courses": [
+  {"host_course": "Labor Economics", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null},
+  {"host_course": "Advertising & Promotions", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null},
+  {"host_course": "International Trade", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null},
+  {"host_course": "Family Business Management", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null},
+  {"host_course": "Financial Statements Analysis", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null},
+  {"host_course": "Turkish I", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null}
+ ],
+ "housing": [
+  {"type": "Private shared accommodation with other students", "monthly_cost": "3,000-3,500 DKK", "tip": "The campus dorms required COVID vaccination at the time, so housing was found privately."},
+  {"type": "University halls of residence (West Campus), room shared by three students", "monthly_cost": "2,500-3,000 DKK", "tip": "Apply through the university in August and pay the whole semester upfront; free shuttles run to the main campus."},
+  {"type": "Private rented flat found through family", "monthly_cost": "2,000-2,500 per month", "tip": "Plan housing before arrival to avoid stress in the introduction week."}
+ ],
+ "problems": [
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "preapproval", "severity": "costly", "paraphrase": "AU rejected many of the chosen courses and had no list of accepted courses, causing a lot of stress during the stay."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "teaching", "severity": "costly", "paraphrase": "Participation grades, midterms, finals and projects were a big change from Denmark and made the semester much harder."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Professors were strict about enrolment, and some would not let students withdraw from a course."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The campus dorms only accepted COVID-vaccinated students, so other housing had to be found."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The university is far from the city, so travel there takes time."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "The host course list came out too late for courses to be pre-approved before the add-drop period ended."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "Before", "category": "visa", "severity": "minor", "paraphrase": "Warns that visa requirements can cause issues, especially for non-Danish citizens living in Denmark."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Many economics courses require prerequisites, so students must write to professors before enrolment."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "During", "category": "admin", "severity": "minor", "paraphrase": "The university was slow to process things and the residence permit was complicated and needed an early start."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "During", "category": "language", "severity": "minor", "paraphrase": "Most local people and many Turkish students speak little English."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The campus is on a hill far from the centre, and friends living in Taksim commuted about an hour each way."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (76091).pdf", "semester": "Autumn 2021", "stage": "During", "category": "admin", "severity": "minor", "paraphrase": "The visa process after arrival was a big mess."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (76091).pdf", "semester": "Autumn 2021", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "The Turkish education system is very different from the Danish one."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (76091).pdf", "semester": "Autumn 2021", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Course places were limited, so students had to be quick to get the courses they wanted."}
+ ]
+}

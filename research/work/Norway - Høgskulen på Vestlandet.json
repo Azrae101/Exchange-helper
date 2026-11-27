@@ -1,0 +1,40 @@
+{
+ "name": "Høgskulen på Vestlandet",
+ "country": "Norway",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "All four Sports Science students (autumn 2022 and spring 2026) studied outdoor life (friluftsliv) at the Sogndal campus and rated the stay 5 out of 5. They loved the nature, the many active student organisations and the friendships with other international students, in a small town where everything is within walking distance. Monthly costs were 3,000 to 5,000 DKK, with rent around 2,000 to 3,000 DKK. The common complaint is that Norwegian students are hard to get to know, partly because the exchange students form their own class.",
+ "top_tips": [
+  "Apply for housing through the student welfare organisation Saman (saman.no); it is not always clearly explained that you must do this yourself.",
+  "Look into the student organisations before arrival (for example Lurkalaget and Studentspretten); they organise much of the social life.",
+  "Be outgoing with Norwegian students, or consider living privately if you want more contact with locals.",
+  "Much outdoor equipment can be bought in Norway, so you need not buy everything new before leaving.",
+  "Make your own list of document deadlines, including those after you return, as the Erasmus websites are hard to follow."
+ ],
+ "top_warnings": [
+  "Norwegian students are hard to get in contact with, and the international class has little contact with other classes.",
+  "The paperwork and Erasmus websites before departure can be confusing.",
+  "Little help from the university with finding housing."
+ ],
+ "courses": [
+  {"host_course": "Outdoor Education", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": null}
+ ],
+ "housing": [
+  {"type": "Shared student housing through Saman", "monthly_cost": "2,000-2,500 DKK", "tip": "Not clear you had to apply via Saman yourself, and little help from the university."},
+  {"type": "Student hall off campus", "monthly_cost": "2,500-3,000 DKK", "tip": "Found through a website the host university recommended."},
+  {"type": "Student hall off campus through Saman", "monthly_cost": "2,000-2,500 DKK", "tip": "A bit problematic at first, but Saman helped well."},
+  {"type": "Student hall off campus", "monthly_cost": "2,000-2,500 DKK", "tip": "The student organisation helped a lot. Live privately if you want to mix with locals."}
+ ],
+ "problems": [
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (174750).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "It was unclear that housing had to be found via Saman, and the university gave little help."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (174750).pdf", "semester": "Autumn 2022", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "The international class had no relations to other classes, and contact with locals had to be sought out."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (174750).pdf", "semester": "Autumn 2022", "stage": "During", "category": "money", "severity": "minor", "paraphrase": "Bought new outdoor equipment at home that could have been obtained in Norway."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (177042).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Hard to navigate the websites and Erasmus documents, and some information was missed."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (177042).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "Getting housing through Saman was a bit problematic at first."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (177042).pdf", "semester": "Autumn 2022", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Norwegian students were difficult to get in contact with."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (615667).pdf", "semester": "Spring 2026", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "There was a lot of paperwork before departure."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (615667).pdf", "semester": "Spring 2026", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "The introduction was short and could have been more social."},
+  {"report_file": "Norway - Western Norway University of Applied Sciences - Sports Science (615667).pdf", "semester": "Spring 2026", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Getting to know locals was harder than meeting international students."}
+ ]
+}

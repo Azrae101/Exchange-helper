@@ -1,0 +1,260 @@
+{
+ "name": "Keio University",
+ "country": "Japan",
+ "report_count": 5,
+ "recommend_yes": 5,
+ "recommend_total": 5,
+ "summary": "All five students rated their stay 4 out of 5, mainly for life in Tokyo, the central campus, club activities and travel around Japan. Typical monthly costs were 4,000-7,000 DKK, with rent around 3,000-4,000 DKK. The common complaints were stressful preparation (visa, many documents and hard-to-match credits during pre-approval), a thin university introduction, courses allocated by lottery, attendance-based grading, and few chances to meet Japanese students. Views on the academic level vary, but several found courses easy individually and heavy in total.",
+ "top_tips": [
+  "Get many backup courses pre-approved: course places are decided by lottery, and you may have to redo pre-approval afterwards.",
+  "Agree in writing with AU how Keio credits and course levels convert to ECTS before you leave.",
+  "Go to class: attendance counts heavily towards grades and credits.",
+  "Housing is chosen from a university list of dorms by priority; Oakhouse is an alternative for share houses, and living in Kanagawa is cheaper.",
+  "Apply early for scholarships, for example the JASSO scholarship offered via Keio and grants found through legatbogen.dk."
+ ],
+ "top_warnings": [
+  "Preparation is stressful, with many documents (such as a tuberculosis test) and a visa that arrives late.",
+  "The university's introduction and social events for exchange students are limited, especially if you do not live in a dorm.",
+  "Many courses and activities are in Japanese, and English-taught courses have few Japanese students.",
+  "Opening a Japanese bank account can take weeks, especially if your name has Danish letters.",
+  "Rules and deadlines are strict, with little flexibility."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private room",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found through Oakhouse; the university helps with dorms but the best ones near campus go to students with the highest grades."
+  },
+  {
+   "type": "Share house off campus",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found through Oakhouse, which had good customer service and was easy to use."
+  },
+  {
+   "type": "Private room in a dormitory",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Chosen from a university list of dorms: pick three and get offered one."
+  },
+  {
+   "type": "International dormitory off campus with shared units",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Applied around June via a priority list; Hiyoshi International Dormitory was very social, though floors were gender segregated."
+  },
+  {
+   "type": "Dormitory off campus",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Booked through the university dorm platform; many students live in cheaper Kanagawa and commute by train."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Covid restrictions made it unclear whether the visa would be granted, and it arrived late, causing a lot of stress."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Course levels were hard to match because the Japanese year system does not translate easily to ECTS."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was very thin, with almost nothing for students not living in dorms."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The university gave little help with private housing, and the dorms nearest campus went to students with the highest grades."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "admin",
+   "severity": "costly",
+   "paraphrase": "Opening the Japanese bank account needed for the JASSO scholarship took six weeks because of a Danish letter in the student's name."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Grades depend heavily on attendance, and professors may fail students who skip class."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244358).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Social activities were mostly Japanese language practice, with no information for students outside the dorms."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Getting courses pre-approved was very stressful because the credit systems do not match and advisers gave conflicting answers."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Exchange students got barely any introduction and were largely on their own."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Many courses were in Japanese or full, making it very hard to sign up for enough courses to keep the visa."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Many student activities were held in Japanese, so a non-language student could not take part."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Living in a share house and with few university events, it was hard to socialise with other students."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Physical attendance was required for credits, even though students with a fever were barred from campus."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (244366).pdf",
+   "semester": "Autumn and Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Found the academic level in social science well below the Danish standard."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (318242).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The university arranged few events for new students; only the dorm gave an introduction."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (318242).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Spent a lot of time on public transport getting to the university."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (323524).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Unsure how credits would translate and had to consult several different advisers to get an answer."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (323524).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Popular courses are allocated by lottery, so students can miss courses they wanted."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (323524).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Courses were not very hard, but the combined workload of many courses could be overwhelming."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (323524).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "admin",
+   "severity": "minor",
+   "paraphrase": "Rules and deadlines are applied strictly with little flexibility."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (323524).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Few Japanese students were in the English-taught courses, so contact with locals had to be sought out."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (390479).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "costly",
+   "paraphrase": "Keio required time-consuming documents such as a tuberculosis test and many academic records, with many deadlines."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (390479).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses changed after the lottery, so pre-approval had to be redone."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (390479).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course selection is a lottery, so extra backup courses are needed."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (390479).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The dorm check-in window was only two days, more than two weeks before courses started."
+  },
+  {
+   "report_file": "Japan - Keio University - all subjects (390479).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Little interaction with local students."
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "name": "KDI School of Public Policy and Management",
+ "country": "Korea, Republic of",
+ "report_count": 5,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "Four Political Science students (2023 and 2025) rated KDI 5 out of 5, praising the very open and international student body, the home-visit programme with a Korean student, the field trips, clubs and new facilities. KDI is a graduate policy school in Sejong, not Seoul, and AU students are often its only exchange students, so start-up information and course lists can come late. Courses are 3.75 ECTS each and the school runs trimesters, so 30 ECTS usually means staying for spring and summer (until about August). Monthly costs were about 2,000-5,000 DKK including a cheap campus dorm. A fifth report filed under KDI actually describes Sogang University in Seoul and is not used for the details here.",
+ "top_tips": [
+  "Plan for 8 courses of 3.75 ECTS to reach 30 ECTS: take up to 5 in spring and the rest in the summer trimester (6-week summer courses are more intense).",
+  "Look at last year's course list before you go and check with AU that what you pick can be transferred, since the final list comes late.",
+  "Apply for the campus dorm through the school's own system: it is easy and costs under 2,000 DKK a month, mostly in double rooms (single rooms can be requested).",
+  "Learn the Korean alphabet before you leave, as many places have no English signs.",
+  "Pack for both a cold winter and a hot, humid summer, and join the home-visit programme to get to know Korean students."
+ ],
+ "top_warnings": [
+  "KDI is in the quiet city of Sejong, not Seoul, and you may be the only exchange students there.",
+  "Course information arrives late, which makes pre-approval at AU hard.",
+  "For the residence card you need to deposit about 7 million KRW in a Korean bank account after arrival.",
+  "The trimester system stretches the stay to late summer to reach 30 ECTS.",
+  "The Korean language and culture course cannot be approved for credit."
+ ],
+ "courses": [
+  {"host_course": "Global Energy Policy", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Valuation and Risk Analysis", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Public Policy Analysis", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Technological Change and Environment", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Topics in North Korean Economy", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Public Organisations and Management", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Digitalisation and Public Policy Problems", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Korean Economic Development", "ects": 3.75, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Korean Language and Culture", "ects": 3.75, "recognised_as": "not approved at AU", "note": "Not difficult, but could not be credited.", "semester": "Spring 2023", "home_programme": "Political Science"}
+ ],
+ "housing": [
+  {"type": "Campus dormitory", "monthly_cost": "less than 1,500 DKK", "tip": "Dorm place is guaranteed and you apply on a simple website."},
+  {"type": "Campus dormitory, mostly double rooms", "monthly_cost": "less than 1,500 DKK", "tip": "State your roommate preference when applying, or ask for a single room."},
+  {"type": "Campus dormitory", "monthly_cost": "1,500-2,000 DKK", "tip": "The school tells you about the option and you apply in its own online system."},
+  {"type": "Campus dormitory", "monthly_cost": "1,500-2,000 DKK", "tip": "Apply through E-KDIS, the school helps and it is easy."}
+ ],
+ "problems": [
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (252778).pdf", "semester": "Spring 2023", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "Courses were published last minute, making pre-approval before the semester difficult."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (252778).pdf", "semester": "Spring 2023", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "As the only exchange students they were somewhat forgotten in the introduction, and arrival involved many forms and a medical check."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (266927).pdf", "semester": "Spring 2023", "stage": "Before", "category": "visa", "severity": "minor", "paraphrase": "Needed two trips to Copenhagen to apply for and collect the Korean visa."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (266927).pdf", "semester": "Spring 2023", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "The Korean language and culture course could not be approved for credit."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (266927).pdf", "semester": "Spring 2023", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Course sign-up only happened after arrival, at the end of January."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (266927).pdf", "semester": "Spring 2023", "stage": "During", "category": "language", "severity": "minor", "paraphrase": "Many places have no English signs, so knowing the Korean alphabet helps."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511467).pdf", "semester": "Spring 2025", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Many documents were needed for the host application and the visa."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511467).pdf", "semester": "Spring 2025", "stage": "During", "category": "admin", "severity": "costly", "paraphrase": "The residence card required depositing about 7 million KRW in a Korean bank account."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511467).pdf", "semester": "Spring 2025", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Mandatory courses for regular students can make it hard to get into specific classes."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511504).pdf", "semester": "Spring 2025", "stage": "Before", "category": "deadlines", "severity": "minor", "paraphrase": "Preparation was stressful because many things could only be done at the last minute."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511504).pdf", "semester": "Spring 2025", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "With 3.75 ECTS courses, a 5-course cap and trimesters, reaching 30 ECTS means staying into the summer trimester."},
+  {"report_file": "Korea (Republic) - KDI School of Public Policy and Management - Political Science (511504).pdf", "semester": "Spring 2025", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The school is in Sejong rather than Seoul, a quieter city that is very different."}
+ ]
+}

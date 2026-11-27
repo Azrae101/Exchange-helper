@@ -1,0 +1,32 @@
+{
+ "name": "Sabanci Üniversitesi",
+ "country": "Türkiye",
+ "report_count": 2,
+ "recommend_yes": 1,
+ "recommend_total": 2,
+ "summary": "Two Political Science students rated their stay 4 and 3 out of 5. Both valued the small classes, helpful professors and experiencing Istanbul, but advise against living on the remote campus, as there is little life around it; most exchange students live in Kadikoy. The academic level is demanding (one called it their hardest semester ever), and it can be unclear which courses AU will give credit for. Total costs were reported at 4,000 to 5,000 DKK and over 7,000 DKK a month.",
+ "top_tips": [
+  "Live in the city rather than on campus; Kadikoy is lively and home to most exchange students.",
+  "Check the AU list of pre-approved courses early, as it has few entries for this university.",
+  "Use the small classes to get guidance from professors on your own interests.",
+  "Join the groups and activities the international students organise."
+ ],
+ "top_warnings": [
+  "The campus is far from city life, so living on campus is not recommended.",
+  "The workload and level are high.",
+  "It can be confusing which courses give credit at AU.",
+  "Regular local students mix little with exchange students, and there is not much social life on campus."
+ ],
+ "courses": [],
+ "housing": [
+  {"type": "Halls of residence on campus, later moved into the city", "monthly_cost": "2,000-2,500 per month", "tip": "Kadikoy is the best area to live in."},
+  {"type": "Airbnb in the city", "monthly_cost": null, "tip": "The university offers campus housing, but it is not recommended."}
+ ],
+ "problems": [
+  {"report_file": "Turkey - Sabanci University - Political Science (179454).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "Few courses were on AU's pre-approved list and it was confusing which courses would give credit."},
+  {"report_file": "Turkey - Sabanci University - Political Science (179454).pdf", "semester": "Autumn 2022", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Most local students did not mix with exchange students and there was little social life on the strict campus."},
+  {"report_file": "Turkey - Sabanci University - Political Science (612899).pdf", "semester": null, "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The on-campus housing offered by the university was not worth taking."},
+  {"report_file": "Turkey - Sabanci University - Political Science (612899).pdf", "semester": null, "stage": "During", "category": "location", "severity": "minor", "paraphrase": "There is no city life around the campus."},
+  {"report_file": "Turkey - Sabanci University - Political Science (612899).pdf", "semester": null, "stage": "During", "category": "course-level", "severity": "costly", "paraphrase": "Academically it was the hardest semester the student had ever had."}
+ ]
+}

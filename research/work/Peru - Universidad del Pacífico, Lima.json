@@ -1,0 +1,29 @@
+{
+ "name": "Universidad del Pacífico, Lima",
+ "country": "Peru",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Business Administration/Economics student (autumn 2024) rated the stay 5 out of 5, mainly for the people, the strong Erasmus network in Lima, a good buddy programme and the chance to travel and practise Spanish. Monthly costs were 5,000 to 6,000 DKK, with rent of 2,500 to 3,000 DKK. The hard part was course registration, which took hours at the international office every day for a week, although the student was told that semester was unusual.",
+ "top_tips": [
+  "Buy refundable plane tickets around February or March, before the host's confirmation arrives, as they get much more expensive later.",
+  "Live in the Miraflores district; it is 40 to 50 minutes by bus from campus but the campus area itself is not very lively.",
+  "Ask previous exchange students about housing; the university also helps with finding accommodation.",
+  "Join the buddy programme and the Erasmus network events to meet locals and other students.",
+  "Courses can be changed after arrival."
+ ],
+ "top_warnings": [
+  "Course registration was chaotic: expect to spend a lot of time at the international office to settle your schedule.",
+  "Information from the host can come later than you expect."
+ ],
+ "courses": [],
+ "housing": [
+  {"type": "Private shared accommodation with other students", "monthly_cost": "2,500-3,000 DKK", "tip": "Found through a previous exchange student. Miraflores is a good district to live in."}
+ ],
+ "problems": [
+  {"report_file": "Peru - University of the Pacific - Business Administration, Economics (433038).pdf", "semester": "Autumn 2024", "stage": "Before", "category": "host-contact", "severity": "minor", "paraphrase": "Communication from the host sometimes came later than expected, though answers to questions were quick."},
+  {"report_file": "Peru - University of the Pacific - Business Administration, Economics (433038).pdf", "semester": "Autumn 2024", "stage": "Before", "category": "deadlines", "severity": "minor", "paraphrase": "Confirmation from the host came late, when plane tickets had become much more expensive."},
+  {"report_file": "Peru - University of the Pacific - Business Administration, Economics (433038).pdf", "semester": "Autumn 2024", "stage": "During", "category": "registration", "severity": "costly", "paraphrase": "Choosing courses was so problematic that it took 2 to 3 hours a day at the international office for a week."},
+  {"report_file": "Peru - University of the Pacific - Business Administration, Economics (433038).pdf", "semester": "Autumn 2024", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The campus area is not very interesting, and the recommended district is 40 to 50 minutes away by bus."}
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "name": "Budapesti Corvinus Egyetem",
+ "country": "Hungary",
+ "report_count": 8,
+ "recommend_yes": 8,
+ "recommend_total": 8,
+ "summary": "All eight students rated Corvinus in Budapest 4 or 5 out of 5, praising the beautiful central campus by the Danube, the city, cheap travel to nearby countries and the many ESN events for exchange students. Several found the courses easier than at AU, and one noted that some courses were not approved by AU at master's level. The biggest frustration is first-come, first-served course registration: courses fill within minutes, and some students lost all their pre-approved courses. Students found their own housing (3,000-4,500 DKK a month for a shared flat) and typically spent 5,000-6,000 DKK a month in total, with most socialising mainly with other internationals.",
+ "top_tips": [
+  "Be online the minute course registration opens, since spots go first come, first served, and get plenty of back-up courses pre-approved by AU.",
+  "Choosing courses that AU has approved before, or that resemble AU electives, makes pre-approval easier.",
+  "The university does not arrange housing: look early on local rental portals, Airbnb or Facebook, and watch out for scammers. The 5th and 7th districts are popular.",
+  "Join ESN and Erasmus Life Budapest events, especially in the introduction weeks, to build a network fast.",
+  "Bring printed copies of your papers for the administration office on arrival."
+ ],
+ "top_warnings": [
+  "Courses fill up fast and Erasmus students are not always told about the first-come, first-served system, so pre-approved courses may be full.",
+  "Courses can be cancelled or changed, and you may not know your final courses until late August or September, which means redoing the learning agreement.",
+  "Communication from the host can be slow and unclear.",
+  "The academic level is lower than at AU, and AU may reject some courses for a master's degree.",
+  "Most of your social circle will be other international students."
+ ],
+ "courses": [
+  {
+   "host_course": "Globalization and Economic Power",
+   "ects": null,
+   "recognised_as": null,
+   "note": "The hardest of this student's courses, taught basic economic theory not covered at AU.",
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Latin America: Social, Political and Economic Challenges",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "CSR and Sustainability Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Comparative Cross Cultural Management",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "2,500-3,000 DKK",
+   "tip": "Found through personal contacts. Unclear whether the university helps."
+  },
+  {
+   "type": "Apartment",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found on the midterm-Budapest site with a contract signed before arrival. No help from the university."
+  },
+  {
+   "type": "Private room, living alone next to the university",
+   "monthly_cost": "about 6,750 DKK",
+   "tip": "Found on a local housing portal. Far above average: a cheap room can be had for 2,500-3,000 DKK."
+  },
+  {
+   "type": "Private shared accommodation with another AU student",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found through a rental service for exchange students. Facebook has options too, but beware of scammers."
+  },
+  {
+   "type": "Shared Airbnb with another AU student",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "The 7th district is a good area to live."
+  },
+  {
+   "type": "Shared Airbnb flat",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Booked in March. Many other exchange students lived more cheaply in shared flats."
+  },
+  {
+   "type": "Shared apartment with other AU students in the 7th district",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found around June. The university only sent links to housing sites."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Found online. Finding housing was the most stressful part of preparation. Advises against Anita's Apartments."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (174786).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host university was not always good at answering questions before departure."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (174786).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "The university changed from public to private, many subjects changed, and the pre-approved courses no longer matched, causing a lot of trouble switching."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (174786).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Only met international students, not locals."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (322526).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation meant many official documents and more work than expected."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (322526).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "Registering two days after opening was too late: most wanted courses were full, and Erasmus students were not told it was first come, first served."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (322526).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The university had no official activities for Erasmus students and did not point them to ESN."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (323564).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "All pre-approved courses were already full by the time of sign-up, and choosing courses was a tedious, bureaucratic process."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (323564).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was much lower than in Denmark, so little was learned academically."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (323564).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Had little contact with local students."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (360918).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "AU would not approve many courses because their level did not match a master's degree."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (360918).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The host could not help with housing, and Facebook housing groups have many scammers."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (360918).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Classes were almost all exchange students, so few Hungarian students were met."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (433102).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses were cancelled on arrival and new ones had to be chosen quickly before they filled up."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (433106).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The host was slower and less clear in its replies than AU."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (433106).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Course places are only confirmed in late August or September, which can mean taking another course and redoing the learning agreement."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (553364).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Finding housing was the most stressful part, and the apartment provider used was not recommended."
+  },
+  {
+   "report_file": "Hungary - Corvinus University of Budapest - Business Administration, Economics (553364).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Missed some introduction activities because of a summer course at AU."
+  }
+ ]
+}

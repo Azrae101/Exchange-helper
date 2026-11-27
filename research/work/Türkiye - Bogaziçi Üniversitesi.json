@@ -1,0 +1,47 @@
+{
+ "name": "Bogaziçi Üniversitesi",
+ "country": "Türkiye",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Two Political Science students (spring and autumn 2025) rated their stay in Istanbul 4 and 5 out of 5, praising the beautiful campus, the many student clubs and the friends they made, first among exchange students and later with Turkish students. Courses need a request to each professor, and the workload is heavy even if the level is manageable. Housing ran about 3,000 to 4,000 DKK a month and total costs about 5,000 to 7,000 DKK. Getting a residence permit was a long and fiddly process.",
+ "top_tips": [
+  "Attend the orientation day and the exchange student activities: it is the easiest way to make friends early.",
+  "To get into a course you must write a short request to each professor; mention that you are an exchange student, and use the first week to try classes before deciding.",
+  "University housing is limited, so look on Airbnb or in Facebook groups about a month ahead; areas near the metro or a direct bus to campus make the commute easier.",
+  "For the residence permit, buy a cheap Turkish health insurance, get an address document, pay the fee early in the day, and ask the international office for help with the online form.",
+  "Apply for scholarships early, and get a student Istanbul card for cheaper public transport."
+ ],
+ "top_warnings": [
+  "The residence permit takes many documents and a lot of time.",
+  "The workload is big and exams are handwritten in class, so choose courses carefully.",
+  "Istanbul is huge: an hour or more of commuting to campus is normal.",
+  "Some courses you hoped for may not be open when you choose."
+ ],
+ "courses": [
+  {"host_course": "Peace and Conflict", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Middle East in World Politics", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "International Politics of the Balkans", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Foreign Policy", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Research and Reading in Comparative Politics", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Turkish for Foreigners", "ects": null, "recognised_as": null, "note": "Non-credit.", "semester": "Spring 2025", "home_programme": "Political Science"},
+  {"host_course": "Advanced Research Methods", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": "Political Science"},
+  {"host_course": "Political Economy of Exclusion", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": "Political Science"},
+  {"host_course": "Politics and Society in the Middle East", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": "Political Science"},
+  {"host_course": "Fundamentals of Political Economy", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": "Political Science"},
+  {"host_course": "Social Movements", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": "Political Science"}
+ ],
+ "housing": [
+  {"type": "Private shared accommodation with other students, found on Airbnb", "monthly_cost": "3,500-4,000 DKK", "tip": "Booked about a month ahead; university residences were limited. Besiktas has a direct bus to campus."},
+  {"type": "Airbnb apartment", "monthly_cost": "3,000-3,500 DKK", "tip": "Karaköy and Cihangir are nice areas but about an hour from campus; Sisli is closer; Facebook groups are another option."}
+ ],
+ "problems": [
+  {"report_file": "Turkey - Bogazici University - Political Science (498155).pdf", "semester": "Spring 2025", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The university had few student residence places after earlier earthquakes, so housing had to be found privately."},
+  {"report_file": "Turkey - Bogazici University - Political Science (498155).pdf", "semester": "Spring 2025", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Students had to send each professor a short motivation request to be allowed into a course."},
+  {"report_file": "Turkey - Bogazici University - Political Science (553287).pdf", "semester": "Autumn 2025", "stage": "During", "category": "admin", "severity": "costly", "paraphrase": "The residence permit was a long process needing health insurance, an address document, a fee paid in person and an online form that often failed."},
+  {"report_file": "Turkey - Bogazici University - Political Science (553287).pdf", "semester": "Autumn 2025", "stage": "During", "category": "registration", "severity": "blocked", "paraphrase": "Had to request access from every professor, and the wanted master's research courses were not available."},
+  {"report_file": "Turkey - Bogazici University - Political Science (553287).pdf", "semester": "Autumn 2025", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The workload was big, so courses need to be chosen carefully."},
+  {"report_file": "Turkey - Bogazici University - Political Science (553287).pdf", "semester": "Autumn 2025", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "Exams were handwritten in class in an old-fashioned style."},
+  {"report_file": "Turkey - Bogazici University - Political Science (553287).pdf", "semester": "Autumn 2025", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "Commuting from popular areas to campus took one to one and a half hours."}
+ ]
+}

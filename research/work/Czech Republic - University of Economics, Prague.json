@@ -1,0 +1,61 @@
+{
+ "name": "University of Economics, Prague",
+ "country": "Czech Republic",
+ "report_count": 7,
+ "recommend_yes": 7,
+ "recommend_total": 7,
+ "summary": "All seven business and economics students (autumn 2021 to 2025) rated the university (VSE, also called Prague University of Economics and Business) 4 or 5 out of 5, praising the central campus, the strong ESN social programme and life in Prague. Most rented private shared flats for about 2,500 to 4,500 DKK a month, and typical total costs were 5,000 to 7,000 DKK, more than several expected. Views on the academic level differ: some found courses practical and some demanding, while others found the level low and had trouble getting enough courses pre-approved at AU. Friendships were mostly with other internationals rather than Czech students.",
+ "top_tips": [
+  "Check early which VSE courses AU will approve, as several students struggled to get approval because of the course level.",
+  "Course sign-up happens in several rounds over the summer, and you can still change courses in the first week.",
+  "Ask about the real workload of each course, since some demand much more than the catalogue says.",
+  "Living in Prague 3 (Zizkov) or Vinohrady puts you close to campus; the dorms are where most exchange students live and socialise.",
+  "Join the ESN introduction week and events, which run all semester."
+ ],
+ "top_warnings": [
+  "Prague is more expensive than many expect, and the Erasmus grant does not cover costs.",
+  "Some landlords and housing sites overcharge or scam foreigners; one apartment hotel and one private housing website were not recommended.",
+  "Getting enough courses pre-approved at AU can be hard, and one student ended up with only 20 ECTS.",
+  "Some courses have strict attendance rules, where missing more than three classes means failing.",
+  "Contact with Czech students is limited."
+ ],
+ "courses": [
+  {"host_course": "People Management in Multicultural Environment", "ects": null, "recognised_as": null, "note": "Intensive course with three full-day meetings; highly praised.", "semester": "Autumn 2024", "home_programme": "Business Administration, Economics"},
+  {"host_course": "Coworking and Entrepreneurship", "ects": null, "recognised_as": null, "note": "Included a three-day trip to Germany to work with other universities.", "semester": "Autumn 2024", "home_programme": "Business Administration, Economics"},
+  {"host_course": "Design Thinking and Anthropology in Strategy", "ects": null, "recognised_as": null, "note": "Recommended.", "semester": "Autumn 2024", "home_programme": "Business Administration, Economics"},
+  {"host_course": "America from Independence to 2020: Special Topics in U.S. Economic History", "ects": null, "recognised_as": null, "note": "Recommended for those interested in history.", "semester": "Autumn 2024", "home_programme": "Business Administration, Economics"},
+  {"host_course": "International Marketing (for exchange students)", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Autumn 2025", "home_programme": "Business Administration, Economics"},
+  {"host_course": "Digital Marketing", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Autumn 2025", "home_programme": "Business Administration, Economics"},
+  {"host_course": "Behavioral Economics", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Autumn 2025", "home_programme": "Business Administration, Economics"},
+  {"host_course": "Corporate Learning and Development", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Autumn 2025", "home_programme": "Business Administration, Economics"}
+ ],
+ "housing": [
+  {"type": "Private shared flat with other students", "monthly_cost": "3,500-4,000 DKK", "tip": "Found via Erasmusinprague, which the student does not recommend; living in the dorms would have been more social."},
+  {"type": "Private shared flat with other students", "monthly_cost": "4,000-4,500 DKK", "tip": "Found via Erasmusinprague.com; the university only offered a dorm place."},
+  {"type": "University halls of residence off campus", "monthly_cost": "2,500-3,000 DKK", "tip": "Found through the host university's website."},
+  {"type": "Shared flat with own room", "monthly_cost": "3,500-4,000 DKK", "tip": "Dorms were pricey; Zizkov or Vinohrady are recommended areas."},
+  {"type": "Private shared flat with other students", "monthly_cost": "4,000-4,500 DKK", "tip": "Watch out for landlords overcharging foreigners."},
+  {"type": "Apartment hotel", "monthly_cost": "more than 5,000 DKK", "tip": "Not recommended: the student felt scammed by the apartment hotel."},
+  {"type": "Private shared flat with other students", "monthly_cost": "2,500-3,000 DKK", "tip": "Found through a Facebook group; the university offers one dorm, mostly shared rooms."}
+ ],
+ "problems": [
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (180515).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "The preparation phase was stressful at first with many things to figure out."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (180515).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The private housing website used was not recommended, and a flat away from the dorms meant missing social life."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (180515).pdf", "semester": "Autumn 2022", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Most Czech students kept to themselves, so integration with locals did not happen."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (185809).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "preapproval", "severity": "blocked", "paraphrase": "Courses were hard to get approved because of their lower level, so only 20 ECTS were taken instead of 30."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (185809).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "funding", "severity": "minor", "paraphrase": "The grant only counts from the official start date, so arriving early is not compensated."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (185809).pdf", "semester": "Autumn 2022", "stage": "During", "category": "money", "severity": "minor", "paraphrase": "Prague turned out more expensive than expected while the Erasmus grant was lower than for other countries."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (185809).pdf", "semester": "Autumn 2022", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "Some courses enforce attendance strictly, and missing more than three classes means failing."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (310659).pdf", "semester": "Autumn 2023", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "Some courses demanded much more work than the course catalogue showed."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (310659).pdf", "semester": "Autumn 2023", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "There was little contact with local students."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (434497).pdf", "semester": "Autumn 2024", "stage": "During", "category": "money", "severity": "costly", "paraphrase": "Housing and food cost about the same as in Denmark, so the Erasmus grant did not cover expenses."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (434497).pdf", "semester": "Autumn 2024", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "Some classes require a lot of preparation work."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (553303).pdf", "semester": "Autumn 2025", "stage": "Before", "category": "choosing", "severity": "minor", "paraphrase": "Would have liked to talk to a former exchange student from the host before leaving."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (553303).pdf", "semester": "Autumn 2025", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "Landlords often try to overcharge foreigners."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (553304).pdf", "semester": "Autumn 2025", "stage": "During", "category": "housing", "severity": "costly", "paraphrase": "The apartment hotel used for the stay scammed the students, and housing in general was expensive."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (81449).pdf", "semester": "Autumn 2021", "stage": "Before", "category": "preapproval", "severity": "costly", "paraphrase": "Many courses were on offer, but getting them approved by AU was the tough part."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (81449).pdf", "semester": "Autumn 2021", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The academic level was not demanding for those wanting a challenge."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (81449).pdf", "semester": "Autumn 2021", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "The introduction was held online because of Covid."},
+  {"report_file": "Czech Republic - University of Economics, Prague - Business Administration, Economics (81449).pdf", "semester": "Autumn 2021", "stage": "During", "category": "health", "severity": "minor", "paraphrase": "Covid lockdowns and early closing of bars and restaurants limited the stay."}
+ ]
+}

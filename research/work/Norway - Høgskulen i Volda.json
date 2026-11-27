@@ -1,0 +1,48 @@
+{
+ "name": "Høgskulen i Volda",
+ "country": "Norway",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "All four media and information students (spring 2021 to spring 2026) rated Volda 5 out of 5. They praise the practical courses (photo, design, Adobe tools), the free equipment and facilities, the guaranteed student housing and how easy it is to make friends in a small town surrounded by mountains and fjords. Typical monthly costs were 3,000 to 7,000 DKK, with rent around 2,500 to 4,000 DKK. Downsides: the town is quiet and hard to get around without a car, the academic level is lower than at AU, and the 2021 stays were dampened by COVID quarantine and cancelled events.",
+ "top_tips": [
+  "Apply for a room through SiVolda: exchange students are guaranteed housing, mostly in the Porse or Heltne halls (Porse is closest to the centre).",
+  "Arrive early to get to know other students and the town before classes start; the international student group Pangaia runs a buddy week and events.",
+  "Join the local sports association VSI (cheap semester membership), the student radio or hiking groups to meet people.",
+  "Take courses taught in Norwegian as well as English if you want to mix with Norwegian students.",
+  "Bring hiking boots, and use the free equipment loans at the college for filming and photography."
+ ],
+ "top_warnings": [
+  "It is hard to get around without a car, and the nearest good ski centre is 1.5 hours away.",
+  "The academic level is lower than at AU, which some find demotivating.",
+  "Practical information from Volda often arrives only in the last months before departure.",
+  "Alcohol is expensive in Norway, and grocery shops are closed on Sundays."
+ ],
+ "courses": [
+  {"host_course": "Photo for Media", "ects": null, "recognised_as": null, "note": "Highly praised.", "semester": "Spring 2022", "home_programme": null},
+  {"host_course": "Web Documentary", "ects": null, "recognised_as": null, "note": "Recommended by other students, not taken by the reporter.", "semester": "Spring 2022", "home_programme": null},
+  {"host_course": "Editorial Design", "ects": null, "recognised_as": null, "note": "Recommended by other students, not taken by the reporter.", "semester": "Spring 2022", "home_programme": null},
+  {"host_course": "Photo for Media", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": null},
+  {"host_course": "Visual Communication II", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": null},
+  {"host_course": "Norwegian Language, Civilization and Academic Life: an Introduction", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": null}
+ ],
+ "housing": [
+  {"type": "Student hall (Porse) through SiVolda, room with shared bathroom and kitchen", "monthly_cost": "2,500-3,000 DKK", "tip": "Close to the centre, water and school. Ask for a sea view when applying."},
+  {"type": "Student hall through SiVolda (Porse or Heltne)", "monthly_cost": "3,000-3,500 DKK", "tip": "Housing is guaranteed when you apply through SiVolda's website."},
+  {"type": "SiVolda house next to the Heltne hall", "monthly_cost": "3,500-4,000 DKK", "tip": "Applied in November for a January start. SiVolda helped two friends live together."},
+  {"type": "Student hall through SiVolda, room with shared bathroom", "monthly_cost": "2,500-3,000 DKK", "tip": null}
+ ],
+ "problems": [
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (159282).pdf", "semester": "Spring 2022", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Preparation involved many tasks and it was often unclear what needed doing."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (159282).pdf", "semester": "Spring 2022", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "Without a car it was hard to get around, and the good ski centre was 1.5 hours away."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51500).pdf", "semester": "Spring 2021", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "The introduction week was held online while students were in COVID quarantine."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51500).pdf", "semester": "Spring 2021", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Many social activities did not happen because of COVID gathering limits."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51500).pdf", "semester": "Spring 2021", "stage": "During", "category": "money", "severity": "minor", "paraphrase": "Alcohol is expensive and grocery shops close on Sundays."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51516).pdf", "semester": "Spring 2021", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "There was a lot of paperwork, all the student's own responsibility."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51516).pdf", "semester": "Spring 2021", "stage": "During", "category": "arrival", "severity": "costly", "paraphrase": "Had to spend 10 days in hotel quarantine in Bergen on arrival, with only online introductions."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (51516).pdf", "semester": "Spring 2021", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Many planned social events were cancelled due to COVID, so meeting people took more effort."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (615685).pdf", "semester": "Spring 2026", "stage": "Before", "category": "deadlines", "severity": "minor", "paraphrase": "Much of the practical information from the host arrived only in the last months before departure."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (615685).pdf", "semester": "Spring 2026", "stage": "Before", "category": "funding", "severity": "minor", "paraphrase": "Spent a lot of effort applying for scholarships and got only Nordplus and one other."},
+  {"report_file": "Norway - Volda University College - Information Studies, Media Studies, Digital Design, Journalism (615685).pdf", "semester": "Spring 2026", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The academic level was lower than at AU, which felt a bit demotivating."}
+ ]
+}

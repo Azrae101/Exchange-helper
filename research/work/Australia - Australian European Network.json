@@ -1,0 +1,78 @@
+{
+ "name": "Australian European Network",
+ "country": "Australia",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One student (spring 2024) used the AEN network to study at the University of Tasmania in Hobart and rated the stay 4 out of 5, praising the nature, a smooth intro week and engaged teachers. The main drawback was that much of the teaching was online and not live, so few students were on campus. Total costs were over 7,000 DKK a month, with on-campus housing above 5,000 DKK.",
+ "top_tips": [
+  "Choosing among the network's universities takes time, so start looking at options early.",
+  "Apply for scholarships as early as possible and keep track of deadlines throughout the process.",
+  "Check each unit's delivery mode: lectures listed may turn out to be recordings.",
+  "If you change courses after arrival, mind the census dates.",
+  "The student union (TUSA) runs events and clubs that anyone can join."
+ ],
+ "top_warnings": [
+  "Much of the teaching at the University of Tasmania was online and not in real time.",
+  "Few students are on campus because of fieldwork and online classes.",
+  "Off-campus housing goes within weeks, so finding a place before arrival can be a close call."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Hall of residence on campus (University of Tasmania)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through the student accommodation page. One residential college was reported as worth avoiding, and off-campus places go fast."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "It took a long time to get an overview of the options and decide where to go."
+  },
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Warns to watch deadlines closely throughout the process."
+  },
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Changed courses twice in the first month and warns about census dates."
+  },
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Much teaching was online and recorded rather than live, sometimes in poor quality."
+  },
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "One college was worth avoiding, and off-campus housing went within weeks."
+  },
+  {
+   "report_file": "Australia - Australian European Network - all subjects (380625).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Very few students were on campus because of fieldwork and online classes."
+  }
+ ]
+}

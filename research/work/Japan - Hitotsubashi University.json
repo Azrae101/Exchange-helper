@@ -1,0 +1,105 @@
+{
+ "name": "Hitotsubashi University",
+ "country": "Japan",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "All three Business Administration and Economics students rated their stay 5 out of 5, praising the beautiful historic campus in western Tokyo, guaranteed and cheap dorm housing, and an easy social life since nearly all exchange students live in the same residence hall. Monthly costs were reported between 3,000 and 6,000 DKK including rent. The hard parts were the visa and Certificate of Eligibility paperwork, lottery-based course places, and finding enough courses AU will approve that do not overlap with what business students have already taken, which pushed one student into demanding master's-level economics courses.",
+ "top_tips": [
+  "Apply for the visa as early as possible; the Certificate of Eligibility step can be stressful and the embassy is in Copenhagen.",
+  "The university guarantees a place in its international residence hall for exchange students, so you do not need to hunt for housing.",
+  "Some courses are allocated by lottery, so have backup courses pre-approved in case you miss one.",
+  "Buy a bike: the dorm is about 30 minutes by bike or train from the campus where classes are held.",
+  "Join organised activities and sports teams such as the social football team to meet Japanese students; learning a little Japanese helps."
+ ],
+ "top_warnings": [
+  "The preparation phase is bureaucratic, with many forms and deadlines to track.",
+  "Business students may struggle to find enough AU-approved courses that do not overlap with earlier AU courses.",
+  "Places on some courses are decided by lottery and are not guaranteed.",
+  "Many relevant courses are master's level and can be challenging for bachelor students."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "University residence hall for exchange students",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Offered by the university; about 30 minutes by bike or train from the teaching campus."
+  },
+  {
+   "type": "University dormitory off campus",
+   "monthly_cost": "1,500-2,000 DKK",
+   "tip": "Guaranteed place; simple and small but very cheap, and the university handles most of the process."
+  },
+  {
+   "type": "International residence hall",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "The university secures housing for all exchange students."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (244386).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Getting the study visa required two separate trips from Aarhus to the embassy in Copenhagen."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (244386).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Lost one wanted course in the course lottery and had to pick another."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (244386).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "Young Japanese people often struggled with English, so communication relied on translation apps and gestures."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (318228).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "Waiting for the Certificate of Eligibility for the visa can be stressful, so apply early."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (318228).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Few business courses could be approved since most overlapped with what had already been covered at AU."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (318228).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Had to take several master's-level economics courses, which were quite challenging."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (558132).pdf",
+   "semester": "Autumn 2025 and Spring 2026",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was highly bureaucratic, with many documents to complete and sign and close attention to deadlines."
+  },
+  {
+   "report_file": "Japan - Hitotsubashi University - Business Administration, Economics (558132).pdf",
+   "semester": "Autumn 2025 and Spring 2026",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some courses are lottery courses where a place is not guaranteed."
+  }
+ ]
+}

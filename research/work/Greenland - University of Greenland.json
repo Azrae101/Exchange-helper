@@ -1,0 +1,203 @@
+{
+ "name": "University of Greenland",
+ "country": "Greenland",
+ "report_count": 8,
+ "recommend_yes": 8,
+ "recommend_total": 8,
+ "summary": "All eight students rated their stay in Nuuk 4 or 5 out of 5, praising the small and helpful university, the nature, and the chance to see Greenland and its relationship with Denmark from a local perspective. Housing through the student housing office (KAF) was very cheap, under 1,500 DKK a month, and total monthly costs ranged from 2,000 to 6,000 DKK. The main downsides are a small course selection, teaching mostly in Danish, and few university social events, so exchange students tend to stick together and must seek out locals themselves.",
+ "top_tips": [
+  "Apply early for a student room through KAF (the university coordinator helps), as it is far cheaper than private rooms found on Facebook.",
+  "The course selection is small, so get courses pre-approved at AU and have back-up courses ready in case your first choices are not offered.",
+  "Danish students can apply for a Nordplus grant, and some students also got the Nordlys scholarship or private foundation grants.",
+  "Nuuk life runs on Facebook: sports, events and housing are all posted there. Get a local phone number (Tusass) and a bus card (Nuup Bussii).",
+  "Join a local activity such as a sport, a café job or a knitting club to meet people outside the exchange group."
+ ],
+ "top_warnings": [
+  "Much of the teaching is in Danish, which suits Danish speakers but limits others.",
+  "The university does not introduce exchange students to local students, and there are few university social events.",
+  "Not every exchange student gets a cheap KAF room, and private rooms cost 3,500 to 5,000 DKK a month.",
+  "Courses can be unavailable or change after pre-approval, and the offer may not fit every AU programme."
+ ],
+ "courses": [
+  {
+   "host_course": "Offentlig Forvaltning",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Offentlig og Privat Ledelse og Styring",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Politisk Teori",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Room assigned by the municipality, later shared accommodation with other guest students",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "The university arranged the room through the local municipality, and moving later was possible."
+  },
+  {
+   "type": "Student halls off campus (KAF)",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "Apply through KAF, but not all exchange students got a room and the rest paid much more."
+  },
+  {
+   "type": "Shared house with other students, applied for through the government housing office",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "The coordinator sent all guest students the information needed to apply."
+  },
+  {
+   "type": "Student halls off campus",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "The university helped with contact to the student housing office."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,500-4,000 DKK",
+   "tip": "Found by posting in Facebook groups and asking in one's own network."
+  },
+  {
+   "type": "Student halls off campus",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "Start searching as soon as you can. The university coordinator helps."
+  },
+  {
+   "type": "Student halls off campus (KAF)",
+   "monthly_cost": "less than 1,500 DKK",
+   "tip": "Found through KAF.gl."
+  },
+  {
+   "type": "Private room with a host family",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Found through a Facebook group."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (252798).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Guest students were not introduced to local students and the university held no events, so integrating with locals was hard."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (252798).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "health",
+   "severity": "costly",
+   "paraphrase": "Fell ill with COVID the day before departure and had to take a later flight."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (253077).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation was long, with several forms asking for the same information or facts not yet known."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (253077).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Not all exchange students got a cheap KAF room, and those who did not had to pay much more."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (255766).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "The university offers little in the way of social gatherings, so students must seek social life themselves."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (255766).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Answers from professors could be slow to arrive."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (318236).pdf",
+   "semester": "Autumn 2023 and Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation involved many applications and deadlines for housing, insurance, grants and course approval."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (322523).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The courses offered were not very relevant for an educational science student."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (424523).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "The wished-for courses were not offered, so other courses had to be found, settled only by mid-September."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (558197).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "The course selection is limited because the university is small."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (558197).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "language",
+   "severity": "minor",
+   "paraphrase": "The spoken language at the university is mainly Danish."
+  },
+  {
+   "report_file": "Greenland - University of Greenland - all subjects (558197).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was somewhat difficult to make local friends."
+  },
+  {
+   "report_file": "Greenland- University of Greenland - Information Studies, Media Studies, Digital Design, Journalism (322472).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Courses may change after pre-approval, so the approved list is not final."
+  },
+  {
+   "report_file": "Greenland- University of Greenland - Information Studies, Media Studies, Digital Design, Journalism (322472).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Exchange students mostly stayed in their own bubble, and mixing with locals took effort."
+  }
+ ]
+}

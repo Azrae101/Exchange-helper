@@ -1,0 +1,106 @@
+{
+ "name": "Brock University",
+ "country": "Canada",
+ "report_count": 3,
+ "recommend_yes": 2,
+ "recommend_total": 3,
+ "summary": "Students praise the campus, its facilities and a very social atmosphere, with most events happening on campus and trips to Toronto and Niagara Falls. Views on the organisation differ: one student found the exchange office fast and helpful, while another faced a forgotten acceptance letter, months of course trouble and courses dropped after the start. The town itself is small and quiet. Monthly costs ranged from 2,000-3,000 DKK in a private shared room to more than 6,000-7,000 DKK when living in campus residence.",
+ "top_tips": [
+  "Exchange students are grouped with international degree students, so many info sessions (study permits, permanent residence) do not apply to you. Pick the relevant ones.",
+  "Campus residence is guaranteed if you pay a 500 CAD deposit before the deadline. Private rooms off campus can be found on Facebook and are much cheaper.",
+  "Courses fill up quickly, but you can change them until about two weeks into the semester.",
+  "Keep track of your own deadlines, as neither AU nor Brock always tells you in time.",
+  "Use the on-campus doctors and mental health services, and the university's events page to find activities."
+ ],
+ "top_warnings": [
+  "Organisation can be poor: one student had to chase the acceptance letter and wait over two months to settle courses.",
+  "Courses can be cancelled even after the semester has started, so stay flexible.",
+  "Campus residence is expensive, more than 4,500 DKK a month.",
+  "The town is small with little to do outside the university.",
+  "Check that AU will accept your courses before you sign up."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students (Thorold area)",
+   "monthly_cost": "2,000-2,500 DKK",
+   "tip": "Found on Facebook. Living near the Pen Centre is handy for buses, and Brock's legal team can check contracts."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Housing is guaranteed if you pay 500 CAD before the deadline."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Easy to apply on the university website. Quarry View and Village are a walk from the dining halls."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Canada - Brock University - all subjects (246940).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Many of the online introduction meetings were aimed at international degree students and were irrelevant for exchange students."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "costly",
+   "paraphrase": "The host forgot to send the acceptance letter until the student followed up by email."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "The student could not choose courses, it took over two months to fix, and two courses were dropped a week into the semester."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "A system error blocked access to the housing portal, and campus housing cost over 5,000 DKK a month."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Neither AU nor the host always gave information about deadlines in time."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction week was university wide, with no mentors or follow-up help for exchange students after the first day."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (310615).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Little integration with locals, mostly socialising with other exchange students."
+  },
+  {
+   "report_file": "Canada - Brock University - all subjects (323560).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Warns to make sure AU will accept the chosen courses."
+  }
+ ]
+}

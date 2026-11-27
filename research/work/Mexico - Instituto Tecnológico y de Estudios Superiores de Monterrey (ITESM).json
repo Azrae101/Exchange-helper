@@ -1,0 +1,42 @@
+{
+ "name": "Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)",
+ "country": "Mexico",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "All four Business Administration and Economics students (autumn 2021 to 2024) rated Monterrey excellent, praising the modern campus with free sports facilities, very welcoming Mexicans and the chance to travel around the country. They agree the academic level is low compared with AU, with lots of group work and homework instead of big final exams. Typical monthly costs were 5,000-7,000 DKK including rent, though one student spent under 2,000 DKK. Master's students warn that suitable courses can be scarce and hard to get approved.",
+ "top_tips": [
+  "Sign up for courses the moment the portal opens, as classes fill quickly; you can still adjust in the first week at the admissions office.",
+  "Apply for AU pre-approval early, and pick courses you are confident will be approved.",
+  "Look for housing in Zona Tec near campus, such as Villas Tec or Torres Tec; rooms are often sublet by other students via the GoodLife housing chat.",
+  "Join GoodLife MTY or ISE events to meet both international and local students.",
+  "Things move slowly, so showing up in person often works better than email."
+ ],
+ "top_warnings": [
+  "The academic level is low compared with AU, so do not go for the academics alone.",
+  "Master's students may find few suitable courses and have trouble getting them approved.",
+  "Finding housing can be tricky, as many landlords do not reply and the university gives little help."
+ ],
+ "courses": [],
+ "housing": [
+  {"type": "Student residence off campus (Garza Sada)", "monthly_cost": "4,000-4,500 DKK", "tip": "Fairly expensive but nicer than what others had. The university gives little help."},
+  {"type": "Private room in Villas Tec", "monthly_cost": "3,500-4,000 DKK", "tip": "Found via the GoodLife housing chat. Many rooms are sublet by students, no need for official channels."},
+  {"type": "Halls of residence off campus", "monthly_cost": "2,500-3,000 DKK", "tip": "Found through other exchange students. Plenty of options."},
+  {"type": "Private shared accommodation with other students", "monthly_cost": "2,500-3,000 DKK", "tip": "Torres Tec and Villas Tec are popular and close to campus, but cheaper places exist."}
+ ],
+ "problems": [
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Preparation involved a lot of paperwork and waiting."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "Advises choosing courses likely to be approved by BSS to avoid having to change them."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "During", "category": "registration", "severity": "costly", "paraphrase": "There were no master's courses available to select that semester."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The university gave little help with housing and the recommended residence was fairly expensive."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "During", "category": "admin", "severity": "minor", "paraphrase": "Everything takes time, and things often get done only by showing up in person."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (245508).pdf", "semester": "Autumn 2022", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The academic level was easy and classes felt like Danish upper secondary school."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (326267).pdf", "semester": "Autumn 2023", "stage": "Before", "category": "preapproval", "severity": "costly", "paraphrase": "Getting courses approved as a master's student was quite difficult."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (326267).pdf", "semester": "Autumn 2023", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Classes fill quickly, so sign-up must happen as soon as the portal opens."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (326267).pdf", "semester": "Autumn 2023", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "Finding housing was tricky because many landlords did not reply."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (424555).pdf", "semester": "Autumn 2024", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "Academically the university was far behind AU and little was learned."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (76335).pdf", "semester": "Autumn 2021", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "There was no introduction from the host university because of Covid."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (76335).pdf", "semester": "Autumn 2021", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Online classes made it hard to get to know fellow students."},
+  {"report_file": "Mexico - Monterrey Institute of Technology and Higher Education - Business Administration, Economics (76335).pdf", "semester": "Autumn 2021", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "Courses rely heavily on group work and a lot of homework during the semester."}
+ ]
+}

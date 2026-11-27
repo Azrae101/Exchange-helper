@@ -1,0 +1,175 @@
+{
+ "name": "Hebrew University of Jerusalem",
+ "country": "Israel",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "All four students (spring 2022 to autumn 2024) rated the stay good or excellent, praising strong courses, a beautiful campus, many social events for international students and life in Jerusalem. The recurring complaint is credits: AU counts credits differently from the host, so students had to take many courses (up to eight, with midterms and finals in each). Preparation was stressful, with visa, English test and paperwork, and one autumn 2024 student had courses cancelled or moved and studied during the war in a tense environment. Total costs were about 6,000 to 7,000 DKK a month, with rent around 3,000 to 4,500 DKK.",
+ "top_tips": [
+  "Check with AU early how host credits convert: you may need many more courses than other exchange students. One student suggests taking fewer and making up credits at a summer school.",
+  "University housing is limited and first come, first served, so apply when you apply for admission. Otherwise Facebook groups are where students found private rooms.",
+  "You can audit courses (pass through active participation without an exam), and language courses in Hebrew or Arabic may be open if you contact the department directly.",
+  "Rothberg (international school) courses are shorter than regular faculty courses.",
+  "AU has linked to a grant specifically for students going to Israel, so look for it."
+ ],
+ "top_warnings": [
+  "AU and the host disagree on credit conversion, which leads to a heavy courseload and many exams.",
+  "Preparation is heavy: visa with embassy visit or interview, an English test such as TOEFL and a lot of paperwork.",
+  "Courses can be cancelled or rescheduled after AU has pre-approved them, so expect to get replacements approved late.",
+  "The political situation makes it a stressful and tense place to study, and the university advises against travel to Palestine.",
+  "With English-taught courses you mostly meet other international students, not locals."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "You can sign up for it when you apply to the university."
+  },
+  {
+   "type": "Private room in an apartment",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Student housing was full, so the room was found through Facebook."
+  },
+  {
+   "type": "Private room in an apartment in the city",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on Facebook. University rooms are limited and first come, first served."
+  },
+  {
+   "type": "Private room",
+   "monthly_cost": "3,000-3,500 DKK",
+   "tip": "Personal contacts helped find cheap accommodation."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (159224).pdf",
+   "semester": "Spring 2022",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "minor",
+   "paraphrase": "AU and the host university had different views on how credit transfer works."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Choosing and getting courses approved before departure was confusing."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "english-test",
+   "severity": "minor",
+   "paraphrase": "A TOEFL test was required, adding to a stressful preparation."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa required a visit to the embassy."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "After signing up in January the student had to change courses several times in March."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Student housing was full, so a private apartment had to be found through Facebook."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265505).pdf",
+   "semester": "Spring 2023",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "costly",
+   "paraphrase": "AU Arts converts host credits differently, so the student needed up to eight courses and sixteen exams."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265508).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation involved a lot of stressful paperwork."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265508).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "english-test",
+   "severity": "minor",
+   "paraphrase": "Language tests were part of a stressful preparation phase."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265508).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa required an application and an interview."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265508).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "It was hard to find out when courses started and how to access the digital course platforms."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (265508).pdf",
+   "semester": "Spring 2023",
+   "stage": "After",
+   "category": "recognition",
+   "severity": "costly",
+   "paraphrase": "AU required more credits than the host advisers thought necessary, forcing a heavy load of courses taken only for credits."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (446589).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "Getting the visa took a lot of work."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (446589).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "costly",
+   "paraphrase": "Several pre-approved courses were cancelled or rescheduled, so new ones had to be approved by both universities and the schedule was only fixed a week before term."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (446589).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "costly",
+   "paraphrase": "Because of the war it was long unclear whether the stay could go ahead, and studying there was tense and stressful."
+  },
+  {
+   "report_file": "Israel - Hebrew University of Jerusalem - all subjects (446589).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "English-taught courses meant little contact with local students."
+  }
+ ]
+}

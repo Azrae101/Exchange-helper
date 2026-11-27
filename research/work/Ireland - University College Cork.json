@@ -1,0 +1,104 @@
+{
+ "name": "University College Cork",
+ "country": "Ireland",
+ "report_count": 3,
+ "recommend_yes": 3,
+ "recommend_total": 3,
+ "summary": "All three students (spring 2023 to spring 2025) rated their stay good or excellent, praising the many clubs and societies, the big campus library and facilities, the helpful orientation for international students and the lively city. The big problem is housing: Ireland has a housing crisis, rooms are hard to get and rent alone can exceed 5,000 DKK a month, with total costs above 7,000 DKK reported. Meeting other international students is easy, locals take more effort.",
+ "top_tips": [
+  "Start looking for housing early and budget for high rent. The university shares a first come, first served application for student housing in the autumn before a spring stay.",
+  "Try out courses in the first weeks: you can change courses after arrival and some turn out better than their portal description.",
+  "Join clubs and societies, and use the free gym, pool and sports at the Mardyke Arena with your student card.",
+  "Ask students who are leaving for their leftover household items so you don't have to bring bedding and pots.",
+  "Buses to Dublin are cheap, around 10 euros return, and nearby trips like the Ring of Kerry and Blarney Castle are worth it."
+ ],
+ "top_warnings": [
+  "Housing is scarce and among the most expensive in Europe, so Ireland is not a cheap country to live in.",
+  "One student would not recommend the Nido student housing company.",
+  "The application steps can feel confusing and deadline heavy, so ask AU for help if you need it.",
+  "It is easier to make international friends than local ones."
+ ],
+ "courses": [
+  {"host_course": "Social Psychology (AP1022)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null},
+  {"host_course": "Prison in Practice (CR2021)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null},
+  {"host_course": "Introduction to Modern Irish History for Visiting Students (HI1115)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null},
+  {"host_course": "Corporate Crime (CR3009)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null},
+  {"host_course": "Irish Historical Tales (CC3006)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null},
+  {"host_course": "Festivals and Rituals in Popular Culture (FL2010)", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2025", "home_programme": null}
+ ],
+ "housing": [
+  {
+   "type": "Workaway stay with an Irish family, about 40 minutes from the city by bus (plus one month in Nido student housing)",
+   "monthly_cost": "0 (help with house and children instead of rent)",
+   "tip": "A way to live cheaply and get to know Irish family life. The student did not recommend Nido."
+  },
+  {
+   "type": "Student accommodation run by Nido Living",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked through a first come, first served application the university shared in October. Little further help from the university."
+  },
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found through personal contacts. Housing is hard to find and expensive."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (243575).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Rent was far higher than expected because of Ireland's housing crisis, and the student advised against the Nido housing company."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (367639).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "The application was confusing and needed many emails, as AU mostly sent deadlines and vague instructions."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (367639).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Student housing cost more than 5,000 DKK a month and the university gave little help beyond a contact."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (367639).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Each department wanted its own citation style, which was frustrating."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (489432).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Many deadlines before departure made preparation stressful."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (489432).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Housing was very hard to find, took a lot of work and luck, and cost more than 5,000 DKK a month."
+  },
+  {
+   "report_file": "Ireland - University College Cork - Dramaturgy (489432).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was easy to meet international students but harder to get to know locals."
+  }
+ ]
+}

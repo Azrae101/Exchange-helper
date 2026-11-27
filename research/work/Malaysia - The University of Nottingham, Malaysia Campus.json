@@ -1,0 +1,28 @@
+{
+ "name": "The University of Nottingham, Malaysia Campus",
+ "country": "Malaysia",
+ "report_count": 1,
+ "recommend_yes": 0,
+ "recommend_total": 1,
+ "summary": "One student (spring 2025) rated the stay 3 out of 5, an OK experience. They enjoyed the people, the campus environment and a very good social life, and living was cheap at 2,000-3,000 DKK a month. The downsides were a campus far from anything (about 2 hours to central Kuala Lumpur), little introduction on arrival and immigration rules that require you to leave the country when the semester ends.",
+ "top_tips": [
+  "Check Malaysia's immigration rules before you plan travel: you may have to fly home when the semester ends.",
+  "Uni-village halls of residence are cheap (1,500-2,000 DKK a month) and recommended.",
+  "Course sign-up happens in the first week, with an add and drop period.",
+  "Exams are handwritten and closed book."
+ ],
+ "top_warnings": [
+  "The campus is remote, about 2 hours from central Kuala Lumpur by train and bus.",
+  "Little in the way of arrival or introduction activities, so plan your own start."
+ ],
+ "courses": [],
+ "housing": [
+  {"type": "Halls of residence off campus (Uni-village)", "monthly_cost": "1,500-2,000 DKK", "tip": "Highly recommended by the student."}
+ ],
+ "problems": [
+  {"report_file": "Malaysia - The University of Nottingham, Malaysia Campus - all subjects (498145).pdf", "semester": "Spring 2025", "stage": "Before", "category": "visa", "severity": "minor", "paraphrase": "Immigration rules meant the student could not travel after the semester and had to fly home."},
+  {"report_file": "Malaysia - The University of Nottingham, Malaysia Campus - all subjects (498145).pdf", "semester": "Spring 2025", "stage": "During", "category": "arrival", "severity": "minor", "paraphrase": "There was little arrival programme or introduction."},
+  {"report_file": "Malaysia - The University of Nottingham, Malaysia Campus - all subjects (498145).pdf", "semester": "Spring 2025", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The campus is in the middle of nowhere, about 2 hours from central Kuala Lumpur."},
+  {"report_file": "Malaysia - The University of Nottingham, Malaysia Campus - all subjects (498145).pdf", "semester": "Spring 2025", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "All exams are handwritten and closed book."}
+ ]
+}

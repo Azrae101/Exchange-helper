@@ -1,0 +1,55 @@
+{
+ "name": "Vilniaus Universitetas",
+ "country": "Lithuania",
+ "report_count": 5,
+ "recommend_yes": 4,
+ "recommend_total": 5,
+ "summary": "Five students (Aesthetics, Media Studies and Business/Economics, 2023 to 2026) mostly rated Vilnius good or excellent, praising the active ESN network, the beautiful old town campus and a cheap, lively city. Several found the academic level lower than at AU, with 5 ECTS courses (often six of them) and more required attendance but less preparation. Monthly costs ranged from 3,000-4,000 DKK for students in the dorms to over 7,000 DKK for those in private co-living. One student rated the stay only OK and found social life a bit hard at first.",
+ "top_tips": [
+  "University dorms are very cheap but old and shared with 1 to 3 others; many students prefer a co-living or private room in the centre or New Town.",
+  "Check which campus your courses are on: the old town campus is central, while Saulėtekis is about 7 km out (20 to 30 minutes by bus) and some teaching is in Kaunas.",
+  "Join the ESN events (posted on WhatsApp) and your assigned buddy to meet people quickly.",
+  "You pick courses in the application, but you can change them in the first weeks after arrival.",
+  "Budget for a housing deposit and basic household items, and apply for extra scholarships if you want to travel."
+ ],
+ "top_warnings": [
+  "The dormitories are in poor condition, with shared rooms and weak kitchens.",
+  "Getting the international and Lithuanian student cards takes a long time.",
+  "Locals can seem reserved, and most friendships are with other international students.",
+  "The academic level is lower than at AU, so expect easier courses."
+ ],
+ "courses": [
+  {"host_course": "Social Issues and Challenges in Central Asia", "ects": null, "recognised_as": null, "note": "Described as broadening and eye-opening.", "semester": "Spring 2023", "home_programme": null},
+  {"host_course": "Communication in Contemporary Western and Lithuanian Theatre", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"},
+  {"host_course": "Heritage and Communication", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"},
+  {"host_course": "Performative Communication", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"},
+  {"host_course": "Persuasion and Communication", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"},
+  {"host_course": "Podcasts and Audio Storytelling", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"},
+  {"host_course": "Storytelling and Trauma", "ects": 5, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Dramaturgy"}
+ ],
+ "housing": [
+  {"type": "University dormitory off campus", "monthly_cost": "less than 1,500 DKK", "tip": "Applied through the host website as part of the application, 2 to 3 months ahead. Old and moldy but very cheap."},
+  {"type": "Private shared flat with other students", "monthly_cost": "2,500-3,000 DKK", "tip": "Found on Facebook. Dorm rooms through the university were also an option."},
+  {"type": "Co-living, own apartment", "monthly_cost": "more than 5,000 DKK", "tip": "Start looking in the autumn for a spring start. Shared co-living flats are cheaper."},
+  {"type": "Private room in a co-living (Solo Society)", "monthly_cost": "4,000-4,500 DKK", "tip": "Found via Google. In hindsight Liv_in would have suited better."},
+  {"type": "Shared co-living run by an external company", "monthly_cost": "4,500-5,000 DKK", "tip": "Found through the Vilnius University website. Living in the centre is recommended."}
+ ],
+ "problems": [
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (253735).pdf", "semester": "Spring 2023", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Preparation was a bit stressful because of the many documents and practical things to arrange."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (253735).pdf", "semester": "Spring 2023", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The university dormitories were old and moldy."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (253735).pdf", "semester": "Spring 2023", "stage": "During", "category": "admin", "severity": "minor", "paraphrase": "Getting the international and Lithuanian student cards was a long process."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (253735).pdf", "semester": "Spring 2023", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Contact with locals was limited and they could seem reserved."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (255564).pdf", "semester": "Spring 2023", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Social life was somewhat hard at first, though all exchange students were in the same situation."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "Before", "category": "choosing", "severity": "minor", "paraphrase": "The amount of information and browsing the many universities in MoveOn felt overwhelming at first."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "Before", "category": "funding", "severity": "minor", "paraphrase": "Regretted relying only on the Erasmus grant and not applying for more scholarships."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "University dorms only offered shared rooms, so the student chose a pricier co-living and needed a deposit and basic appliances."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Being the only Dane meant having to push to make friends, and few local friendships formed."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "There were more lectures requiring physical attendance than at AU."},
+  {"report_file": "Lithuania - Vilnius University - All Aesthetics subjects + Media Studies (615669).pdf", "semester": "Spring 2026", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The courses were not academically challenging."},
+  {"report_file": "Lithuania - Vilnius University - Business Administration, Economics (433027).pdf", "semester": "Autumn 2024", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "Dorms mean sharing with 2 to 3 people and poor kitchens, and the chosen private housing was not the best fit."},
+  {"report_file": "Lithuania - Vilnius University - Business Administration, Economics (433027).pdf", "semester": "Autumn 2024", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "Courses were a fair bit easier than at AU's BSS departments."},
+  {"report_file": "Lithuania - Vilnius University - Business Administration, Economics (433027).pdf", "semester": "Autumn 2024", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The university is split between the old town, Saulėtekis about 7 km away and Kaunas about an hour away."},
+  {"report_file": "Lithuania - Vilnius University - Business Administration, Economics (446541).pdf", "semester": "Autumn 2024", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The campus is 20 to 30 minutes by bus from the city centre."},
+  {"report_file": "Lithuania - Vilnius University - Business Administration, Economics (446541).pdf", "semester": "Autumn 2024", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "The academic level was lower than at AU, leaving more free time than expected."}
+ ]
+}

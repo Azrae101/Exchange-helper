@@ -1,0 +1,61 @@
+{
+ "name": "Universidad Nacional de Rosario",
+ "country": "Argentina",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "One Spanish Studies student (spring 2024) rated the stay 5 out of 5, mainly for the language practice, the culture and how quickly local friends included them, also with help on coursework. Living was cheap: under 2,000 DKK a month including rent. The hard part came before departure, when the paperwork took a whole semester and two trips to the embassy in Copenhagen.",
+ "top_tips": [
+  "Start the visa and other paperwork a full semester ahead, and expect more than one trip to the embassy in Copenhagen.",
+  "Course sign-up happened about two semesters before departure, and courses could be changed after arrival.",
+  "Expect to take notes and do coursework by hand rather than on a laptop.",
+  "Sports clubs and dance classes in the city are an easy way to meet people.",
+  "The AU scholarship for students going abroad is worth applying for."
+ ],
+ "top_warnings": [
+  "The paperwork before departure is long and complicated.",
+  "Read up on safety in the city before you go."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Student residence, own room with shared kitchen",
+   "monthly_cost": "under 1,500 DKK",
+   "tip": "Found online without help from the university, close to the city centre."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Argentina - National University of Rosario - Spanish Studies (389234).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "costly",
+   "paraphrase": "Visa paperwork took a whole semester and needed two trips to the embassy in Copenhagen."
+  },
+  {
+   "report_file": "Argentina - National University of Rosario - Spanish Studies (389234).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "The preparation phase involved a lot of paperwork that was somewhat complicated."
+  },
+  {
+   "report_file": "Argentina - National University of Rosario - Spanish Studies (389234).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "safety",
+   "severity": "minor",
+   "paraphrase": "Advises future students to check the safety situation at the destination."
+  },
+  {
+   "report_file": "Argentina - National University of Rosario - Spanish Studies (389234).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Classes rely on handwriting rather than laptops, unlike in Denmark."
+  }
+ ]
+}

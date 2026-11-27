@@ -1,0 +1,374 @@
+{
+ "name": "Australian National University",
+ "country": "Australia",
+ "report_count": 10,
+ "recommend_yes": 10,
+ "recommend_total": 10,
+ "summary": "All ten students (autumn 2022 to autumn 2025) rated ANU 4 or 5 out of 5, and almost all praise the on-campus halls, the clubs and the easy social life, with a whole orientation week for exchange students. It is expensive: halls cost more than 5,000 DKK a month and most students spent over 7,000 DKK a month in total, so scholarships matter. Preparation takes a lot of time, replies from the host can be slow, and getting courses approved by AU can be tricky. Students disagree a little on academics and Canberra itself: some found the level no higher than AU and the city quiet off campus, while others valued the different teaching and assessment style.",
+ "top_tips": [
+  "Live in an on-campus hall and apply as soon as housing opens. Catered halls make it easy to meet people, and some halls have more Australians than others.",
+  "Apply for every scholarship you can, as early as you can. Many close in the autumn, and a budget helps you see how much you need.",
+  "Pick backup courses before you go. Courses can be changed in the first week, and turning up in person works faster than email.",
+  "Join clubs such as the mountaineering club, and use the two week mid-semester break for travel.",
+  "Get an Australian bank account on arrival to make paying rent easier, and pack a winter coat since Canberra gets cold."
+ ],
+ "top_warnings": [
+  "Living costs are high: on-campus housing alone is over 5,000 DKK a month and seen as overpriced.",
+  "Preparation is long, with a lot of admin, and answers from the host by email can take a long time.",
+  "Course approval at AU can be strict, and you cannot be sure your chosen courses will be accepted.",
+  "Australian students are friendly but harder to befriend than other internationals, especially at master's level.",
+  "Canberra is quiet outside campus, and some hall contracts run until January."
+ ],
+ "courses": [
+  {
+   "host_course": "International Business",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Intro to Marketing",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Consumer Behaviour",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Sustainable Marketing",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Professional Practice: Responsible Innovation and Leadership",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Climate Science",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Photovoltaic Power Plants",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Urban Energy and Energy Efficiency",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "The university guides you to its own halls. Living on campus is strongly recommended."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Apply on the university website about three months ahead. Some questions went unanswered and check-in was clumsy."
+  },
+  {
+   "type": "On-campus hall of residence (catered recommended)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Apply for all halls through the ANU application page. Catered halls save time and help you meet people."
+  },
+  {
+   "type": "On-campus college, single bedroom",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via the ANU homepage. Living with hundreds of students made social life much better."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Housing is guaranteed for exchange students but very expensive, even the cheapest option."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Apply through the link the host sends. Your first choice of hall is not guaranteed."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Book through the ANU student accommodation site before arrival. The guidance there is clear."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked through ANU. Some halls are mostly international students, others mix in more Australians."
+  },
+  {
+   "type": "On-campus hall of residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Apply quickly when the housing website opens to get your first choice."
+  },
+  {
+   "type": "On-campus five-bed multishare, own room with shared kitchen",
+   "monthly_cost": "about 400 AUD a week (around 6,800 DKK a month) plus fees",
+   "tip": "Overpriced but convenient. Check the contract length, as some run until January."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Australia - Australian National University - all subjects (201166).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "The final confirmation from the host university arrived rather late."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (201166).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Despite the high ranking, the academic level was no higher than at AU."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (253097).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "application",
+   "severity": "minor",
+   "paraphrase": "Preparation was long and confusing because the host website and AU gave different information."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (253097).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "Email replies from departments about courses took a long time, which was very frustrating."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (253097).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "The housing website left many questions unanswered and check-in did not go well."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (323547).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa process was slow and added to a stressful preparation phase."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (323547).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Many tasks had to be completed before departure, which was stressful."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (323547).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Australians were friendly but harder to befriend since exchange students stay only half a year."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (323551).pdf",
+   "semester": "Autumn 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Exchange was very expensive, especially when travelling outside studies."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (323551).pdf",
+   "semester": "Autumn 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Warns that you cannot be sure your chosen course will be approved, so apply in good time."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (380709).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "costly",
+   "paraphrase": "Spent a lot of time searching for scholarships to be able to afford the exchange."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (380709).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "host-contact",
+   "severity": "minor",
+   "paraphrase": "There was a lot of waiting for communication between the host, AU and the student."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (380709).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arrival at the dorm was chaotic with little information."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (380709).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Had to go in person to change courses because emails were not answered."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (380709).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "On-campus housing was very expensive, even the cheapest option."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (424660).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "The AU department was strict and only approved courses closely related to the degree."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (424660).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Some scholarship deadlines depend on the time of departure and are easy to miss."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (424660).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "Describes the exchange as very stressful and very expensive."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (424695).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "The visa could not be applied for until ANU had officially accepted the student."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (424695).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Little happened in the introduction week, as most social events came the week after."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (513322).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Keeping track of all the preparation while still studying felt overwhelming."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (513322).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Many scholarships close for applications in the autumn, so starting late is a risk."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (513322).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Was surprised that grades are based on both hand-in papers and final exams."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (513322).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "money",
+   "severity": "minor",
+   "paraphrase": "ANU's payment options for internationals were outdated, so rent had to be paid by credit card each month."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (553444).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "documents",
+   "severity": "minor",
+   "paraphrase": "Preparation took longer than expected, with documents to finish before deadlines."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (553444).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Campus housing was overpriced and inflexible, with disagreements during the semester and contracts that can run until January."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (553444).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Received only about a quarter of the scholarship money applied for."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (553444).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Learned less academically than hoped because the courses did not fully match the field of study."
+  },
+  {
+   "report_file": "Australia - Australian National University - all subjects (553444).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Met mainly other internationals and hardly any Australians at master's level."
+  }
+ ]
+}

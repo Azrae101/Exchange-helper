@@ -1,0 +1,52 @@
+{
+ "name": "Czech Technical University (CTU) in Prague",
+ "country": "Czech Republic",
+ "report_count": 4,
+ "recommend_yes": 4,
+ "recommend_total": 4,
+ "summary": "All four students (civil engineering and electrical or computer engineering, 2024 to 2026) rated the stay 4 or 5 out of 5, mainly for the social life with other exchange students, the compact campus and cheap living in Prague. Most lived in university dorms for about 1,500 to 3,000 DKK a month, and total monthly costs ranged from 2,000 to 7,000 DKK. The paperwork before departure felt confusing to several students, and the engineering courses were harder and more theoretical than some expected. Contact with Czech students was limited for most, although the buddy programme helped.",
+ "top_tips": [
+  "Plan to live in a university dorm. The university lists the options, and Masarykova Kolej was recommended; Strahov was the only one offering a single room.",
+  "Courses can be changed in the first two weeks after arrival, so sign up early but expect to adjust.",
+  "Ask local students which courses are tough and which dorms have many international students before you choose.",
+  "Keep a list of all the forms and deadlines before departure, and apply early for grants.",
+  "Use the buddy programme, Erasmus network events and university sports to meet people."
+ ],
+ "top_warnings": [
+  "The many documents and emails before departure can be hard to keep track of.",
+  "Courses can be demanding, with many assignments, a theoretical style and handwritten exams at the end.",
+  "Local students tend to keep to their own groups, so most social life is with other internationals.",
+  "Information about the differences between dorms is limited."
+ ],
+ "courses": [
+  {"host_course": "Civil Engineering in Developing Countries", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Failures, Deterioration, Renovations", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Fire Safety and Healthy Buildings", "ects": null, "recognised_as": null, "note": "Taken by two students.", "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Construction Management", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Economics and Management", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Environmental Engineering", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Soil Mechanics 1", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Timber Structures", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Building Structures 2", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"},
+  {"host_course": "Dynamics of Structures", "ects": null, "recognised_as": null, "note": null, "semester": "Spring 2026", "home_programme": "Civil and Architectural Engineering"}
+ ],
+ "housing": [
+  {"type": "University halls of residence on campus", "monthly_cost": "2,500-3,000 DKK", "tip": "The host university gave clear information on the options and how to apply."},
+  {"type": "University halls of residence on campus", "monthly_cost": "1,500-2,000 DKK", "tip": "The faculty recommended a dorm by email; Masarykova Kolej is recommended."},
+  {"type": "University halls of residence off campus (Strahov)", "monthly_cost": "2,000-2,500 DKK", "tip": "Strahov was the only dorm with single rooms; Masaryk dorm also recommended."},
+  {"type": "University halls of residence off campus", "monthly_cost": "2,000-2,500 DKK", "tip": "Research dorms carefully, as some have many international students and some have almost none."}
+ ],
+ "problems": [
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Civil and Architectural Engineering (615607).pdf", "semester": "Spring 2026", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "The preparation phase was confusing at first and took time to figure out."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Civil and Architectural Engineering (615681).pdf", "semester": "Spring 2026", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Registrations and documents before departure were hard to figure out."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (492825).pdf", "semester": "Spring 2024", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "Many emails about documents to fill in made it hard to keep track."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (492825).pdf", "semester": "Spring 2024", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Being placed at the wrong faculty meant at least half the courses had to be taken there."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (492825).pdf", "semester": "Spring 2024", "stage": "During", "category": "course-level", "severity": "costly", "paraphrase": "Courses were harder than expected, with many assignments and heavy exam preparation at the end."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (492825).pdf", "semester": "Spring 2024", "stage": "During", "category": "teaching", "severity": "minor", "paraphrase": "All courses ended with handwritten exams."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (492825).pdf", "semester": "Spring 2024", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "Local students kept to their own friend groups, and internationals clustered by nationality."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (511451).pdf", "semester": "Spring 2025", "stage": "Before", "category": "documents", "severity": "minor", "paraphrase": "The amount of information before departure was confusing and hard to get an overview of."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (511451).pdf", "semester": "Spring 2025", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "Information about the differences between the dorms was very limited."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (511451).pdf", "semester": "Spring 2025", "stage": "During", "category": "course-level", "severity": "minor", "paraphrase": "Some courses are deliberately very tough, which is hard to know in advance."},
+  {"report_file": "Czech Republic - Czech Technical University (CTU) in Prague - Electrical Engineering, Computer Engineering (511451).pdf", "semester": "Spring 2025", "stage": "During", "category": "social", "severity": "minor", "paraphrase": "There was almost no interaction with local students."}
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "name": "James Cook University",
+ "country": "Australia",
+ "report_count": 2,
+ "recommend_yes": 2,
+ "recommend_total": 2,
+ "summary": "Both students (spring 2024 and spring 2025) rated their stay 5 out of 5, praising the welcoming introduction activities, the supportive university services, the campus wildlife and fieldwork-heavy biology and marine courses. Living on campus made it easy to make friends, though most friends tended to be other international students. Typical costs were 5,000 to 6,000 DKK a month including rent. The main difficulties were confusing preparation, a recent switch to trimesters that complicated planning with AU, and a city that is hard to get around without a car.",
+ "top_tips": [
+  "Book a room in the on-campus halls of residence through the university website. The university helps with booking and payment before arrival, and the halls are the easiest place to make friends.",
+  "Courses can be changed after arrival, up to a week or two into the trimester.",
+  "Check the trimester dates early: the start may come before your last Aarhus exams, and you may need an extra block course at the end to reach 30 ECTS.",
+  "Join campus clubs such as the dive club or zoology club to meet people.",
+  "Get access to a car if you can, to take trips to places like Magnetic Island, Paluma rainforest and the Cairns area."
+ ],
+ "top_warnings": [
+  "The city is not walkable and the campus is 15 to 30 minutes from town, so seeing the area is hard without a car.",
+  "The switch from semesters to trimesters made planning and course coordination with Aarhus stressful.",
+  "Courses with long field trips can clash with each other.",
+  "Information before departure came late and the preparation was somewhat confusing."
+ ],
+ "courses": [
+  {
+   "host_course": "Life history and evolution of reef corals",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Managing marine megafauna",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Australian terrestrial diversity",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Found on the university website fairly late (November/December), and the university helped."
+  },
+  {
+   "type": "Halls of residence on campus (Rotary International House), shared accommodation",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Booked and paid via the university website before arrival. Shared campus housing is a great way to make friends."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Australia - James Cook University - all subjects (389246).pdf",
+   "semester": "Spring 2024",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "minor",
+   "paraphrase": "Preparation was a little confusing and information should have come earlier."
+  },
+  {
+   "report_file": "Australia - James Cook University - all subjects (525455).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "deadlines",
+   "severity": "costly",
+   "paraphrase": "The new trimester structure starts early, possibly before Aarhus exams end, and made planning with AU stressful."
+  },
+  {
+   "report_file": "Australia - James Cook University - all subjects (525455).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "An extra block course was needed to reach 30 ECTS, and courses with long field trips can clash."
+  },
+  {
+   "report_file": "Australia - James Cook University - all subjects (389246).pdf",
+   "semester": "Spring 2024",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Townsville is not a walkable city, so seeing the area needs a car or a friend with one."
+  },
+  {
+   "report_file": "Australia - James Cook University - all subjects (525455).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Most trips around the region require a car."
+  }
+ ]
+}

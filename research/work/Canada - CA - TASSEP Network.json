@@ -1,0 +1,54 @@
+{
+ "name": "CA - TASSEP Network",
+ "country": "Canada",
+ "report_count": 1,
+ "recommend_yes": 1,
+ "recommend_total": 1,
+ "summary": "Through TASSEP, one student (spring 2023) went to a university in Saskatoon. The report does not name it, but the campus details (Huskies hockey, Voyager Place, Graduate House) point to the University of Saskatchewan. The student rated the stay 4 out of 5, praising interesting courses, very good professors and trips with other exchange students, but found the workload high with many graded assignments during the semester. Monthly costs were over 7,000 DKK, with campus residence at 4,500-5,000 DKK.",
+ "top_tips": [
+  "Expect lots of assignments, reports and presentations during the semester. The final exam is only 20-30% of the grade.",
+  "Consider campus housing without the full meal plan (Voyager Place), which is expensive. Graduate House was the nicest option.",
+  "Starting in January means little introduction, only one or two ISSAC events, so make an effort to meet people early.",
+  "Student tickets to Huskies hockey games are free, and trips to Edmonton, Calgary, Banff and Prince Albert National Park are worth it.",
+  "Pack for winters down to around -40 degrees."
+ ],
+ "top_warnings": [
+  "Heavy workload with continuous assessment, and less independent learning than at AU.",
+  "Living costs were over 7,000 DKK a month.",
+  "Very cold winter until about April."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "4,500-5,000 DKK",
+   "tip": "Apply through the housing portal you get by email. Avoid the full meal plan if you can, as it is expensive."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Canada - TASSEP Network - all subjects NAT (245534).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Workload was high, with many graded assignments during the semester and less independent learning than at AU."
+  },
+  {
+   "report_file": "Canada - TASSEP Network - all subjects NAT (245534).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arriving for the January semester meant very little introduction."
+  },
+  {
+   "report_file": "Canada - TASSEP Network - all subjects NAT (245534).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Campus housing with the full meal plan was quite expensive."
+  }
+ ]
+}

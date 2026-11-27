@@ -1,0 +1,536 @@
+{
+ "name": "Deakin University",
+ "country": "Australia",
+ "report_count": 12,
+ "recommend_yes": 11,
+ "recommend_total": 12,
+ "summary": "Most students rated their stay at Deakin 4 or 5 out of 5. They liked the free airport pickup, the modern Burwood campus, recorded lectures and life in the on-campus residence with students from many countries. The main downsides are that Burwood is quiet and about an hour from central Melbourne, that local students are hard to get to know, and that several found the academic level lower than at AU. Expect more than 7,000 DKK a month in total (a few said 6,000-7,000 DKK), with rent above 5,000 DKK. One older report (2022) describes serious trouble getting units approved and was much less positive.",
+ "top_tips": [
+  "Apply for the on-campus residence (Deakin res) when the email arrives, since finding short-term housing in Melbourne is very hard; places are not guaranteed.",
+  "If you live off campus, arrive early and search the Fairy Floss Facebook group; Richmond is a good area between campus and the city.",
+  "Get a few more units pre-approved at AU than you need, as Deakin can reject units over prerequisites and timetables are not visible in advance.",
+  "Book the free airport pickup and join the welcome events, day trip and student clubs early to make friends.",
+  "Apply for many scholarships early, but budget as if you might get few or none."
+ ],
+ "top_warnings": [
+  "The Burwood campus is about 45 minutes to an hour from central Melbourne and there is little to do nearby.",
+  "Off-campus housing is hard to find because of the housing crisis, and student housing is not cheaper than a city apartment.",
+  "Unit selection can be messy: units may be rejected over prerequisites or cohort rules, and changes need new AU approval.",
+  "It is hard to meet local students, who are younger, and many Danish exchange students end up together.",
+  "Living costs are high and often higher than expected."
+ ],
+ "courses": [
+  {
+   "host_course": "Fundamentals of Digital Health",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Public Health Nutrition",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Contemporary Health Issues and Policies",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Food, Behaviour and Nutrition",
+   "ects": null,
+   "recognised_as": null,
+   "note": "No exams, but many assignments during the trimester.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Sustainable Design",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught at the Geelong campus.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Introduction to Programming",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught at the Geelong campus.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Applied Algebra and Statistics",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught at the Geelong campus.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Building Material Science",
+   "ects": null,
+   "recognised_as": null,
+   "note": "Taught at the Geelong campus.",
+   "semester": "Spring 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Digital Business Analysis",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Cyber Security Strategies",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Object-Oriented Development",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  },
+  {
+   "host_course": "Web Technologies and Development",
+   "ects": null,
+   "recognised_as": null,
+   "note": null,
+   "semester": "Autumn 2025",
+   "home_programme": null
+  }
+ ],
+ "housing": [
+  {
+   "type": "Private shared accommodation with other students",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found online after arrival. Burwood is an hour from the city by tram, and campus housing is not cheaper than a city apartment."
+  },
+  {
+   "type": "Shared flat in on-campus housing",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Deakin emailed a portal listing on-campus options. Living with five people from around the world was the highlight."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Applied through the host university, but was not placed with other exchange students."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Accepted about a month before arrival. More photos and details in advance would have helped."
+  },
+  {
+   "type": "Accommodation found through the university",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Students who lived off campus struggled because of the housing crisis."
+  },
+  {
+   "type": "Halls of residence off campus, in Richmond",
+   "monthly_cost": "4,000-4,500 DKK",
+   "tip": "Arrive early and expect weeks of searching and inspections. Found via the Fairy Floss Facebook group."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Booked through the university, which also gives guidance on off-campus options. Off-campus housing is hard to find."
+  },
+  {
+   "type": "Several places: with relatives, a city share house, then on-campus residence",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Take the campus room offered about three months before arrival. Short-term housing elsewhere is very hard to find."
+  },
+  {
+   "type": "Halls of residence on campus (Deakin res)",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Apply once enrolled, a place is not guaranteed. Some friends found city apartments that cost about the same."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Offered a room two weeks after applying in December. Most exchange students live there, which makes friends easy."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "The host university emailed in November about applying. Shared kitchens and common areas help you meet people."
+  },
+  {
+   "type": "Halls of residence on campus",
+   "monthly_cost": "more than 5,000 DKK",
+   "tip": "Found via the residence website. Start looking months ahead, and consider living near the city centre."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "On arrival Deakin said some previously approved units could not be taken after all, so new units had to be chosen."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "costly",
+   "paraphrase": "Getting units approved was a hassle, AU staff were on summer holiday, and approval of the new units came two months into the semester."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction for exchange students lasted only two hours."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "It was hard to get to know local students."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is an hour from the city."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (175822).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Campus housing was no cheaper than an apartment in the city."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (182837).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "Deakin rejected many unit requests and offered only one Sports Science unit because of cohort rules."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (182837).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was only a one-hour meeting and a campus tour."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (182837).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Much of the teaching was still online on Zoom."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (182837).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Met few local students, partly because classes were online."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (246306).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "The introduction was poor compared to AU, just a welcome speech and a few unofficial parties."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (246306).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "No integration with locals, and most contact was with other Danish students."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (246306).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "Nothing is near the campus, and the city is an hour away."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (246306).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Was not housed together with other exchange students."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252750).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "Lacked clear information in advance about teaching, exams and what the accommodation was like."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252750).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "money",
+   "severity": "costly",
+   "paraphrase": "The stay cost much more than expected because of many unexpected expenses."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252750).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Changing units is harder for exchange students because new units also need AU pre-approval."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252750).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is further from Melbourne than advertised, which meant a lot of travelling."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252787).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was much easier than in Denmark, so not much was learned."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252787).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Local students showed little interest because exchange students leave after a few months."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (252787).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Students living off campus found housing very difficult because of the housing crisis."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (253386).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Scholarship applications took much longer than expected."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (253386).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Spent the first weeks searching intensively for off-campus housing during the housing crisis."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (253386).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "AU approval did not guarantee Deakin would accept a unit, and timetables could not be seen in advance."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255537).pdf",
+   "semester": "Spring 2023",
+   "stage": "Before",
+   "category": "funding",
+   "severity": "minor",
+   "paraphrase": "Applied for more than ten scholarships and received only one."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255537).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Few Australians lived on campus and many Danish students stuck together."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255537).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "minor",
+   "paraphrase": "Many classes were online, making it hard to get to know classmates."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255537).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is an hour from the city with poor shopping nearby."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255537).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Off-campus housing is hard to find."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255565).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "housing",
+   "severity": "costly",
+   "paraphrase": "Spent the first month searching for housing and moved three times before taking a campus room."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255565).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Most courses were of low quality, so classes were often skipped in favour of self-study."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255565).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Australian students were much younger, and joining campus late meant groups had already formed."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (255565).pdf",
+   "semester": "Spring 2023",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "After the intro meeting and day trip there were no further activities."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (295974).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Introduction activities were aimed at new first-year students and were neither fun nor useful."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (295974).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "registration",
+   "severity": "minor",
+   "paraphrase": "Some requested courses were refused because of prerequisites, so others had to be chosen."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (295974).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "The academic level was lower than at AU."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (295974).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The residence is far from the city centre with little to do nearby."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (295974).pdf",
+   "semester": "Autumn 2022",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Residence places are not guaranteed."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (498231).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "teaching",
+   "severity": "costly",
+   "paraphrase": "Adjusting to many assignments with different expectations than Danish exams caused stress and took a lot of time."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (511423).pdf",
+   "semester": "Spring 2025",
+   "stage": "Before",
+   "category": "choosing",
+   "severity": "minor",
+   "paraphrase": "Regrets focusing on the destination rather than researching the universities more thoroughly."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (511423).pdf",
+   "semester": "Spring 2025",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "A large age gap with local students made it a little hard at first."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (553518).pdf",
+   "semester": "Autumn 2025",
+   "stage": "Before",
+   "category": "visa",
+   "severity": "minor",
+   "paraphrase": "Visa and health insurance forms were demanding to fill in, though approval was quick."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (553518).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "location",
+   "severity": "minor",
+   "paraphrase": "The campus is over an hour from the city."
+  },
+  {
+   "report_file": "Australia - Deakin University - all subjects (553518).pdf",
+   "semester": "Autumn 2025",
+   "stage": "During",
+   "category": "housing",
+   "severity": "minor",
+   "paraphrase": "Housing was tricky to find and residence life was not enjoyable."
+  }
+ ]
+}

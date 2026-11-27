@@ -1,0 +1,83 @@
+{
+ "name": "Fachhochschule Oberösterreich",
+ "country": "Austria",
+ "report_count": 2,
+ "recommend_yes": 1,
+ "recommend_total": 2,
+ "summary": "Two engineering students (spring 2022 and autumn 2024) went to the Wels campus, one rating the stay 4 and the other 3 out of 5. They liked the new campus, the nature, the many international students and teachers who work in industry, especially in renewable energy. The hard part is that courses are only 1 to 3 ECTS each, so reaching 30 ECTS means many courses and possible timetable clashes. Monthly costs were reported as 2,000-3,000 DKK in 2022 and over 7,000 DKK in 2024, with a dorm room at 3,000-4,500 DKK.",
+ "top_tips": [
+  "Apply for a dorm room together with your exchange application, as the host allows this.",
+  "Courses are small (1 to 3 ECTS), so plan for many courses or take a summer course beforehand to reduce the load.",
+  "Start course selection and pre-approval early, as it needs back-and-forth between AU and the host.",
+  "Ask for a buddy, who can help on arrival and even pick up dorm keys if you arrive after hours.",
+  "Wels is small, so expect to organise social activities yourself."
+ ],
+ "top_warnings": [
+  "Getting 30 ECTS means many small courses, and timetables can overlap.",
+  "Some courses can be full, so you may not get every course you planned.",
+  "Grades can be slow to arrive after the stay."
+ ],
+ "courses": [],
+ "housing": [
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "3000 - 3500 DKK",
+   "tip": "Small room but okay."
+  },
+  {
+   "type": "Halls of residence off campus",
+   "monthly_cost": "4000 - 4500 DKK",
+   "tip": "You can apply for a dorm room as part of the exchange application."
+  }
+ ],
+ "problems": [
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (142572).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "arrival",
+   "severity": "minor",
+   "paraphrase": "Arrival was confusing because the university was closed when the student got there."
+  },
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (142572).pdf",
+   "semester": "Spring 2022",
+   "stage": "During",
+   "category": "course-level",
+   "severity": "minor",
+   "paraphrase": "Reaching 30 ECTS required taking a large number of courses."
+  },
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (142572).pdf",
+   "semester": "Spring 2022",
+   "stage": "After",
+   "category": "transcript",
+   "severity": "costly",
+   "paraphrase": "The host was very slow with grades and two were still missing at the time of the report."
+  },
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (446568).pdf",
+   "semester": "Autumn 2024",
+   "stage": "Before",
+   "category": "preapproval",
+   "severity": "minor",
+   "paraphrase": "Course selection and pre-approval took a lot of time and back-and-forth between the institutions."
+  },
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (446568).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "registration",
+   "severity": "blocked",
+   "paraphrase": "Could not get into all chosen courses because of capacity, and many small courses made timetable clashes likely."
+  },
+  {
+   "report_file": "Austria - Upper Austria University of Applied Sciences - Engineering - Campus Herning (446568).pdf",
+   "semester": "Autumn 2024",
+   "stage": "During",
+   "category": "social",
+   "severity": "minor",
+   "paraphrase": "Few events in a small town and little mixing with local students."
+  }
+ ]
+}
