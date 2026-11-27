@@ -37,10 +37,10 @@ const GUIDES = [
       "The semester runs April to July, but the paperwork starts about a year and a half earlier: I applied in November 2024 and landed in Tokyo in April 2026. " +
       "This guide is what I wish I'd had: the order of things, the documents, how I chose housing, and what to do before you fly home so your credits get recognised.",
     facts: [
-      ["Semester", "April – July (status ends 20 September)"],
+      ["Semester", "April - July (status ends 20 September)"],
       ["Credits", "15 Sophia credits = 30 ECTS"],
       ["Language", "English-taught programme"],
-      ["Class periods", "6 per day, 9:00 – 20:50"],
+      ["Class periods", "6 per day, 9:00 - 20:50"],
       ["Minimum load", "More than 10 hours (6 periods) per week"],
       ["Application to arrival", "17 months"],
     ],
@@ -257,7 +257,7 @@ const GUIDES = [
           "Non-repeatable courses can't be retaken unless you failed. Introductory courses in IBE, such as Principles of Microeconomics and Macroeconomics, have special restrictions, so read the syllabus first.",
           "To take a Japanese language course you need the Japanese Placement Test. Complete beginners who want 'Japanese 1' submit a survey instead. You can't change class after placement.",
           "Credits: a lecture course gives 2 or 4 credits, and 1 credit is 675 minutes of class. For language courses and PE, 1 credit is 1,350 minutes.",
-          "Grades: A 100–90 (4.0), B 89–80 (3.0), C 79–70 (2.0), D 69–60 (1.0), F below 59 (0). P and X are used for pass/fail courses.",
+          "Grades: A 100-90 (4.0), B 89-80 (3.0), C 79-70 (2.0), D 69-60 (1.0), F below 59 (0). P and X are used for pass/fail courses.",
           { text: "Sophia's page on course registration, credits and transcripts", url: "https://piloti.sophia.ac.jp/eng/studyabroad/exchangeprograms/application_info/registration/", label: "Course registration, credit and ToR" },
         ],
       },
@@ -388,7 +388,7 @@ const GUIDES = [
         stage: "Money",
         level: "destination",
         added: true,
-        intro: "Added from JASSO and Japanese universities' own pages – not from my own experience. I haven't been able to confirm how Sophia handles it.",
+        intro: "Added from JASSO and Japanese universities' own pages: not from my own experience. I haven't been able to confirm how Sophia handles it.",
         items: [
           "JASSO offers a scholarship to international students who come to a Japanese university under an exchange agreement, for stays from 8 days to one year.",
           "You can't apply to JASSO yourself. The Japanese host university nominates its incoming exchange students, and some universities ask you to apply through your home university together with the exchange application.",
@@ -407,7 +407,7 @@ const GUIDES = [
           "I didn't look for housing on my own. I used Sophia's student housing: when you apply to Sophia in October, you rank their housing options, and Sophia guarantees you housing for your stay. Most of the information about each dorm is on Sophia's website.",
           "I was accepted to BeGood ZoshigayaEkimae on 24 February, about 30 minutes by metro and walking to the Yotsuya campus.",
           { text: "Sophia's own housing list (summary PDF)", url: "https://piloti.sophia.ac.jp/assets/uploads/2023/02/Housing-List-Summary_20230221.pdf" },
-          "Sophia Soshigaya International House, about 14–15 km from campus, 45–55 min by public transport. Quoted total: ¥240,400.",
+          "Sophia Soshigaya International House, about 14-15 km from campus, 45-55 min by public transport. Quoted total: ¥240,400.",
           "Also on my shortlist: Kasai International House, DK House Tokyo Nerima, DK House Shinkoiwa, FlatShare Shin-Otsuka Campus.",
           "Oakhouse is another place to look for shared houses.",
         ],
@@ -419,12 +419,12 @@ const GUIDES = [
         level: "destination",
         items: [
           "Exchange questions go to the Center for Global Education and Discovery, Building 2, 1st floor.",
-          "Class periods: 1st 9:00–10:40, 2nd 10:55–12:35, 3rd 13:30–15:10, 4th 15:25–17:05, 5th 17:20–19:00, 6th 19:10–20:50.",
+          "Class periods: 1st 9:00 - 10:40, 2nd 10:55 - 12:35, 3rd 13:30 - 15:10, 4th 15:25 - 17:05, 5th 17:20 - 19:00, 6th 19:10 - 20:50.",
           "Language Learning Commons (Building 6) has lunchtime language exchange and Japanese tutoring for international students.",
           "Sophia Student Integration Commons (Building 11) runs events and study tours around Japan.",
           "Counselling is available in English, by appointment.",
           "If you stay 3 months or more, you must join Japan's National Health Insurance at your ward office (you then pay 30% of treatment costs).",
-          "Spring semester highlights: entrance ceremony in early April, Yukata Day and the Sophia–Nanzan sports festival in early July.",
+          "Spring semester highlights: entrance ceremony in early April, Yukata Day and the Sophia:Nanzan sports festival in early July.",
           { text: "Official Sophians' Guide and student life info (WEB PILOTI)", url: "https://piloti.sophia.ac.jp/eng/" },
         ],
       },
@@ -480,7 +480,7 @@ const GUIDES = [
     "facts": [
       [
         "Dates (2025)",
-        "22 – 31 December"
+        "22 - 31 December"
       ],
       [
         "Participants",
@@ -546,11 +546,11 @@ const GUIDES = [
         "title": "Bring to registration",
         "type": "checklist",
         "added": true,
-        "intro": "Added from the 2025 participant manual – check this year's manual, it may change.",
+        "intro": "Added from the 2025 participant manual: check this year's manual, it may change.",
         "items": [
           "Passport",
           "Arrival boarding pass and your round-trip ticket order",
-          "Insurance receipt – or about 120 RMB in cash to buy the camp insurance on site",
+          "Insurance receipt: or about 120 RMB in cash to buy the camp insurance on site",
           "Original physical examination report, or the signed commitment letter",
           "The liability waiver, emergency contact and photo release forms from the manual, filled in"
         ]
@@ -579,10 +579,10 @@ const GUIDES = [
         "intro": "Added from the 2025 participant manual.",
         "items": [
           "By train: choose a train that stops at Hefei South (合肥南站). A taxi from there to campus is under 25 RMB.",
-          "From Hefei airport: a taxi takes about 50–60 minutes and costs about 120 RMB. Taxis can't drive onto campus, so go to the main west gate of the East Campus and walk to the International College.",
+          "From Hefei airport: a taxi takes about 50-60 minutes and costs about 120 RMB. Taxis can't drive onto campus, so go to the main west gate of the East Campus and walk to the International College.",
           "Show the driver this address: 中国安徽省合肥市包河区金寨路96号中国科学技术大学东区大西门",
           "You stay in dormitory building 229 on the East Campus, two to a room. Bedding is provided; bring your own towel and toiletries. The laundry rooms are free.",
-          "You get a campus card for the cafeterias and campus supermarket. Spend the money on it before you leave – getting it back is hard."
+          "You get a campus card for the cafeterias and campus supermarket. Spend the money on it before you leave: getting it back is hard."
         ]
       },
       {

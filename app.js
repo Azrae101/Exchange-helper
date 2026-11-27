@@ -194,7 +194,7 @@ const firstSentence = (s) => {
 };
 function semesterRange(r) {
   const s = (r && r.semesters) || [];
-  return !s.length ? "" : s.length === 1 ? s[0] : `${s[0]} – ${s[s.length - 1]}`;
+  return !s.length ? "" : s.length === 1 ? s[0] : `${s[0]} - ${s[s.length - 1]}`;
 }
 
 // Card for a university: travel reports first, a student guide is a bonus
@@ -318,7 +318,7 @@ window.addEventListener("hashchange", route);
 // ---------- Exchanges (start page): travel reports first ----------
 const HUB_KEY = "hub-filters";
 const SORTS = {
-  country: "Country (A–Z)",
+  country: "Country (A-Z)",
   reports: "Most travel reports",
   recommend: "Most recommended",
 };
