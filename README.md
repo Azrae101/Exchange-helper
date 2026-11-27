@@ -27,3 +27,11 @@ Only short facts in our own words are stored, always with links back to the list
 
 ## Edit guides
 All guide content is in `data/guides.js`. Lines starting with "TODO" are hidden on the site.
+
+## Pages and links
+- `#guides`: all destinations (student guides and travel-report universities), grouped by country, with search and filters.
+- `#guide-<id>`: one guide. `#guide-<id>/<stage>` shows one stage, and `#guide-<id>/<stage>/sec-<n>` links straight to a section.
+- `#country-<name>` and `#uni-<name>`: a country, and a university page built from its travel reports.
+- `#share/<id>/<stage>`: the contribution form, pre-filled for a guide and stage.
+
+Give every guide a `country` in `data/guides.js` so it lands under the right country.

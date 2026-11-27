@@ -11,6 +11,8 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
 const HOME_UNIVERSITY_KEY = "exchange-home-university";
 const STAGE_KEY = "exchange-stage";
 const LEVEL_KEY = "exchange-level";
+const COURSES_STAGE = "Courses and pre-approval";
+const LEVEL_LABELS = { general: "General", home: "Home university", destination: "Destination" };
 
 function loadChoice(key, fallback) {
   try { return localStorage.getItem(key) || fallback; } catch { return fallback; }
@@ -19,9 +21,7 @@ function saveChoice(key, value) {
   try { localStorage.setItem(key, value); } catch {}
 }
 function homeUniversityOptions() {
-  const reports = typeof REPORTS !== "undefined" && REPORTS.universities
-    ? REPORTS.universities.map((u) => u.name).filter(Boolean)
-    : [];
+  const reports = reportUnis().map((u) => u.name).filter(Boolean);
   return ["Aarhus University", ...[...new Set(reports)].sort((a, b) => a.localeCompare(b)), "Other"];
 }
 function inferStage(sec) {
@@ -37,52 +37,393 @@ function inferStage(sec) {
   return "Decide";
 }
 
+// ---------- Small helpers ----------
+const slug = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "")
+  .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const plural = (n, word, many = word + "s") => `${n} ${n === 1 ? word : many}`;
+const stageBySlug = (s) => EXCHANGE_STAGES.find((x) => slug(x) === s);
+const reportUnis = () => (typeof REPORTS !== "undefined" && REPORTS.universities) || [];
+const reportHref = (r) => `#uni-${slug(r.name)}`;
+const normName = (s) => String(s || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+
+function crumbs(trail, current) {
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol>
+    ${trail.map(([href, text]) => `<li><a href="${href}">${esc(text)}</a></li>`).join("")}
+    <li aria-current="page">${esc(current)}</li></ol></nav>`;
+}
+function scrollToAnchor(id) {
+  const el = id && document.getElementById(id);
+  if (!el) return false;
+  el.scrollIntoView({ block: "start" });
+  el.classList.add("flash");
+  return true;
+}
+function notFound(what) {
+  app.innerHTML = `<h1>${esc(what)} not found</h1><p><a href="#guides">See all destinations</a></p>`;
+}
+
+// ---------- Destinations: student guides + travel reports, grouped by country ----------
+function guideCountry(g) {
+  return g.country || String(g.city || "").split("\n")[0].split(",").pop().trim() || "Other";
+}
+function initials(name) {
+  const caps = name.split(/\s+/).filter((w) => /^[A-ZÀ-Ý]/.test(w)).map((w) => w[0]).join("");
+  return (caps || name).slice(0, 4).toUpperCase();
+}
+function placeOf(d) {
+  if (!d.city) return d.country;
+  return d.city.includes(d.country) ? d.city : `${d.city}, ${d.country}`;
+}
+
+let destinationCache;
+function destinations() {
+  if (destinationCache) return destinationCache;
+  const reports = reportUnis();
+  const list = GUIDES.map((g) => ({
+    id: g.id, name: g.name, country: guideCountry(g), city: String(g.city || "").split("\n")[0],
+    type: g.kind || "Exchange", guide: g, href: `#guide-${g.id}`,
+    report: reports.find((r) => normName(r.name) === normName(g.name)),
+  }));
+  reports.forEach((r) => {
+    if (list.some((d) => d.report === r)) return;
+    list.push({ id: slug(r.name), name: r.name, country: r.country || "Other", city: "",
+      type: "Travel reports only", report: r, href: reportHref(r) });
+  });
+  list.sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name));
+  return (destinationCache = list);
+}
+
+function destinationCard(d) {
+  const r = d.report;
+  const tags = [
+    d.guide ? `<span class="tag tag-strong">Student guide</span>` : "",
+    r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : "",
+    r && r.recommend_total ? `<span class="tag">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
+  ].join("");
+  return `<li><a href="${d.href}">
+    ${d.guide ? badge(d.guide) : `<span class="stamp">${esc(initials(d.name))}</span>`}
+    <div><h3>${esc(d.name)}</h3>
+      <p>${esc(d.guide ? d.type : "No student guide yet")}<br>${esc(placeOf(d))}</p>
+      <p class="card-tags">${tags}</p></div></a></li>`;
+}
+
+function opportunitiesFor(country) {
+  const items = (typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES.items) || [];
+  const re = new RegExp(`\\b${country.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+  return items.filter((it) => re.test([it.country, it.title, it.name, it.summary].filter(Boolean).join(" ")));
+}
+const oppLink = (it) => `<li>${link(it.official_url || it.source_url, it.name || it.title)}${
+  it.deadline ? ` <span class="hint">deadline ${esc(it.deadline)}</span>` : ""}</li>`;
+
+// ---------- Search across guides and travel reports ----------
+function flatten(v) {
+  if (v == null) return "";
+  if (typeof v === "string" || typeof v === "number") return String(v);
+  if (Array.isArray(v)) return v.map(flatten).join(" ");
+  if (typeof v === "object") return Object.entries(v).filter(([k]) => k !== "url").map(([, x]) => flatten(x)).join(" ");
+  return "";
+}
+
+let indexCache;
+function searchIndex() {
+  if (indexCache) return indexCache;
+  const out = [];
+  destinations().forEach((d) => {
+    const base = { country: d.country, type: d.type };
+    if (d.guide) {
+      const g = d.guide;
+      g.sections.forEach((sec, i) => {
+        const stage = inferStage(sec);
+        out.push({ ...base, title: sec.title, where: `${g.name} · ${stage}`,
+          text: flatten([sec.intro, sec.items, sec.outro]), href: `#guide-${g.id}/${slug(stage)}/sec-${i}` });
+      });
+      (g.courses || []).forEach((c) => out.push({ ...base, title: c.host, where: `${g.name} · Course taken`,
+        text: flatten([c.code, c.home]), href: `#guide-${g.id}/${slug(COURSES_STAGE)}/courses` }));
+    }
+    if (d.report) {
+      const r = d.report, href = reportHref(r);
+      out.push({ ...base, title: `What students said about ${r.name}`, where: `${plural(r.report_count, "travel report")} · ${d.country}`,
+        text: flatten([r.summary, r.top_tips, r.top_warnings]), href });
+      if (r.housing.length) out.push({ ...base, title: `Housing at ${r.name}`, where: `Travel reports · ${d.country}`,
+        text: flatten(r.housing), href: href + "/housing" });
+      r.courses.forEach((c) => out.push({ ...base, title: c.host_course,
+        where: `${r.name} · recognised as ${c.recognised_as || "not stated"}`,
+        text: flatten([c.note, c.home_programme, c.semester, c.recognised_as]), href: href + "/courses" }));
+    }
+  });
+  return (indexCache = out);
+}
+const searchTerms = (q) => q.toLowerCase().split(/\s+/).filter((t) => t.length > 1);
+function scoreEntry(e, terms) {
+  const title = (e.title + " " + e.where).toLowerCase(), text = (e.text + " " + e.country).toLowerCase();
+  let score = 0;
+  for (const t of terms) {
+    if (title.includes(t)) score += 3;
+    else if (text.includes(t)) score += 1;
+    else return 0;
+  }
+  return score;
+}
+function highlight(s, terms) {
+  if (!terms.length) return esc(s);
+  const re = new RegExp("(" + terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "gi");
+  return String(s).split(re).map((part, i) => i % 2 ? `<mark>${esc(part)}</mark>` : esc(part)).join("");
+}
+function snippet(text, terms) {
+  const lower = text.toLowerCase();
+  let at = -1;
+  for (const t of terms) { at = lower.indexOf(t); if (at >= 0) break; }
+  if (at < 0) return esc(text.slice(0, 160)) + (text.length > 160 ? "…" : "");
+  const start = Math.max(0, at - 60), end = Math.min(text.length, at + 140);
+  return (start ? "…" : "") + highlight(text.slice(start, end), terms) + (end < text.length ? "…" : "");
+}
+
 // ---------- Router ----------
+let previousHash = "";
 function route() {
   const hash = location.hash.slice(1) || "guides";
-  const section = hash.startsWith("guide-") ? "guides" : hash;
-  document.querySelectorAll("nav a").forEach((a) =>
+  const [head, ...rest] = hash.split("/");
+  const section = /^(guide|stage|country|uni)-/.test(head) ? "guides" : head;
+  document.querySelectorAll(".top nav a").forEach((a) =>
     a.classList.toggle("active", a.getAttribute("href") === "#" + section));
 
-  if (hash.startsWith("guide-")) renderGuide(hash.slice(6));
-  else if (hash === "finder") renderFinder();
-  else if (hash === "reports") renderReports();
-  else if (hash === "matcher") renderMatcher();
-  else if (hash === "share") renderShare();
-  else renderGuides();
   window.scrollTo(0, 0);
+  if (head.startsWith("stage-")) renderStagePage(decodeURIComponent(head.slice(6)));
+  else if (head.startsWith("guide-")) renderGuide(head.slice(6), rest[0], rest[1]);
+  else if (head.startsWith("country-")) renderCountry(head.slice(8));
+  else if (head.startsWith("uni-")) renderUni(head.slice(4), rest[0]);
+  else if (head === "finder") renderFinder();
+  else if (head === "reports") renderReports();
+  else if (head === "matcher") renderMatcher();
+  else if (head === "share") renderShare(rest[0], rest[1]);
+  else renderGuides();
+  previousHash = hash;
 }
 window.addEventListener("hashchange", route);
 
-// ---------- Guide list ----------
+// ---------- Destinations (start page) ----------
+const HUB_KEY = "hub-filters";
 function renderGuides() {
-  const selected = loadChoice(HOME_UNIVERSITY_KEY, "Aarhus University");
+  const all = destinations();
+  const countries = [...new Set(all.map((d) => d.country))].sort((a, b) => a.localeCompare(b));
+  const types = [...new Set(all.map((d) => d.type))];
+  let saved = {};
+  try { saved = JSON.parse(sessionStorage.getItem(HUB_KEY)) || {}; } catch {}
+
   app.innerHTML = `
     <div class="hero">
       <h1>Exchange and camp guides from students who already went</h1>
       <p class="lede">The application steps, the courses that actually got approved back home,
-      and what nobody tells you, written by students, per university.</p>
+      and what nobody tells you, written by students, per university. Search by university, country or topic.</p>
     </div>
-    <div class="wiki-controls">
-      <label for="home-university">Home university
-        <select id="home-university">
+    <div class="filter-bar" role="search">
+      <div class="filter-search">
+        <label for="hub-q">Search guides and travel reports</label>
+        <input type="search" id="hub-q" value="${esc(saved.q || "")}" autocomplete="off"
+          placeholder="Try “visa”, “housing”, “Japan” or “scholarship”">
+      </div>
+      <div><label for="hub-country">Country</label>
+        <select id="hub-country"><option value="">All countries</option>
+          ${countries.map((c) => `<option ${saved.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
+        </select></div>
+      <div><label for="hub-type">Kind</label>
+        <select id="hub-type"><option value="">All kinds</option>
+          ${types.map((t) => `<option ${saved.type === t ? "selected" : ""}>${esc(t)}</option>`).join("")}
+        </select></div>
+    </div>
+    <p id="hub-status" class="hint" aria-live="polite"></p>
+    <div id="hub-results"></div>
+    <p class="contribute-cta">Been on exchange somewhere else? <a href="#share">Write a guide</a>. It takes about ten minutes.</p>`;
+
+  const q = document.getElementById("hub-q");
+  const countrySel = document.getElementById("hub-country");
+  const typeSel = document.getElementById("hub-type");
+  const update = () => {
+    const f = { q: q.value, country: countrySel.value, type: typeSel.value };
+    try { sessionStorage.setItem(HUB_KEY, JSON.stringify(f)); } catch {}
+    const inFilter = (x) => (!f.country || x.country === f.country) && (!f.type || x.type === f.type);
+    const shown = all.filter(inFilter);
+    const terms = searchTerms(f.q);
+    const out = document.getElementById("hub-results");
+    const status = document.getElementById("hub-status");
+
+    if (!terms.length) {
+      const byCountry = [...new Set(shown.map((d) => d.country))];
+      status.textContent = `${plural(shown.length, "destination")} in ${plural(byCountry.length, "country", "countries")}`;
+      out.innerHTML = shown.length ? byCountry.map((c) => {
+        const ds = shown.filter((d) => d.country === c);
+        return `<section class="country-group">
+          <h2><a href="#country-${slug(c)}">${esc(c)}</a> <span class="hint">${plural(ds.length, "destination")}</span></h2>
+          <ul class="guide-list">${ds.map(destinationCard).join("")}</ul></section>`;
+      }).join("") : `<p class="empty">No destinations match these filters.</p>`;
+      fixMissingLogos();
+      return;
+    }
+
+    const destHits = shown.filter((d) => terms.every((t) => [d.name, d.country, d.city, d.type].join(" ").toLowerCase().includes(t)));
+    const hits = searchIndex().filter(inFilter)
+      .map((e) => ({ e, score: scoreEntry(e, terms) })).filter((x) => x.score > 0)
+      .sort((a, b) => b.score - a.score);
+    const total = destHits.length + hits.length;
+    status.textContent = total ? `${plural(total, "result")} for “${f.q.trim()}”` : "";
+    out.innerHTML = !total
+      ? `<p class="empty">Nothing found for “${esc(f.q.trim())}”. Try a broader word, or clear the country and kind filters.</p>`
+      : (destHits.length ? `<h2 class="results-heading">Destinations</h2><ul class="guide-list">${destHits.map(destinationCard).join("")}</ul>` : "")
+        + (hits.length ? `<h2 class="results-heading">In guides and travel reports</h2>
+          <ol class="results">${hits.slice(0, 50).map(({ e }) => `
+            <li><a href="${e.href}">${highlight(e.title, terms)}</a>
+              <span class="hint">${esc(e.where)}</span>
+              <p>${snippet(e.text, terms)}</p></li>`).join("")}</ol>
+          ${hits.length > 50 ? `<p class="hint">Showing the 50 best matches. Add a word to narrow the search.</p>` : ""}` : "");
+    fixMissingLogos();
+  };
+  q.addEventListener("input", update);
+  countrySel.addEventListener("change", update);
+  typeSel.addEventListener("change", update);
+  update();
+}
+
+// ---------- Country page ----------
+function renderCountry(countrySlug) {
+  const ds = destinations().filter((d) => slug(d.country) === countrySlug);
+  if (!ds.length) return notFound("Country");
+  const country = ds[0].country;
+  const opps = opportunitiesFor(country);
+  const reports = ds.reduce((n, d) => n + (d.report ? d.report.report_count : 0), 0);
+  app.innerHTML = `
+    ${crumbs([["#guides", "Destinations"]], country)}
+    <h1>${esc(country)}</h1>
+    <p class="lede">${plural(ds.length, "destination")}: ${plural(ds.filter((d) => d.guide).length, "student guide")}
+      and ${plural(reports, "travel report")} from AU students.</p>
+    <ul class="guide-list">${ds.map(destinationCard).join("")}</ul>
+    ${opps.length ? `<aside class="related"><h2>Opportunities mentioning ${esc(country)}</h2>
+      <ul>${opps.slice(0, 6).map(oppLink).join("")}</ul>
+      <p class="hint"><a href="#finder">See all opportunities</a></p></aside>` : ""}
+    <p class="contribute-cta">Been on exchange in ${esc(country)}? <a href="#share">Write a guide</a>.</p>`;
+  fixMissingLogos();
+}
+
+// ---------- University page from travel reports ----------
+function renderUni(uniSlug, anchor) {
+  const r = reportUnis().find((u) => slug(u.name) === uniSlug);
+  if (!r) return notFound("University");
+  const d = destinations().find((x) => x.report === r);
+  const others = destinations().filter((x) => x.country === d.country && x !== d);
+  const opps = opportunitiesFor(d.country);
+
+  app.innerHTML = `
+    ${crumbs([["#guides", "Destinations"], [`#country-${slug(d.country)}`, d.country]], r.name)}
+    <article class="guide">
+      <div class="guide-head">
+        ${d.guide ? badge(d.guide, true) : `<span class="stamp big">${esc(initials(r.name))}</span>`}
+        <div><h1>${esc(r.name)}</h1><p class="lede">${esc(d.country)}<br>${plural(r.report_count, "travel report")} from AU students</p></div>
+      </div>
+      ${d.guide
+        ? `<p class="callout">A student has written a guide for this university. <a href="#guide-${d.guide.id}">Read the ${esc(d.guide.name)} guide</a>.</p>`
+        : `<p class="callout">No student guide yet. Below is an AI summary of AU travel reports, and summaries can be wrong.
+            Check the <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>`}
+      <dl class="facts">
+        <div><dt>Travel reports</dt><dd>${r.report_count}</dd></div>
+        ${r.recommend_total ? `<div><dt>Would recommend</dt><dd>${r.recommend_yes} of ${r.recommend_total}</dd></div>` : ""}
+        <div><dt>Courses mentioned</dt><dd>${r.courses.length}</dd></div>
+        <div><dt>Housing reports</dt><dd>${r.housing.length}</dd></div>
+      </dl>
+      <nav class="toc" aria-label="On this page"><p class="hint">On this page</p><ol>
+        <li><a href="${reportHref(r)}/summary">What students said</a></li>
+        ${r.top_tips.length ? `<li><a href="${reportHref(r)}/tips">Tips</a></li>` : ""}
+        ${r.top_warnings.length ? `<li><a href="${reportHref(r)}/warnings">Watch out</a></li>` : ""}
+        ${r.housing.length ? `<li><a href="${reportHref(r)}/housing">Housing</a></li>` : ""}
+        ${r.courses.length ? `<li><a href="${reportHref(r)}/courses">Courses</a></li>` : ""}
+      </ol></nav>
+      <section id="summary"><h2>What students said</h2><p>${esc(r.summary)}</p></section>
+      ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2><ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
+      ${r.top_warnings.length ? `<section id="warnings"><h2>Watch out</h2><ul>${r.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
+      ${r.housing.length ? `<section id="housing"><h2>Housing</h2><ul>${r.housing.map((h) =>
+        `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul></section>` : ""}
+      ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${courseTable(r.courses)}
+        <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p></section>` : ""}
+      <aside class="related"><h2>Related</h2><ul>
+        ${others.length ? `<li>Also in ${esc(d.country)}: ${others.map((o) => `<a href="${o.href}">${esc(o.name)}</a>`).join(", ")}</li>` : ""}
+        <li><a href="#country-${slug(d.country)}">Everything about ${esc(d.country)}</a></li>
+        ${opps.length ? `<li>Opportunities mentioning ${esc(d.country)}: <ul>${opps.slice(0, 3).map(oppLink).join("")}</ul></li>` : ""}
+        <li><a href="#reports">Search courses across all travel reports</a></li>
+      </ul></aside>
+      <p class="contribute-cta">Studied here? <a href="#share/${esc(d.id)}">${d.guide ? "Add to the guide" : "Write the first guide"}</a>.</p>
+    </article>`;
+  fixMissingLogos();
+  scrollToAnchor(anchor);
+}
+
+// ---------- Stage wiki: one stage across all guides ----------
+function sourceLabel(sec) {
+  return sec.added
+    ? `<span class="source-label source-label-added">Added from other sources</span>`
+    : `<span class="source-label source-label-checked">Checked by a student</span>`;
+}
+
+function renderAggregatedSection(g, sec, index) {
+  const rendered = renderSection(g, sec, index, { anchor: false, actions: false });
+  return `${rendered}
+    <p class="hint"><a href="#guide-${esc(g.id)}/${slug(inferStage(sec))}/sec-${index}">Open this in the ${esc(g.name)} guide</a></p>
+    ${sourceLabel(sec)}`;
+}
+
+function renderStagePage(stageName) {
+  let stage = EXCHANGE_STAGES.includes(stageName) ? stageName : "Decide";
+  let level = loadChoice(LEVEL_KEY, "general");
+  if (!["general", "home", "destination"].includes(level)) level = "general";
+  const homeUniversity = loadChoice(HOME_UNIVERSITY_KEY, "Aarhus University");
+
+  const groups = GUIDES.map((g) => ({
+    guide: g,
+    sections: g.sections
+      .map((sec, index) => ({ sec, index }))
+      .filter(({ sec }) => inferStage(sec) === stage && (sec.level || "general") === level),
+  })).filter((group) => group.sections.length);
+
+  const groupHtml = groups.length
+    ? groups.map(({ guide, sections }) => `
+      <section class="destination-group">
+        <h2><a href="#guide-${esc(guide.id)}">${esc(guide.name)}</a></h2>
+        ${sections.map(({ sec, index }) => renderAggregatedSection(guide, sec, index)).join("")}
+      </section>`).join("")
+    : `<p class="empty">No verified ${esc(level)} information has been added for this stage. Use the official university sources and confirm details with your international office.</p>`;
+
+  app.innerHTML = `
+    <div class="hero">
+      <h1>${esc(stage)}</h1>
+      <p class="lede">Information for this stage, grouped by destination.</p>
+    </div>
+    <div class="wiki-controls guide-controls">
+      <label for="stage-home-university">Home university
+        <select id="stage-home-university">
           ${homeUniversityOptions().map((name) =>
-            `<option value="${esc(name)}" ${name === selected ? "selected" : ""}>${esc(name)}</option>`).join("")}
+            `<option value="${esc(name)}" ${name === homeUniversity ? "selected" : ""}>${esc(name)}</option>`).join("")}
         </select>
       </label>
+      <fieldset class="level-filter">
+        <legend>Information level</legend>
+        ${["general", "home", "destination"].map((value) =>
+          `<label class="inline"><input type="radio" name="stage-level" value="${value}" ${level === value ? "checked" : ""}> ${value === "home" ? "Home university and country" : value === "destination" ? "Destination" : "General"}</label>`).join("")}
+      </fieldset>
     </div>
-    <ul class="guide-list">
-      ${GUIDES.map((g) => `
-        <li><a href="#guide-${g.id}">
-          ${badge(g)}
-          <div><h2>${esc(g.name)}</h2><p>${esc(g.kind || "Exchange")}<br>${esc(g.city)}</p></div>
-        </a></li>`).join("")}
-    </ul>
-    <p style="margin-top:2rem">Been on exchange somewhere else? <a href="#share">Write a guide</a>.</p>`;
-  document.getElementById("home-university").addEventListener("change", (event) => {
+    <nav class="stage-nav" aria-label="Exchange stages">
+      ${EXCHANGE_STAGES.map((name) =>
+        `<button type="button" class="stage-button ${stage === name ? "active" : ""}" data-stage="${esc(name)}">${esc(name)}</button>`).join("")}
+    </nav>
+    <div class="stage-content">${groupHtml}</div>`;
+
+  document.getElementById("stage-home-university").addEventListener("change", (event) => {
     saveChoice(HOME_UNIVERSITY_KEY, event.target.value);
   });
-  fixMissingLogos();
+  app.querySelectorAll("input[name='stage-level']").forEach((radio) => radio.addEventListener("change", () => {
+    saveChoice(LEVEL_KEY, radio.value);
+    renderStagePage(stage);
+  }));
+  app.querySelectorAll(".stage-button").forEach((button) => button.addEventListener("click", () => {
+    saveChoice(STAGE_KEY, button.dataset.stage);
+    location.hash = "stage-" + encodeURIComponent(button.dataset.stage);
+  }));
 }
 
 // ---------- University badge: logo if the file exists, otherwise a stamp ----------
@@ -109,7 +450,16 @@ const item = (it) => typeof it === "string" ? esc(it)
 function loadChecks(id) { try { return JSON.parse(localStorage.getItem("checks-" + id)) || {}; } catch { return {}; } }
 function saveChecks(id, v) { try { localStorage.setItem("checks-" + id, JSON.stringify(v)); } catch {} }
 
-function renderSection(g, sec, si) {
+function suggestEditHref(g, sec, permalink) {
+  const subject = `Swapnotes correction: ${g.name}, ${sec.title}`;
+  const body = `Guide: ${g.name}\nSection: ${sec.title}\nLink: ${location.href.split("#")[0]}${permalink}\n\n`
+    + `What should change, and how do you know? (A link to an official source helps.)\n\n`;
+  return `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+// opts: anchor (give the section an id), actions (link + suggest edit), showStage (stage tag)
+function renderSection(g, sec, si, opts = {}) {
+  const { anchor = true, actions = true, showStage = false } = opts;
   const checks = loadChecks(g.id);
   let body;
   if (sec.type === "timeline") body = `<ol class="timeline">${sec.items.map((it) => `
@@ -124,21 +474,38 @@ function renderSection(g, sec, si) {
   else body = `<ul>${sec.items.map((it) => `<li>${item(it)}</li>`).join("")}</ul>`;
   const intro = sec.intro ? `<p class="${sec.added ? "hint" : ""}">${esc(sec.intro)}</p>` : "";
   const outro = sec.outro ? `<p>${esc(sec.outro)}</p>` : "";
-  return `<section class="${sec.added ? "added" : ""}"><h2>${esc(sec.title)}</h2>${intro}${body}${outro}</section>`;
+
+  const stage = inferStage(sec);
+  const permalink = `#guide-${g.id}/${slug(stage)}/sec-${si}`;
+  const tags = [
+    showStage ? `<a class="tag" href="#guide-${esc(g.id)}/${slug(stage)}">${esc(stage)}</a>` : "",
+    sec.level ? `<span class="tag">${esc(LEVEL_LABELS[sec.level] || sec.level)}</span>` : "",
+    sec.added ? `<span class="tag tag-added">Added from other sources</span>` : "",
+  ].join("");
+  const actionHtml = actions ? `<p class="section-actions">
+    <a href="${esc(permalink)}">Link to this section</a>
+    <a href="${esc(suggestEditHref(g, sec, permalink))}">Suggest an edit</a></p>` : "";
+  return `<section ${anchor ? `id="sec-${si}"` : ""} class="${sec.added ? "added" : ""}">
+    ${tags ? `<p class="section-tags">${tags}</p>` : ""}
+    <h2>${esc(sec.title)}</h2>${intro}${body}${outro}${actionHtml}</section>`;
 }
 
-function renderGuide(id) {
+function renderGuide(id, stageSlug, anchor) {
   const g = GUIDES.find((x) => x.id === id);
-  if (!g) { app.innerHTML = `<h1>Guide not found</h1><p><a href="#guides">See all guides</a></p>`; return; }
+  if (!g) return notFound("Guide");
+  const d = destinations().find((x) => x.guide === g);
 
-  const homeUniversity = loadChoice(HOME_UNIVERSITY_KEY, "Aarhus University");
-  let stage = loadChoice(STAGE_KEY, "Decide");
-  if (!EXCHANGE_STAGES.includes(stage)) stage = "Decide";
-  let level = loadChoice(LEVEL_KEY, "general");
-  if (!["general", "home", "destination"].includes(level)) level = "general";
+  // A guide is a standalone page. Its stage links filter this guide's own sections;
+  // the stage wiki (#stage-...) is a separate view across all guides.
+  const view = stageBySlug(stageSlug) || null;   // null = whole guide
+  const numbered = g.sections.map((sec, index) => ({ sec, index, stage: inferStage(sec) }));
+  const hasCourses = !!(g.courses && g.courses.length);
+  const count = (s) => numbered.filter((x) => x.stage === s).length + (s === COURSES_STAGE && hasCourses ? 1 : 0);
+  const stageHref = (s) => `#guide-${g.id}/${slug(s)}`;
 
-  const coursesHtml = stage !== "Courses and pre-approval" || !g.courses || !g.courses.length ? "" : `
-    <section><h2>Courses and how they transfer</h2>
+  const coursesHtml = !hasCourses ? "" : `
+    <section id="courses">${view ? "" : `<p class="section-tags"><a class="tag" href="${stageHref(COURSES_STAGE)}">${COURSES_STAGE}</a></p>`}
+      <h2>Courses and how they transfer</h2>
       <div class="table-wrap"><table>
         <thead><tr><th>Code</th><th>Course</th><th>Credits</th><th>ECTS</th><th>Counts as at home</th></tr></thead>
         <tbody>${g.courses.map((c) => `
@@ -150,24 +517,57 @@ function renderGuide(id) {
       <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p>
     </section>`;
 
-  const stageSections = g.sections.map((sec, index) => ({ sec, index })).filter(({ sec }) =>
-    inferStage(sec) === stage &&
-    (sec.level || "general") === level);
-
-  let stageContent = stageSections.map(({ sec, index }) => renderSection(g, sec, index)).join("");
-  if (!stageContent) {
-    if (level === "home") {
-      stageContent = homeUniversity === "Aarhus University"
-        ? `<p class="empty">No verified Aarhus University information has been added for this stage. Check with your international office before making decisions.</p>`
-        : `<p class="empty">No verified home-university information has been added for ${esc(homeUniversity)}. Confirm requirements and deadlines with your international office.</p>`;
-    } else if (level === "destination") {
-      stageContent = `<p class="empty">No verified destination information has been added for this stage. Check the host university's official instructions.</p>`;
-    } else {
-      stageContent = `<p class="empty">No general information has been added for this stage. Use only official and verified sources until details are available.</p>`;
-    }
+  let content, pager = "";
+  if (!view) {
+    // Whole guide: the author's order, with the course table where coursesAfter puts it
+    const parts = numbered.map((x) => renderSection(g, x.sec, x.index, { showStage: true }));
+    if (hasCourses) parts.splice(Math.min(g.coursesAfter ?? parts.length, parts.length), 0, coursesHtml);
+    content = parts.join("");
+  } else {
+    const inStage = numbered.filter((x) => x.stage === view);
+    const withCourses = view === COURSES_STAGE && hasCourses;
+    const pos = EXCHANGE_STAGES.indexOf(view);
+    const toc = inStage.length + (withCourses ? 1 : 0) > 2 ? `
+      <nav class="toc" aria-label="In this stage"><p class="hint">In this stage</p><ol>
+        ${inStage.map((x) => `<li><a href="${stageHref(view)}/sec-${x.index}">${esc(x.sec.title)}</a></li>`).join("")}
+        ${withCourses ? `<li><a href="${stageHref(view)}/courses">Courses and how they transfer</a></li>` : ""}
+      </ol></nav>` : "";
+    content = `<p class="stage-kicker">Stage ${pos + 1} of ${EXCHANGE_STAGES.length}: <strong>${esc(view)}</strong></p>`
+      + (count(view)
+        ? toc + inStage.map((x) => renderSection(g, x.sec, x.index)).join("") + (withCourses ? coursesHtml : "")
+        : `<div class="empty"><p>This guide has nothing on this stage yet. Check the host university's official instructions and your international office.</p>
+            <p><a href="#share/${esc(g.id)}/${slug(view)}">Know something about this stage? Add it to the guide</a>.</p></div>`);
+    const prev = EXCHANGE_STAGES.slice(0, pos).reverse().find(count);
+    const next = EXCHANGE_STAGES.slice(pos + 1).find(count);
+    pager = `<nav class="stage-pager" aria-label="Previous and next stage">
+      ${prev ? `<a class="prev" href="${stageHref(prev)}"><span class="hint">← Previous stage</span>${esc(prev)}</a>` : "<span></span>"}
+      ${next ? `<a class="next" href="${stageHref(next)}"><span class="hint">Next stage →</span>${esc(next)}</a>` : `<a class="next" href="#guide-${g.id}"><span class="hint">Done?</span>Back to the whole guide</a>`}
+    </nav>`;
   }
 
+  const stageNav = `<nav class="stage-nav" id="guide-stages" aria-label="Stages in this guide">
+    <a class="stage-link ${!view ? "active" : ""}" href="#guide-${g.id}" ${!view ? 'aria-current="page"' : ""}>
+      <span>Whole guide</span><span class="count">${plural(g.sections.length + (hasCourses ? 1 : 0), "section")}</span></a>
+    ${EXCHANGE_STAGES.map((s) => {
+      const n = count(s);
+      return `<a class="stage-link ${view === s ? "active" : ""} ${n ? "" : "is-empty"}" href="${stageHref(s)}" ${view === s ? 'aria-current="page"' : ""}>
+        <span>${esc(s)}</span><span class="count">${n ? plural(n, "section") : "Nothing yet"}</span></a>`;
+    }).join("")}
+  </nav>`;
+
+  const others = destinations().filter((x) => x.country === d.country && x !== d);
+  const opps = opportunitiesFor(d.country);
+  const related = `<aside class="related"><h2>Related</h2><ul>
+    ${d.report ? `<li><a href="${reportHref(d.report)}">${plural(d.report.report_count, "AU travel report")} about ${esc(g.name)}, summarised</a></li>` : ""}
+    ${others.length ? `<li>Also in ${esc(d.country)}: ${others.map((o) => `<a href="${o.href}">${esc(o.name)}</a>`).join(", ")}</li>` : ""}
+    <li><a href="#country-${slug(d.country)}">Everything about ${esc(d.country)}</a></li>
+    ${opps.length ? `<li>Opportunities mentioning ${esc(d.country)}: <ul>${opps.slice(0, 3).map(oppLink).join("")}</ul></li>` : ""}
+    ${hasCourses ? `<li><a href="#matcher">Match host courses against your own electives</a></li>` : ""}
+    <li><a href="#share/${esc(g.id)}">Went here too? Add to this guide</a></li>
+  </ul></aside>`;
+
   app.innerHTML = `
+    ${crumbs([["#guides", "Destinations"], [`#country-${slug(d.country)}`, d.country]], g.name)}
     <article class="guide">
       <div class="guide-head">
         ${badge(g, true)}
@@ -176,43 +576,25 @@ function renderGuide(id) {
       <p class="byline">Written by ${esc(g.author)}</p>
       <p>${esc(g.summary)}</p>
       ${g.facts && g.facts.length ? `<dl class="facts">${g.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
-      <div class="wiki-controls guide-controls">
-        <label for="guide-home-university">Home university
-          <select id="guide-home-university">
-            ${homeUniversityOptions().map((name) =>
-              `<option value="${esc(name)}" ${name === homeUniversity ? "selected" : ""}>${esc(name)}</option>`).join("")}
-          </select>
-        </label>
-        <fieldset class="level-filter">
-          <legend>Information level</legend>
-          ${["general", "home", "destination"].map((value) =>
-            `<label class="inline"><input type="radio" name="guide-level" value="${value}" ${level === value ? "checked" : ""}> ${value === "home" ? "Home university and country" : value === "destination" ? "Destination" : "General"}</label>`).join("")}
-        </fieldset>
-      </div>
-      <nav class="stage-nav" aria-label="Exchange stages">
-        ${EXCHANGE_STAGES.map((name) =>
-          `<button type="button" class="stage-button ${stage === name ? "active" : ""}" data-stage="${esc(name)}">${esc(name)}</button>`).join("")}
-      </nav>
-      <div class="stage-content">${stageContent}${coursesHtml}</div>
+      ${stageNav}
+      <div class="stage-content">${content}</div>
+      ${pager}
+      ${related}
       <p class="feedback"><a href="${FEEDBACK_URL}" target="_blank" rel="noopener">Was this guide useful? Tell us in 1 minute.</a></p>
     </article>`;
 
   fixMissingLogos();
-  document.getElementById("guide-home-university").addEventListener("change", (event) => {
-    saveChoice(HOME_UNIVERSITY_KEY, event.target.value);
-    renderGuide(id);
-  });
-  app.querySelectorAll(".stage-button").forEach((button) => button.addEventListener("click", () => {
-    saveChoice(STAGE_KEY, button.dataset.stage);
-    renderGuide(id);
-  }));
-  app.querySelectorAll("input[name='guide-level']").forEach((radio) => radio.addEventListener("change", () => {
-    saveChoice(LEVEL_KEY, radio.value);
-    renderGuide(id);
-  }));
   app.querySelectorAll(".checklist input").forEach((box) => box.addEventListener("change", () => {
     const v = loadChecks(g.id); v[box.dataset.key] = box.checked; saveChecks(g.id, v);
   }));
+  // On phones the stage links scroll sideways: bring the current one into view
+  const stages = document.getElementById("guide-stages");
+  const active = stages.querySelector(".active");
+  if (active && stages.scrollWidth > stages.clientWidth) stages.scrollLeft = active.offsetLeft - stages.offsetLeft - 16;
+  // Switching stage inside the same guide keeps the stage links in view instead of jumping to the top
+  if (!scrollToAnchor(anchor) && previousHash.split("/")[0] === "guide-" + g.id) {
+    document.getElementById("guide-stages").scrollIntoView({ block: "start" });
+  }
 }
 
 // ---------- Opportunity finder ----------
@@ -322,7 +704,7 @@ function oppCard({ it, why, days }) {
 const MOVEON_URL = "https://au.adv-pub.moveon4.de/exchange-home/";
 
 function renderReports() {
-  const unis = (typeof REPORTS !== "undefined" && REPORTS.universities) || [];
+  const unis = reportUnis();
   const total = unis.reduce((n, u) => n + u.report_count, 0);
 
   if (!unis.length) {
@@ -347,7 +729,8 @@ function renderReports() {
     <div class="uni-list">${unis.map((u) => `
       <details class="uni">
         <summary><strong>${esc(u.name)}</strong>
-          <span class="hint">${u.report_count} report${u.report_count === 1 ? "" : "s"}${u.recommend_total ? `<br>${u.recommend_yes} of ${u.recommend_total} would recommend` : ""}</span></summary>
+          <span class="hint">${esc(u.country || "")} · ${u.report_count} report${u.report_count === 1 ? "" : "s"}${u.recommend_total ? `<br>${u.recommend_yes} of ${u.recommend_total} would recommend` : ""}</span></summary>
+        <p><a href="${reportHref(u)}">Open the ${esc(u.name)} page</a></p>
         <p>${esc(u.summary)}</p>
         ${u.top_tips.length ? `<h3>Tips</h3><ul>${u.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
         ${u.top_warnings.length ? `<h3>Watch out</h3><ul>${u.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
@@ -373,7 +756,7 @@ function renderReports() {
 function courseTable(courses, showUni) {
   return `<div class="table-wrap"><table>
     <thead><tr>${showUni ? "<th>University</th>" : ""}<th>Course abroad</th><th>ECTS</th><th>Recognised as at AU</th><th>Student's programme</th><th>Semester</th></tr></thead>
-    <tbody>${courses.map((c) => `<tr>${showUni ? `<td>${esc(c.uni)}</td>` : ""}
+    <tbody>${courses.map((c) => `<tr>${showUni ? `<td><a href="#uni-${slug(c.uni)}/courses">${esc(c.uni)}</a></td>` : ""}
       <td>${esc(c.host_course)}${c.note ? `<br><span class="hint">${esc(c.note)}</span>` : ""}</td>
       <td>${c.ects ?? "?"}</td><td>${esc(c.recognised_as || "not stated")}</td>
       <td>${esc(c.home_programme || "")}</td><td>${esc(c.semester || "")}</td></tr>`).join("")}</tbody>
@@ -422,22 +805,140 @@ function renderMatcher() {
 const lines = (id) => document.getElementById(id).value.split("\n").map((s) => s.trim()).filter(Boolean);
 
 // ---------- Share your exchange ----------
-function renderShare() {
+const DRAFT_KEY = "share-draft";
+const STAGE_PROMPTS = {
+  "Decide": "Why this university? What else did you consider?",
+  "Apply at home university": "Deadlines, forms and who you talked to at home.",
+  "Apply to host university": "Documents, deadlines and what the host asked for.",
+  "Courses and pre-approval": "How you found courses and got them approved.",
+  "Money": "Grants, scholarships and what a month cost.",
+  "Visa, insurance and moving": "Visa steps and timing, insurance, arrival.",
+  "Housing": "Where you lived, how you found it, rent.",
+  "Coming home": "Transcript, credit transfer, what to do before you leave.",
+};
+const KINDS = ["Semester exchange", "Year exchange", "Summer school", "Winter camp", "Internship", "Other"];
+const stageField = (i) => "s-stage-" + i;
+const SHARE_FIELDS = ["s-uni", "s-place", "s-kind", "s-when", "s-programme", "s-name",
+  ...EXCHANGE_STAGES.map((_, i) => stageField(i)), "s-courses", "s-tips", "s-contact"];
+
+function loadDraft() { try { return JSON.parse(localStorage.getItem(DRAFT_KEY)) || {}; } catch { return {}; } }
+function saveDraft(d) { try { localStorage.setItem(DRAFT_KEY, JSON.stringify(d)); } catch {} }
+
+function renderShare(targetId, stageSlug) {
+  const draft = loadDraft();
+  const target = targetId && destinations().find((d) => d.id === targetId);
+  const focusStage = stageBySlug(stageSlug);
+  if (target && !draft["s-uni"]) {
+    draft["s-uni"] = target.name;
+    draft["s-place"] = placeOf(target);
+    if (target.guide && KINDS.includes(target.type)) draft["s-kind"] = target.type;
+  }
+  const v = (f) => esc(draft[f] || "");
+
   app.innerHTML = `
     <h1>Write a guide for the next student</h1>
     <p class="lede">Ten minutes of your time can save someone weeks of emails.</p>
-    <label for="s-uni">University and city</label><input type="text" id="s-uni">
-    <label for="s-steps">How did you apply? <span class="hint">one step per line</span></label><textarea id="s-steps"></textarea>
-    <label for="s-courses">Courses you took <span class="hint">one per line: course; ECTS; what it counted as at home</span></label>
-    <textarea id="s-courses" placeholder="Deep Learning; 6; Elective ML&#10;Japanese I; 4; Free elective"></textarea>
-    <label for="s-tips">What do you wish you'd known?</label><textarea id="s-tips"></textarea>
-    <button id="send">Send guide</button>`;
+    ${target ? `<p class="callout">You're adding to <a href="${target.href}">${esc(target.name)}</a>${focusStage ? `, stage “${esc(focusStage)}”` : ""}.
+      Write only what's new or different, and we'll fit it into the guide.</p>` : ""}
+    <ol class="how-steps">
+      <li><strong>Write what you know.</strong> Skip any stage you don't remember. One good stage is already useful.</li>
+      <li><strong>Send it.</strong> Your email app opens with everything filled in. Your draft stays saved in this browser until you clear it.</li>
+      <li><strong>We add it to the site.</strong> We'll email you if something is unclear before it goes up.</li>
+    </ol>
+    <form id="share-form" novalidate>
+      <fieldset class="profile"><legend>Your exchange</legend>
+        <div class="two-col">
+          <div><label for="s-uni">University <span class="hint">required</span></label>
+            <input type="text" id="s-uni" required value="${v("s-uni")}"></div>
+          <div><label for="s-place">City and country</label><input type="text" id="s-place" value="${v("s-place")}"></div>
+          <div><label for="s-kind">Kind of stay</label><select id="s-kind">
+            ${KINDS.map((k) => `<option ${draft["s-kind"] === k ? "selected" : ""}>${k}</option>`).join("")}</select></div>
+          <div><label for="s-when">When <span class="hint">e.g. spring 2026</span></label><input type="text" id="s-when" value="${v("s-when")}"></div>
+          <div><label for="s-programme">Your programme and home university</label><input type="text" id="s-programme" value="${v("s-programme")}"></div>
+          <div><label for="s-name">Name to show <span class="hint">optional</span></label><input type="text" id="s-name" value="${v("s-name")}"></div>
+        </div>
+      </fieldset>
+      <fieldset class="profile"><legend>What you know, stage by stage</legend>
+        <p class="hint">Open the stages you can help with. Every guide uses the same stages, so your notes land in the right place.</p>
+        ${EXCHANGE_STAGES.map((s, i) => `
+          <details class="share-stage" ${focusStage === s || draft[stageField(i)] ? "open" : ""}>
+            <summary><span>${esc(s)}</span> <span class="hint">${esc(STAGE_PROMPTS[s] || "")}</span></summary>
+            <label class="visually-hidden" for="${stageField(i)}">${esc(s)}</label>
+            <textarea id="${stageField(i)}">${v(stageField(i))}</textarea>
+          </details>`).join("")}
+      </fieldset>
+      <label for="s-courses">Courses you took <span class="hint">one per line: course; ECTS; what it counted as at home</span></label>
+      <textarea id="s-courses" placeholder="Deep Learning; 6; Elective ML&#10;Japanese I; 4; Free elective">${v("s-courses")}</textarea>
+      <label for="s-tips">What do you wish you'd known?</label><textarea id="s-tips">${v("s-tips")}</textarea>
+      <label for="s-contact">How other students can reach you <span class="hint">optional, e.g. email or LinkedIn</span></label>
+      <input type="text" id="s-contact" value="${v("s-contact")}">
+      <label class="inline consent"><input type="checkbox" id="s-consent"> I wrote this myself, and it may be published on the site.</label>
+      <p id="share-status" class="hint" aria-live="polite"></p>
+      <div class="button-row">
+        <button type="submit" id="send">Send guide</button>
+        <button type="button" id="copy" class="secondary">Copy text</button>
+        <button type="button" id="clear" class="secondary">Clear draft</button>
+      </div>
+      <p class="hint">Some email apps cut off long messages. If that happens, use Copy text and paste it into an email to
+        <a href="mailto:${SHARE_EMAIL}">${esc(SHARE_EMAIL)}</a>.</p>
+    </form>`;
 
-  document.getElementById("send").onclick = () => {
-    const body = ["University: " + val("s-uni"), "", "How I applied:", val("s-steps"), "",
-      "Courses:", val("s-courses"), "", "Tips:", val("s-tips")].join("\n");
-    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes guide: " + val("s-uni"))}&body=${encodeURIComponent(body)}`;
+  const form = document.getElementById("share-form");
+  const status = document.getElementById("share-status");
+  const collect = () => Object.fromEntries(SHARE_FIELDS.map((f) => [f, val(f)]));
+  form.addEventListener("input", () => { saveDraft(collect()); status.textContent = "Draft saved in this browser."; });
+
+  const text = () => {
+    const out = [
+      `University: ${val("s-uni")}`, `City and country: ${val("s-place")}`, `Kind: ${val("s-kind")}`,
+      `When: ${val("s-when")}`, `Programme and home university: ${val("s-programme")}`,
+      `Name to show: ${val("s-name") || "(anonymous)"}`, `Contact for other students: ${val("s-contact") || "(none)"}`,
+    ];
+    if (target) out.push(`Adding to: ${target.name}${focusStage ? `, ${focusStage}` : ""}`);
+    out.push("");
+    EXCHANGE_STAGES.forEach((s, i) => { const t = val(stageField(i)); if (t) out.push(`## ${s}`, t, ""); });
+    if (val("s-courses")) out.push("## Courses (course; ECTS; counted as)", val("s-courses"), "");
+    if (val("s-tips")) out.push("## What I wish I'd known", val("s-tips"), "");
+    return out.join("\n");
   };
+  const check = () => {
+    const hasContent = [...EXCHANGE_STAGES.map((_, i) => stageField(i)), "s-courses", "s-tips"].some((f) => val(f));
+    const problem = !val("s-uni") ? ["s-uni", "Add the university you went to."]
+      : !hasContent ? [stageField(0), "Write something in at least one stage, the courses or the tips."]
+      : !document.getElementById("s-consent").checked ? ["s-consent", "Tick the box to confirm you wrote this and it may be published."]
+      : null;
+    if (problem) {
+      status.textContent = problem[1];
+      const el = document.getElementById(problem[0]);
+      el.closest("details")?.setAttribute("open", "");
+      el.focus();
+    }
+    return !problem;
+  };
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!check()) return;
+    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes guide: " + val("s-uni"))}&body=${encodeURIComponent(text())}`;
+    status.textContent = "Your email app should open now. If nothing happens, use Copy text.";
+  });
+  document.getElementById("copy").addEventListener("click", () => {
+    if (!check()) return;
+    const done = () => { status.textContent = `Copied. Paste it into an email to ${SHARE_EMAIL}.`; };
+    const fallback = () => {
+      const t = document.createElement("textarea");
+      t.value = text(); document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); done(); } catch { status.textContent = "Copying didn't work. Select the text in the boxes and copy it by hand."; }
+      t.remove();
+    };
+    if (navigator.clipboard) navigator.clipboard.writeText(text()).then(done, fallback);
+    else fallback();
+  });
+  document.getElementById("clear").addEventListener("click", () => {
+    if (!confirm("Clear your draft? This can't be undone.")) return;
+    try { localStorage.removeItem(DRAFT_KEY); } catch {}
+    renderShare(targetId, stageSlug);
+  });
 }
 const val = (id) => document.getElementById(id).value.trim();
 
