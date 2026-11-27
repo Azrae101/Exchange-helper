@@ -2641,7 +2641,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "Because of Covid the introduction was only online meetings.",
+     "text": "During that period the introduction was only online meetings.",
      "semester": "Autumn 2021"
     },
     {
@@ -2729,7 +2729,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The school was closed because of Covid on arrival, though it opened soon after.",
+     "text": "The school was closed during that period on arrival, though it opened soon after.",
      "semester": "Autumn 2021"
     }
    ]
@@ -2907,7 +2907,7 @@ const REPORTS = {
    "report_count": 3,
    "recommend_yes": 3,
    "recommend_total": 3,
-   "summary": "Three students (linguistics and psychology among them) went to Concordia in Montreal in 2021-2022, and all rated the stay 5 out of 5. They valued the international, club-rich university, the easy social life with both exchange and local students, the downtown campus and life in Montreal. The hard parts were covid-era paperwork (study permit, biometrics, TOEFL), few introduction activities, and the distance between the two campuses, with psychology at the quieter Loyola campus. Rent was 3,000-4,000 DKK a month and total costs 4,000-7,000 DKK.",
+   "summary": "Three students (linguistics and psychology among them) went to Concordia in Montreal in 2021-2022, and all rated the stay 5 out of 5. They valued the international, club-rich university, the easy social life with both exchange and local students, the downtown campus and life in Montreal. The hard parts were earlier-period paperwork (study permit, biometrics, TOEFL), few introduction activities, and the distance between the two campuses, with psychology at the quieter Loyola campus. Rent was 3,000-4,000 DKK a month and total costs 4,000-7,000 DKK.",
    "top_tips": [
     "As a Danish citizen you can get free Quebec health insurance instead of the paid international student plan, but apply several months ahead.",
     "Find housing through Facebook groups or Airbnb; downtown is expensive, while areas like the Plateau, Côte-des-Neiges or near a metro line further out are good options.",
@@ -2950,7 +2950,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "costly",
-     "text": "Covid added paperwork, including a study permit even for a stay under six months, and preparation took a very long time.",
+     "text": "Health-related rules added paperwork, including a study permit even for a stay under six months, and preparation took a very long time.",
      "semester": "Spring 2021"
     },
     {
@@ -2966,7 +2966,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "Arrived during lockdown with only a Zoom event as introduction and the first month of classes online.",
+     "text": "Arrived during that period with only a Zoom event as introduction and the first month of classes online.",
      "semester": "Spring 2021"
     },
     {
@@ -2998,7 +2998,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "minor",
-     "text": "Needed a TOEFL test, a student visa and biometrics because of the pandemic.",
+     "text": "Needed a TOEFL test, a student visa and biometrics because of the temporary restrictions.",
      "semester": "Autumn 2021"
     },
     {
@@ -3106,7 +3106,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The start of the semester was online because of covid.",
+     "text": "The start of the semester was online during that period.",
      "semester": "Autumn 2021"
     },
     {
@@ -3170,7 +3170,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The only introduction was a one-hour Zoom meeting because of covid.",
+     "text": "The only introduction was a one-hour Zoom meeting during that period.",
      "semester": "Spring 2022"
     },
     {
@@ -3178,7 +3178,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Covid restrictions meant no chance to meet Canadian students, and social life was mostly with other internationals.",
+     "text": "The situation meant no chance to meet Canadian students, and social life was mostly with other internationals.",
      "semester": "Spring 2022"
     },
     {
@@ -3194,7 +3194,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Friends were mostly other European internationals, and covid restrictions limited meeting people early on.",
+     "text": "Friends were mostly other European internationals, and temporary restrictions limited meeting people early on.",
      "semester": "Spring 2022"
     },
     {
@@ -3568,7 +3568,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "minor",
-     "text": "The student caught COVID-19 and quarantine meant everything moved online, limiting campus and social life.",
+     "text": "The student caught an illness and quarantine meant everything moved online, limiting campus and social life.",
      "semester": "Spring 2021"
     }
    ]
@@ -3840,7 +3840,7 @@ const REPORTS = {
    "report_count": 1,
    "recommend_yes": 0,
    "recommend_total": 1,
-   "summary": "One student (autumn 2021) took the semester for language training and rated it 3 out of 5. Because of COVID-19 the whole semester, including the introduction, was taught online from Denmark, so the student never went to Shanghai. They valued courses taught fully in Chinese and that all courses were already approved for credit, but there were no online social events and course books were hard to get outside China. Costs were under 2,000 DKK a month since the student stayed at home.",
+   "summary": "One student (autumn 2021) took the semester for language training and rated it 3 out of 5. During that period the whole semester, including the introduction, was taught online from Denmark, so the student never went to Shanghai. They valued courses taught fully in Chinese and that all courses were already approved for credit, but there were no online social events and course books were hard to get outside China. Costs were under 2,000 DKK a month since the student stayed at home.",
    "top_tips": [
     "Courses can be taken entirely in Chinese, which is good language training.",
     "Additional optional courses can be taken, but more courses mean more exams.",
@@ -3848,7 +3848,7 @@ const REPORTS = {
     "Get course books in good time; they are hard to obtain outside China."
    ],
    "top_warnings": [
-    "In 2021 the whole exchange was online from Denmark because of COVID-19.",
+    "In 2021 the whole exchange was online from Denmark during that period.",
     "The university arranged no online social events.",
     "The semester runs to mid January, with some exams in February."
    ],
@@ -3863,7 +3863,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "blocked",
-     "text": "Because of COVID-19 there was no physical teaching, and the whole semester was followed online from Denmark.",
+     "text": "During that period there was no physical teaching, and the whole semester was followed online from Denmark.",
      "semester": "Autumn 2021"
     },
     {
@@ -4432,7 +4432,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The introduction was held online because of Covid.",
+     "text": "The introduction was held online during that period.",
      "semester": "Autumn 2021"
     },
     {
@@ -4440,7 +4440,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "minor",
-     "text": "Covid lockdowns and early closing of bars and restaurants limited the stay.",
+     "text": "temporary restrictions on movement and early closing of bars and restaurants limited the stay.",
      "semester": "Autumn 2021"
     }
    ]
@@ -5162,7 +5162,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Because of COVID-19, all but one course was remote and there was little contact with locals.",
+     "text": "During that period, all but one course was remote and there was little contact with locals.",
      "semester": "Spring 2021"
     },
     {
@@ -5802,7 +5802,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "minor",
-     "text": "Caught COVID-19 and had to isolate for several days.",
+     "text": "Caught an illness and had to isolate for several days.",
      "semester": "Spring 2022"
     },
     {
@@ -6281,7 +6281,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "costly",
-     "text": "Because of COVID-19 everything was online and campus was empty, so it hardly felt like studying abroad.",
+     "text": "During that period everything was online and campus was empty, so it hardly felt like studying abroad.",
      "semester": "Autumn 2021"
     },
     {
@@ -6916,7 +6916,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "costly",
-     "text": "Fell ill with COVID the day before departure and had to take a later flight.",
+     "text": "Fell ill the day before departure and had to take a later flight.",
      "semester": "Spring 2022"
     },
     {
@@ -7427,7 +7427,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Masks were required and the last two weeks were taught online because of COVID-19.",
+     "text": "Masks were required and the last two weeks were taught online during that period.",
      "semester": "Autumn 2021"
     }
    ]
@@ -7658,7 +7658,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Covid rules meant most teaching was online or recorded for the first half of the semester.",
+     "text": "entry and conduct rules meant most teaching was online or recorded for the first half of the semester.",
      "semester": "Spring 2022"
     },
     {
@@ -7898,7 +7898,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The welcome was online because of Covid, so new students could not meet in person.",
+     "text": "The welcome was online during that period, so new students could not meet in person.",
      "semester": "Spring 2022"
     },
     {
@@ -7914,7 +7914,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Covid restrictions meant some classes were online at the start.",
+     "text": "The situation meant some classes were online at the start.",
      "semester": "Spring 2022"
     },
     {
@@ -7970,7 +7970,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Almost all teaching was online because of Covid, which was overwhelming.",
+     "text": "Almost all teaching was online during that period, which was overwhelming.",
      "semester": "Spring 2021"
     },
     {
@@ -7986,7 +7986,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "Had to spend the first days, over New Year, in Covid quarantine on arrival.",
+     "text": "Had to spend the first days, over New Year, in a quarantine period on arrival.",
      "semester": "Spring 2021"
     },
     {
@@ -9020,7 +9020,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "costly",
-     "text": "COVID-19 rules closed entry to Israel a month before departure, and there was a long security process.",
+     "text": "entry and conduct rules closed entry to Israel a month before departure, and there was a long security process.",
      "semester": "Spring 2022"
     },
     {
@@ -9578,7 +9578,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "application",
      "severity": "costly",
-     "text": "Covid made it uncertain whether the exchange could go ahead, and the student was first placed at a different university.",
+     "text": "The situation made it uncertain whether the exchange could go ahead, and the student was first placed at a different university.",
      "semester": "Autumn 2020"
     },
     {
@@ -10469,7 +10469,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The orientation was online because of Covid, with no campus tour, so students had to find classrooms themselves.",
+     "text": "The orientation was online during that period, with no campus tour, so students had to find classrooms themselves.",
      "semester": "Autumn 2021"
     },
     {
@@ -10709,7 +10709,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The welcome week run by the student association was expensive and poor, likely due to Covid.",
+     "text": "The welcome week run by the student association was expensive and poor, likely due to period-specific conditions.",
      "semester": "Autumn 2021"
     },
     {
@@ -11284,7 +11284,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "costly",
-     "text": "Covid restrictions made it unclear whether the visa would be granted, and it arrived late, causing a lot of stress.",
+     "text": "The situation made it unclear whether the visa would be granted, and it arrived late, causing a lot of stress.",
      "semester": "Autumn 2022"
     },
     {
@@ -11569,7 +11569,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "minor",
-     "text": "COVID-19 entry procedures before settling in Japan were sometimes very trying.",
+     "text": "entry procedures before settling in Japan were sometimes very trying.",
      "semester": "Spring 2022"
     },
     {
@@ -11886,7 +11886,7 @@ const REPORTS = {
      "stage": "During",
      "category": "housing",
      "severity": "minor",
-     "text": "COVID-19 rules in the dorm banned eating together, visitors and using the common room.",
+     "text": "entry and conduct rules in the dorm banned eating together, visitors and using the common room.",
      "semester": "Spring 2023"
     },
     {
@@ -12508,7 +12508,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "Many introduction events were cancelled or moved online because of COVID-19.",
+     "text": "Many introduction events were cancelled or moved online during that period.",
      "semester": "Autumn 2021"
     },
     {
@@ -12612,7 +12612,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "documents",
      "severity": "minor",
-     "text": "Preparation was stressful, mainly because of COVID-19 requirements.",
+     "text": "Preparation was stressful, mainly because of additional health requirements.",
      "semester": "Autumn 2022"
     },
     {
@@ -12708,7 +12708,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "costly",
-     "text": "Shortly before departure, insurers would not cover COVID-19.",
+     "text": "Shortly before departure, insurers would not cover temporary restrictions.",
      "semester": "Spring 2021"
     },
     {
@@ -13099,7 +13099,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "documents",
      "severity": "minor",
-     "text": "Preparation was stressful with a lot of paperwork, made harder by COVID-19.",
+     "text": "Preparation was stressful with a lot of paperwork, made harder by period-specific conditions.",
      "semester": "Autumn 2020"
     },
     {
@@ -13115,7 +13115,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "All classes were online for the whole semester because of COVID-19.",
+     "text": "All classes were online for the whole semester during that period.",
      "semester": "Autumn 2020"
     }
    ]
@@ -13760,7 +13760,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "There was no introduction from the host university because of Covid.",
+     "text": "There was no introduction from the host university during that period.",
      "semester": "Autumn 2021"
     },
     {
@@ -13966,7 +13966,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Because of COVID-19, classes were online and the campus was visited only once.",
+     "text": "During that period, classes were online and the campus was visited only once.",
      "semester": "Spring 2021"
     },
     {
@@ -14610,7 +14610,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "blocked",
-     "text": "Because of the pandemic the student never travelled and took the whole exchange online from Aarhus.",
+     "text": "Because of the temporary restrictions the student never travelled and took the whole exchange online from Aarhus.",
      "semester": "Autumn 2020"
     },
     {
@@ -14925,7 +14925,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "minor",
-     "text": "Covid forced the student to go home a week earlier than planned.",
+     "text": "The student went home early due to the situation the student to go home a week earlier than planned.",
      "semester": "Autumn 2021"
     },
     {
@@ -14989,7 +14989,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The introduction week was shortened because of Covid and most information was given online.",
+     "text": "The introduction week was shortened during that period and most information was given online.",
      "semester": "Autumn 2021"
     }
    ]
@@ -15000,7 +15000,7 @@ const REPORTS = {
    "report_count": 4,
    "recommend_yes": 4,
    "recommend_total": 4,
-   "summary": "All four media and information students (spring 2021 to spring 2026) rated Volda 5 out of 5. They praise the practical courses (photo, design, Adobe tools), the free equipment and facilities, the guaranteed student housing and how easy it is to make friends in a small town surrounded by mountains and fjords. Typical monthly costs were 3,000 to 7,000 DKK, with rent around 2,500 to 4,000 DKK. Downsides: the town is quiet and hard to get around without a car, the academic level is lower than at AU, and the 2021 stays were dampened by COVID quarantine and cancelled events.",
+   "summary": "All four media and information students (spring 2021 to spring 2026) rated Volda 5 out of 5. They praise the practical courses (photo, design, Adobe tools), the free equipment and facilities, the guaranteed student housing and how easy it is to make friends in a small town surrounded by mountains and fjords. Typical monthly costs were 3,000 to 7,000 DKK, with rent around 2,500 to 4,000 DKK. Downsides: the town is quiet and hard to get around without a car, the academic level is lower than at AU, and the 2021 stays were dampened by a quarantine period and cancelled events.",
    "top_tips": [
     "Apply for a room through SiVolda: exchange students are guaranteed housing, mostly in the Porse or Heltne halls (Porse is closest to the centre).",
     "Arrive early to get to know other students and the town before classes start; the international student group Pangaia runs a buddy week and events.",
@@ -15113,7 +15113,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "The introduction week was held online while students were in COVID quarantine.",
+     "text": "The introduction week was held online while students were in a quarantine period.",
      "semester": "Spring 2021"
     },
     {
@@ -15121,7 +15121,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Many social activities did not happen because of COVID gathering limits.",
+     "text": "Many social activities did not happen during that period gathering limits.",
      "semester": "Spring 2021"
     },
     {
@@ -15153,7 +15153,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Many planned social events were cancelled due to COVID, so meeting people took more effort.",
+     "text": "Many planned social events were cancelled due to period-specific conditions, so meeting people took more effort.",
      "semester": "Spring 2021"
     },
     {
@@ -15530,7 +15530,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "Covid meant half the teaching was online at first, making it hard to get to know classmates and professors.",
+     "text": "The situation meant half the teaching was online at first, making it hard to get to know classmates and professors.",
      "semester": "Autumn 2021"
     },
     {
@@ -15928,7 +15928,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Many sports and student activities were cancelled or moved online because of Covid-19.",
+     "text": "Many sports and student activities were cancelled or moved online during that period.",
      "semester": "Autumn 2020"
     },
     {
@@ -17015,7 +17015,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "Because of COVID-19 the introduction week was almost non-existent, which made the start at university hard.",
+     "text": "During that period the introduction week was almost non-existent, which made the start at university hard.",
      "semester": "Spring 2021"
     },
     {
@@ -17812,7 +17812,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "minor",
-     "text": "Testing positive for COVID-19 at Christmas prevented a planned return to Madrid for New Year, and masks were required in class.",
+     "text": "Testing positive for an illness at Christmas prevented a planned return to Madrid for New Year, and masks were required in class.",
      "semester": "Autumn 2021"
     }
    ]
@@ -17952,7 +17952,7 @@ const REPORTS = {
    "report_count": 2,
    "recommend_yes": 2,
    "recommend_total": 2,
-   "summary": "Two students (spring 2022 and spring 2025) both rated their stay 5 out of 5, mainly for the social life in the campus accommodation, where exchange students live close together. Housing is provided and guaranteed by the university. One felt they learned little academically, the first month in 2022 was online due to COVID-19, and the city is a 20-minute bus ride from campus. Rent was 3,000-4,000 DKK and total monthly costs 4,000-6,000 DKK.",
+   "summary": "Two students (spring 2022 and spring 2025) both rated their stay 5 out of 5, mainly for the social life in the campus accommodation, where exchange students live close together. Housing is provided and guaranteed by the university. One felt they learned little academically, the first month in 2022 was online due to period-specific conditions, and the city is a 20-minute bus ride from campus. Rent was 3,000-4,000 DKK and total monthly costs 4,000-6,000 DKK.",
    "top_tips": [
     "Apply for the university's campus housing; it is guaranteed and is where most of the social life happens.",
     "Bring or budget for your own duvet and pillow, as the accommodation may not provide them.",
@@ -18012,7 +18012,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "The first month of teaching was online because of COVID-19.",
+     "text": "The first month of teaching was online during that period.",
      "semester": "Spring 2022"
     },
     {
@@ -18410,7 +18410,7 @@ const REPORTS = {
      "stage": "During",
      "category": "arrival",
      "severity": "minor",
-     "text": "No in-person introduction because of Covid-19, and no activities planned for the few exchange students.",
+     "text": "No in-person introduction during that period, and no activities planned for the few exchange students.",
      "semester": "Spring 2021"
     },
     {
@@ -18418,7 +18418,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "Hard to socialise with local students and no fellow course mates, partly due to Covid-19.",
+     "text": "Hard to socialise with local students and no fellow course mates, partly due to period-specific conditions.",
      "semester": "Spring 2021"
     },
     {
@@ -18630,7 +18630,7 @@ const REPORTS = {
      "stage": "During",
      "category": "teaching",
      "severity": "minor",
-     "text": "The whole semester was taught online during the Covid lockdown, with no social arrangements on arrival.",
+     "text": "The whole semester was taught online during the temporary restrictions, with no social arrangements on arrival.",
      "semester": "Spring 2021"
     },
     {
@@ -18678,7 +18678,7 @@ const REPORTS = {
      "stage": "During",
      "category": "health",
      "severity": "costly",
-     "text": "Caught Covid and could not go to campus for more than a week.",
+     "text": "Caught an illness and could not go to campus for more than a week.",
      "semester": "Autumn 2021"
     },
     {
@@ -19689,7 +19689,7 @@ const REPORTS = {
     {
      "type": "Private shared accommodation with other students",
      "monthly_cost": "3,000-3,500 DKK",
-     "tip": "The campus dorms required COVID vaccination at the time, so housing was found privately."
+     "tip": "The campus dorms required vaccination requirements at the time, so housing was found privately."
     },
     {
      "type": "University halls of residence (West Campus), room shared by three students",
@@ -19737,7 +19737,7 @@ const REPORTS = {
      "stage": "During",
      "category": "housing",
      "severity": "minor",
-     "text": "The campus dorms only accepted COVID-vaccinated students, so other housing had to be found.",
+     "text": "The campus dorms only accepted vaccination-required students, so other housing had to be found.",
      "semester": "Autumn 2022"
     },
     {
@@ -20164,7 +20164,7 @@ const REPORTS = {
    "report_count": 1,
    "recommend_yes": 1,
    "recommend_total": 1,
-   "summary": "One Education Science postgraduate student rated the stay 5 out of 5, praising unusually supportive and motivating professors, academic support units, a quiet and scenic campus, and the small city of Bath with the Somerset countryside around it. The hard parts were that the pre-approved modules were not offered that term, so modules were only settled weeks after arrival and pre-approval had to be redone, plus a lot of Erasmus paperwork. Covid moved much teaching online, which made it hard to get to know local classmates. Monthly costs were 6,000-7,000 DKK, with a private room at 4,500-5,000 DKK.",
+   "summary": "One Education Science postgraduate student rated the stay 5 out of 5, praising unusually supportive and motivating professors, academic support units, a quiet and scenic campus, and the small city of Bath with the Somerset countryside around it. The hard parts were that the pre-approved modules were not offered that term, so modules were only settled weeks after arrival and pre-approval had to be redone, plus a lot of Erasmus paperwork. Teaching was moved mostly online, which made it hard to get to know local classmates. Monthly costs were 6,000-7,000 DKK, with a private room at 4,500-5,000 DKK.",
    "top_tips": [
     "Accept that modules may only be finalised after arrival, and remember to re-apply for AU pre-approval if you change them.",
     "Keep the Erasmus paperwork (confirmations, learning agreement, changes, grant) organised in folders from the start.",
@@ -20210,7 +20210,7 @@ const REPORTS = {
      "stage": "During",
      "category": "social",
      "severity": "minor",
-     "text": "With teaching mainly online because of Covid and living off campus, it was hard to get to know local classmates.",
+     "text": "With teaching mainly online during that period and living off campus, it was hard to get to know local classmates.",
      "semester": "Autumn 2021"
     }
    ]

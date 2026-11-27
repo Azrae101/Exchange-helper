@@ -210,7 +210,7 @@
    "stage": "Before",
    "category": "documents",
    "severity": "minor",
-   "paraphrase": "Preparation was stressful with a lot of paperwork, made harder by COVID-19."
+   "paraphrase": "Preparation was stressful with a lot of paperwork, made harder by period-specific conditions."
   },
   {
    "report_file": "Korea (Republic) - Seoul National University - all subjects (74758).pdf",
@@ -226,7 +226,7 @@
    "stage": "During",
    "category": "teaching",
    "severity": "minor",
-   "paraphrase": "All classes were online for the whole semester because of COVID-19."
+   "paraphrase": "All classes were online for the whole semester during that period."
   }
  ]
 }

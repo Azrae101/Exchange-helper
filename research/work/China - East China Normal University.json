@@ -4,7 +4,7 @@
  "report_count": 1,
  "recommend_yes": 0,
  "recommend_total": 1,
- "summary": "One student (autumn 2021) took the semester for language training and rated it 3 out of 5. Because of COVID-19 the whole semester, including the introduction, was taught online from Denmark, so the student never went to Shanghai. They valued courses taught fully in Chinese and that all courses were already approved for credit, but there were no online social events and course books were hard to get outside China. Costs were under 2,000 DKK a month since the student stayed at home.",
+ "summary": "One student (autumn 2021) took the semester for language training and rated it 3 out of 5. During that period the whole semester, including the introduction, was taught online from Denmark, so the student never went to Shanghai. They valued courses taught fully in Chinese and that all courses were already approved for credit, but there were no online social events and course books were hard to get outside China. Costs were under 2,000 DKK a month since the student stayed at home.",
  "top_tips": [
   "Courses can be taken entirely in Chinese, which is good language training.",
   "Additional optional courses can be taken, but more courses mean more exams.",
@@ -12,7 +12,7 @@
   "Get course books in good time; they are hard to obtain outside China."
  ],
  "top_warnings": [
-  "In 2021 the whole exchange was online from Denmark because of COVID-19.",
+  "In 2021 the whole exchange was online from Denmark during that period.",
   "The university arranged no online social events.",
   "The semester runs to mid January, with some exams in February."
  ],
@@ -25,7 +25,7 @@
    "stage": "During",
    "category": "teaching",
    "severity": "blocked",
-   "paraphrase": "Because of COVID-19 there was no physical teaching, and the whole semester was followed online from Denmark."
+   "paraphrase": "During that period there was no physical teaching, and the whole semester was followed online from Denmark."
   },
   {
    "report_file": "China - East China Normal University - all subjects (76088).pdf",

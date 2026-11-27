@@ -3,38 +3,510 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exchange Helper</title>
-  <meta name="description" content="Guides, course matching and travel report summaries for students planning an exchange.">
+  <title>Swapnotes – what goes wrong on exchange, and how to avoid it</title>
+  <meta name="description" content="We read 453 travel reports from Aarhus University students. 4 in 10 hit a problem that cost them money, time or courses. Most of it was knowable in advance.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1d3557;
+      --paper: #f3f6f9;
+      --surface: #ffffff;
+      --muted: #5b6b7f;
+      --line: #d4dde8;
+      --dot: #c9d4e0;
+      --costly: #c27c0e;
+      --blocked: #a4161a;
+      --before: #2a7f6f;
+      --during: #1d3557;
+      --after: #b26b00;
+      --focus: #f4d35e;
+      --g-info: #2a7f6f;
+      --g-courses: #c27c0e;
+      --g-contact: #6c86a8;
+      --g-social: #b8c4d2;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e4ecf5;
+        --paper: #121a24;
+        --surface: #1b2633;
+        --muted: #9fb0c3;
+        --line: #2e3d4f;
+        --dot: #2f3f52;
+        --costly: #e3a23b;
+        --blocked: #ff6b6b;
+        --before: #5cc3ad;
+        --during: #9db8dc;
+        --after: #f0a940;
+        --focus: #8a7420;
+        --g-info: #5cc3ad;
+        --g-courses: #e3a23b;
+        --g-contact: #8fa7c7;
+        --g-social: #4a5a6d;
+        color-scheme: dark;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1.0625rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif;
+    }
+    h1, h2, h3, .brand, .big {
+      font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.08;
+      margin: 0;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
+    p { margin: 0; }
+
+    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem); }
+
+    /* Top bar */
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+    .brand { font-size: 1.45rem; font-weight: 700; text-decoration: none; }
+    .top nav { display: flex; gap: 1.4rem; flex-wrap: wrap; }
+    .top nav a { text-decoration: none; }
+    .top nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+
+    /* Hero: one dot per report */
+    .hero { padding-top: clamp(2rem, 6vw, 4.5rem); padding-bottom: clamp(3rem, 7vw, 5rem); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+    .hero h1 { font-size: clamp(2.3rem, 5.6vw, 4.4rem); font-weight: 800; letter-spacing: -0.02em; max-width: 17ch; }
+    .hero .lede { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); max-width: 46rem; }
+    .waffle {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(0.8rem, 1fr));
+      gap: 0.32rem;
+      max-width: 60rem;
+    }
+    .waffle span { aspect-ratio: 1; border-radius: 50%; background: var(--dot); transition: background-color .25s ease; }
+    .waffle span.costly { background: var(--costly); }
+    .waffle span.blocked { background: var(--blocked); }
+    .legend { display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; color: var(--muted); font-size: .95rem; }
+    .legend i { display: inline-block; width: .75rem; height: .75rem; border-radius: 50%; margin-right: .45rem; vertical-align: -1px; }
+    .source { color: var(--muted); font-size: .95rem; }
+
+    section { padding-top: clamp(3rem, 7vw, 5.5rem); padding-bottom: clamp(3rem, 7vw, 5.5rem); border-top: 1px solid var(--line); }
+    section h2 { font-size: clamp(1.8rem, 3.6vw, 2.75rem); font-weight: 700; letter-spacing: -0.01em; max-width: 22ch; }
+    section .intro { margin-top: 1rem; color: var(--muted); max-width: 44rem; font-size: 1.1rem; }
+
+    /* Journey line */
+    .journey { margin-top: 3rem; display: grid; gap: 2.75rem; }
+    .stage { display: grid; grid-template-columns: 10rem 1fr; gap: 1.5rem; align-items: start; }
+    .stage h3 { font-size: 1.15rem; font-weight: 700; padding-top: .55rem; }
+    .stage h3 small { display: block; font-family: "Atkinson Hyperlegible", sans-serif; font-weight: 400; font-size: .9rem; color: var(--muted); margin-top: .2rem; }
+    .track { position: relative; display: flex; justify-content: space-between; gap: .25rem; }
+    .track::before {
+      content: ""; position: absolute; left: .5rem; right: .5rem; top: 1.45rem; height: 6px; border-radius: 3px;
+      background: var(--line-color);
+    }
+    .station {
+      position: relative; flex: 1 1 0; min-width: 0;
+      display: flex; flex-direction: column; align-items: center; gap: .45rem;
+      background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; text-align: center;
+    }
+    .stop {
+      width: var(--size); height: var(--size); margin-top: calc(1.45rem + 3px - var(--size) / 2);
+      border-radius: 50%; background: var(--surface); border: 4px solid var(--line-color);
+      transition: transform .15s ease;
+    }
+    .station:hover .stop, .station[aria-expanded="true"] .stop { transform: scale(1.12); }
+    .station[aria-expanded="true"] .stop { background: var(--line-color); }
+    .station .name { font-size: .86rem; line-height: 1.25; max-width: 7.5rem; }
+    .station .pct { font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; font-size: 1rem; line-height: 1; }
+    .journey-key { margin-top: .75rem; color: var(--muted); font-size: .95rem; }
+    .journey-key .warn { color: var(--blocked); }
+    .station .warn { color: var(--blocked); }
+    .detail {
+      grid-column: 2; margin-top: -1rem; padding: 1.1rem 1.25rem; background: var(--surface);
+      border-left: 4px solid var(--line-color); border-radius: 0 6px 6px 0; max-width: 46rem;
+    }
+    .detail[hidden] { display: none; }
+    .detail h4 { margin: 0 0 .35rem; font-size: 1.05rem; }
+    .detail .numbers { color: var(--muted); font-size: .95rem; }
+    .detail blockquote { margin: .8rem 0 0; font-style: italic; }
+    .detail blockquote footer { font-style: normal; color: var(--muted); font-size: .9rem; margin-top: .3rem; }
+
+    /* Groups: what we can and can't do */
+    .split { margin-top: 2.5rem; max-width: 60rem; }
+    .bar { display: flex; height: 2.6rem; border-radius: 6px; overflow: hidden; }
+    .bar div { height: 100%; }
+    .bar-labels { display: flex; margin-top: .5rem; font-size: .9rem; color: var(--muted); }
+    .bar-labels span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding-right: .5rem; }
+    .groups { margin-top: 3rem; display: grid; gap: 0; }
+    .group { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem; padding: 2rem 0 2rem 1.4rem; border-top: 1px solid var(--line); position: relative; }
+    .group::before { content: ""; position: absolute; left: 0; top: 2.1rem; bottom: 2.1rem; width: 5px; border-radius: 3px; background: var(--g); }
+    .group h3 { font-size: 1.45rem; font-weight: 700; }
+    .group .share { margin-top: .6rem; }
+    .group .share strong { font-family: "Bricolage Grotesque", sans-serif; font-size: 1.6rem; }
+    .group .what { margin-top: .6rem; color: var(--muted); }
+    .group .verdict { margin-top: .9rem; font-weight: 700; }
+    .features { list-style: none; margin: 0; padding: 0; display: grid; gap: .85rem; align-content: start; }
+    .features li { display: grid; grid-template-columns: 4rem 1fr; gap: .75rem; align-items: baseline; }
+    .tag { font-size: .8rem; font-weight: 700; padding: .1rem .5rem; border-radius: 4px; border: 1.5px solid currentColor; text-align: center; }
+    .tag.live { color: var(--before); }
+    .tag.next { color: var(--muted); }
+    .tag.ai { color: var(--costly); }
+    .features a { text-underline-offset: 3px; }
+
+    /* How the wiki stays filled */
+    .process { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; counter-reset: step; position: relative; }
+    .process::before { content: ""; position: absolute; top: 1.15rem; left: 1.2rem; right: 1.2rem; height: 3px; background: var(--line); }
+    .process li { position: relative; counter-increment: step; }
+    .process li::before {
+      content: counter(step); display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+      background: var(--paper); border: 3px solid var(--before); color: var(--ink);
+      font-family: "Bricolage Grotesque", sans-serif; font-weight: 700; position: relative; margin-bottom: 1rem;
+    }
+    .process h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+    .process p { color: var(--muted); font-size: .98rem; }
+
+    /* Call to action */
+    .cta h2 { max-width: 18ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+    .button {
+      display: inline-block; padding: .85rem 1.4rem; border-radius: 6px; text-decoration: none; font-weight: 700;
+      border: 2px solid var(--ink);
+    }
+    .button.primary { background: var(--ink); color: var(--paper); }
+    .button:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    footer.method { border-top: 1px solid var(--line); padding-top: 2rem; padding-bottom: 3rem; color: var(--muted); font-size: .92rem; }
+    footer.method p + p { margin-top: .6rem; }
+    footer.method p { max-width: 50rem; }
+
+    .error { padding: 2rem 0; color: var(--blocked); }
+
+    /* Below desktop width the journey becomes a vertical line */
+    @media (max-width: 62rem) {
+      .stage { grid-template-columns: 1fr; gap: 1rem; }
+      .track { flex-direction: column; gap: .9rem; padding-left: .3rem; max-width: 34rem; }
+      .track::before { left: calc(.3rem + 1.1rem - 3px); right: auto; top: .5rem; bottom: .5rem; width: 6px; height: auto; }
+      .station { flex-direction: row; align-items: center; gap: .9rem; text-align: left; }
+      .stop { margin-top: 0; margin-left: calc(1.1rem - var(--size) / 2); flex: none; }
+      .station .name { max-width: none; flex: 1; font-size: .98rem; }
+      .station .pct { order: 3; min-width: 3.2rem; text-align: right; }
+      .detail { grid-column: 1; margin-top: 0; }
+    }
+
+    /* Phones */
+    @media (max-width: 46rem) {
+      .group { grid-template-columns: 1fr; gap: 1.25rem; }
+      .process { grid-template-columns: 1fr; }
+      .process::before { top: 1.2rem; bottom: 1.2rem; left: 1.2rem; right: auto; width: 3px; height: auto; }
+      .process li { padding-left: 3.5rem; }
+      .process li::before { position: absolute; left: 0; top: 0; }
+      .bar-labels { display: none; }
+      .waffle { grid-template-columns: repeat(auto-fill, minmax(0.5rem, 1fr)); gap: 0.2rem; }
+    }
+  </style>
 </head>
 <body>
-  <header class="top">
-    <a class="logo" href="#exchanges">Exchange Helper</a>
-    <nav>
-      <a href="#exchanges">Exchanges</a>
-      <a href="#camps">Camps</a>
-      <a href="#plan">Plan my exchange</a>
-      <a href="#finder">Find opportunities</a>
-      <a href="#matcher">Course matcher</a>
-      <a href="#share">Share your exchange</a>
+  <header class="wrap top">
+    <a class="brand" href="landing.html">Swapnotes</a>
+    <nav aria-label="Main">
+      <a data-link="guides" href="#">Destination guides</a>
+      <a data-link="reports" href="#">Travel reports</a>
+      <a data-link="finder" href="#">Find opportunities</a>
+      <a data-link="share" href="#">Write a guide</a>
     </nav>
   </header>
 
-  <main id="app"></main>
+  <main id="main">
+    <div class="wrap hero">
+      <h1 id="headline">Many exchange students hit a problem that cost them money, time or courses.</h1>
+      <div class="waffle" id="waffle" role="img"></div>
+      <div class="legend" aria-hidden="true">
+        <span><i style="background:var(--blocked)"></i>Blocked their plan</span>
+        <span><i style="background:var(--costly)"></i>Cost them money or time</span>
+        <span><i style="background:var(--dot)"></i>Only minor problems</span>
+      </div>
+      <p class="lede" id="lede">Every dot is one travel report written by an Aarhus University student after their exchange.</p>
+    </div>
 
-  <footer>
-    <p>Prototype for Business Development Lab. Guides are written by students, not universities. Always check with your international office.</p>
-    <p><a href="#about">How this wiki is maintained</a> · <a href="#coming-soon">Coming soon</a> · <a id="feedback-link" href="#">Tell us what's missing</a></p>
+    <section aria-labelledby="journey-title">
+      <div class="wrap">
+        <h2 id="journey-title">Where it goes wrong</h2>
+        <p class="intro" id="journey-intro">Each stop is a problem students wrote about. The bigger the stop, the more reports mention it. Select a stop to read an example.</p>
+        <p class="journey-key">The percentage is the share of reports that mention the problem. <span class="warn" aria-hidden="true">●</span> means it blocked at least one student's plan completely.</p>
+        <div class="journey" id="journey"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="solve-title">
+      <div class="wrap">
+        <h2 id="solve-title">Most of it was knowable in advance</h2>
+        <p class="intro" id="solve-intro">We sorted every serious problem by what it would take to prevent it. Here is what Swapnotes does about each kind, and where a website can't help.</p>
+        <div class="split">
+          <div class="bar" id="bar" role="img"></div>
+          <div class="bar-labels" id="bar-labels" aria-hidden="true"></div>
+        </div>
+        <p class="journey-key">Live works today. AI is the agent we're building now. Next is planned.</p>
+        <div class="groups" id="groups"></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="ai-title">
+      <div class="wrap">
+        <h2 id="ai-title">AI drafts, students verify</h2>
+        <p class="intro">Nobody reads hundreds of travel reports, and nobody wants to write on an empty wiki. So an AI agent does the reading, and students who went do the checking.</p>
+        <ol class="process">
+          <li>
+            <h3>The AI reads every report</h3>
+            <p id="ai-step-1">It goes through the travel reports and codes every course, cost, deadline and problem it finds.</p>
+          </li>
+          <li>
+            <h3>It drafts a page per destination</h3>
+            <p>Each draft covers the same things students struggled with, and says which reports it came from.</p>
+          </li>
+          <li>
+            <h3>A student who went checks it</h3>
+            <p>They correct it, add what the reports missed, and the page is marked as checked by a student.</p>
+          </li>
+          <li>
+            <h3>Conflicts get flagged</h3>
+            <p>When reports from different years disagree, the page asks for a check instead of guessing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title">Planning an exchange? Start with what others learned the hard way.</h2>
+        <div class="actions">
+          <a class="button primary" data-link="guides" href="#">Browse destination guides</a>
+          <a class="button" data-link="reports" href="#">Search travel reports</a>
+        </div>
+        <p class="intro">Been on exchange? <a data-link="share" href="#">Check a page or write about your own exchange</a>. Twenty minutes of your time can save the next student weeks.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap method" id="method">
+    <p><strong>How we got these numbers.</strong> <span id="method-text">An AI read the travel reports in Aarhus University's MoveON database and coded every problem by stage, kind and severity.</span></p>
+    <p>The reports are written by students who completed their exchange, so students who gave up during the paperwork are missing. Most reports are written before credits are recognised, so problems after coming home are probably undercounted. The coding was done by AI, so treat the exact percentages as estimates.</p>
   </footer>
 
-  <script src="data/guides.js"></script>
-  <script src="data/reports.js"></script>
-  <script src="data/opportunities.js"></script>
-  <script src="data/flags.js"></script>
-  <script src="data/plan.js"></script>
-  <script src="app.js"></script>
+  <script src="data/problem-stats.js"></script>
+  <script>
+    // ---- Links into the wiki. Update these if the routes change. ----
+    const LINKS = {
+      guides: "index.html#guides",
+      reports: "index.html#reports",
+      finder: "index.html#finder",
+      share: "index.html#share",
+    };
+
+    // ---- What Swapnotes does about each kind of problem ----
+    // status: "live" (works today), "ai" (AI feature, in progress), "next" (planned)
+    const GROUPS = [
+      {
+        id: "info", color: "var(--g-info)",
+        title: "Things a previous student already knew",
+        what: "Housing, arrival, commute, clashing dates, visa, paperwork, costs and workload.",
+        verdict: "We can solve most of this.",
+        features: [
+          { status: "live", text: "Destination guides by students who went, with exact timelines and checklists", link: "guides" },
+          { status: "live", text: "AI summaries of the travel reports, searchable by university", link: "reports" },
+          { status: "next", text: "Every destination page covers the same problems: housing, arrival, commute, dates, costs and workload" },
+          { status: "next", text: "Plan my exchange: a personal timeline that warns about clashes, like a term that starts before your Aarhus exams end" },
+        ],
+      },
+      {
+        id: "courses", color: "var(--g-courses)",
+        title: "Getting into the courses you planned",
+        what: "Full or cancelled courses, registration rules nobody mentioned, rejected pre-approvals and credits that don't add up.",
+        verdict: "We can lower the risk, not remove it.",
+        features: [
+          { status: "live", text: "Search the courses previous students took and what they counted as at home", link: "reports" },
+          { status: "live", text: "The pre-approval form explained field by field, in English", link: "guides" },
+          { status: "ai", text: "Course plan check: the AI compares your plan with what students reported at that university and flags risks, like first-come-first-served registration or master's-level courses" },
+        ],
+      },
+      {
+        id: "contact", color: "var(--g-contact)",
+        title: "Waiting for answers",
+        what: "Host universities that don't reply, late acceptance letters and coordinators on leave.",
+        verdict: "We can make the wait easier. Only universities can make it shorter.",
+        features: [
+          { status: "next", text: "Typical waiting times per destination, so you know when silence is normal" },
+          { status: "next", text: "Follow-up email templates for when it isn't" },
+        ],
+      },
+      {
+        id: "social", color: "var(--g-social)",
+        title: "Meeting people, and things nobody controls",
+        what: "Making local friends, safety and period-specific issues.",
+        verdict: "Mostly outside what a website can fix.",
+        features: [
+          { status: "next", text: "Find other students going to the same university" },
+        ],
+      },
+    ];
+
+    const STAGES = {
+      Before: { title: "Before you leave", color: "var(--before)" },
+      During: { title: "While you're there", color: "var(--during)" },
+      After:  { title: "After you come home", color: "var(--after)" },
+    };
+
+    const COUNTRY_NAMES = { "Korea (Republic)": "South Korea", "Korea, Republic of": "South Korea", "TÜRKIYE": "Türkiye" };
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const pct = (a, b) => Math.round((a / b) * 100);
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    document.querySelectorAll("[data-link]").forEach((a) => { a.href = LINKS[a.dataset.link] || "#"; });
+
+    const S = window.PROBLEM_STATS;
+    if (!S) {
+      document.getElementById("main").insertAdjacentHTML("afterbegin",
+        `<p class="wrap error">The statistics haven't been generated yet. Run <code>python tools/problem_stats.py</code> to create data/problem-stats.js.</p>`);
+    } else {
+      renderHero();
+      renderJourney();
+      renderGroups();
+      renderMethod();
+    }
+
+    function renderHero() {
+      const share = S.reports_serious / S.reports;
+      const inTen = Math.round(share * 10);
+      document.getElementById("headline").textContent =
+        `${inTen} in 10 Aarhus students on exchange hit a problem that cost them money, time or courses.`;
+      document.getElementById("lede").textContent =
+        `Every dot is one of ${S.reports} travel reports written by Aarhus University students after their exchange, ` +
+        `at ${S.universities} universities${S.years ? ` between ${S.years[0]} and ${S.years[1]}` : ""}. ` +
+        `${S.reports_serious} describe a problem that cost money or time, and for ${S.reports_blocked} of them it blocked their plan completely.`;
+
+      const waffle = document.getElementById("waffle");
+      waffle.setAttribute("aria-label",
+        `${S.reports} dots, one per travel report. ${S.reports_blocked} blocked, ${S.reports_serious - S.reports_blocked} costly, ${S.reports - S.reports_serious} minor.`);
+      const dots = [];
+      for (let i = 0; i < S.reports; i++) {
+        const d = document.createElement("span");
+        dots.push(d);
+        waffle.appendChild(d);
+      }
+      const classFor = (i) => i < S.reports_blocked ? "blocked" : i < S.reports_serious ? "costly" : null;
+      if (reduceMotion) {
+        dots.forEach((d, i) => { const c = classFor(i); if (c) d.classList.add(c); });
+        return;
+      }
+      // One orchestrated moment: the problem reports fill in, in reading order.
+      const start = performance.now() + 350, duration = 1400;
+      const step = (now) => {
+        const upto = Math.min(S.reports_serious, Math.floor(((now - start) / duration) * S.reports_serious));
+        for (let i = 0; i < upto; i++) {
+          const c = classFor(i);
+          if (c && !dots[i].classList.contains(c)) dots[i].classList.add(c);
+        }
+        if (upto < S.reports_serious) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    }
+
+    function renderJourney() {
+      document.getElementById("journey-intro").textContent =
+        `${pct(S.reports_before, S.reports)}% of students ran into trouble before they had even left. ` +
+        `Each stop below is a problem students wrote about. The bigger the stop, the more reports mention it. Select a stop to read an example.`;
+
+      const box = document.getElementById("journey");
+      const all = Object.values(S.stations).flat();
+      const maxPct = Math.max(...all.map((s) => s.pct));
+
+      Object.entries(S.stations).forEach(([stage, stations]) => {
+        const meta = STAGES[stage] || { title: stage, color: "var(--during)" };
+        const stageReports = stations.reduce((n, s) => n + s.reports, 0);
+        const row = document.createElement("div");
+        row.className = "stage";
+        row.style.setProperty("--line-color", meta.color);
+        const detailId = `detail-${stage}`;
+        row.innerHTML = `
+          <h3>${esc(meta.title)}<small>${stations.length} kinds of problem</small></h3>
+          <div class="track" role="list">
+            ${stations.map((s) => {
+              const size = 1 + 1.6 * Math.sqrt(s.pct / maxPct);
+              return `<button class="station" role="listitem" type="button" aria-expanded="false" aria-controls="${detailId}"
+                         data-id="${esc(s.id)}" style="--size:${size.toFixed(2)}rem">
+                  <span class="stop" aria-hidden="true"></span>
+                  <span class="pct">${s.pct < 1 ? "<1" : Math.round(s.pct)}%${s.blocked ? ` <span class="warn" title="Blocked a plan ${s.blocked} times" aria-label="blocked a plan ${s.blocked} times">●</span>` : ""}</span>
+                  <span class="name">${esc(s.label)}</span>
+                </button>`;
+            }).join("")}
+          </div>
+          <div class="detail" id="${detailId}" hidden aria-live="polite"></div>`;
+        box.appendChild(row);
+
+        const detail = row.querySelector(".detail");
+        row.querySelectorAll(".station").forEach((btn) => btn.addEventListener("click", () => {
+          const open = btn.getAttribute("aria-expanded") === "true";
+          row.querySelectorAll(".station").forEach((b) => b.setAttribute("aria-expanded", "false"));
+          if (open) { detail.hidden = true; return; }
+          btn.setAttribute("aria-expanded", "true");
+          const s = stations.find((x) => x.id === btn.dataset.id);
+          const serious = [];
+          if (s.costly) serious.push(`${s.costly} cost the student money or time`);
+          if (s.blocked) serious.push(`${s.blocked} blocked their plan`);
+          detail.innerHTML = `
+            <h4>${esc(s.label)}</h4>
+            <p class="numbers">Mentioned in ${s.reports} of ${S.reports} reports (${s.pct}%).${serious.length ? ` Of those mentions, ${serious.join(" and ")}.` : " Mostly minor problems."}</p>
+            ${s.example ? `<blockquote><p>“${esc(s.example.text)}”</p><footer>Paraphrased from a report about ${esc(COUNTRY_NAMES[s.example.country] || s.example.country)}</footer></blockquote>` : ""}`;
+          detail.hidden = false;
+        }));
+      });
+    }
+
+    function renderGroups() {
+      const info = S.groups.info;
+      document.getElementById("solve-title").textContent =
+        `${info.pct_serious}% of the serious problems were knowable in advance`;
+
+      const bar = document.getElementById("bar");
+      const labels = document.getElementById("bar-labels");
+      bar.setAttribute("aria-label", GROUPS.map((g) => `${g.title}: ${S.groups[g.id].pct_serious}%`).join(". "));
+      GROUPS.forEach((g) => {
+        const v = S.groups[g.id].pct_serious;
+        bar.insertAdjacentHTML("beforeend", `<div style="width:${v}%;background:${g.color}"></div>`);
+        labels.insertAdjacentHTML("beforeend", `<span style="width:${v}%">${v >= 8 ? esc(g.title) : ""}</span>`);
+      });
+
+      const tagText = { live: "Live", ai: "AI", next: "Next" };
+      document.getElementById("groups").innerHTML = GROUPS.map((g) => {
+        const d = S.groups[g.id];
+        return `
+          <article class="group" style="--g:${g.color}">
+            <div>
+              <h3>${esc(g.title)}</h3>
+              <p class="share"><strong>${d.pct_serious}%</strong> of serious problems, in ${d.pct_reports}% of reports${d.blocked ? `. Blocked a plan ${d.blocked} times.` : "."}</p>
+              <p class="what">${esc(g.what)}</p>
+              <p class="verdict">${esc(g.verdict)}</p>
+            </div>
+            <ul class="features">
+              ${g.features.map((f) => `
+                <li><span class="tag ${f.status}">${tagText[f.status]}</span>
+                  <span>${f.link ? `<a href="${esc(LINKS[f.link])}">${esc(f.text)}</a>` : esc(f.text)}</span></li>`).join("")}
+            </ul>
+          </article>`;
+      }).join("");
+    }
+
+    function renderMethod() {
+      document.getElementById("ai-step-1").textContent =
+        `So far it has read ${S.reports} reports and coded ${S.problems.toLocaleString("en")} problems by stage, kind and severity.`;
+      document.getElementById("method-text").textContent =
+        `An AI read ${S.reports} travel reports in Aarhus University's MoveON database and coded ${S.problems.toLocaleString("en")} problems ` +
+        `by stage, kind and severity. ${S.period_mentions} mentions relate to earlier, period-specific conditions and are kept in the totals but not used as examples.` +
+        (S.generated ? ` Updated ${S.generated}.` : "");
+    }
+  </script>
 </body>
 </html>

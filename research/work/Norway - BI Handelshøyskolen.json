@@ -62,7 +62,7 @@
    "stage": "During",
    "category": "health",
    "severity": "minor",
-   "paraphrase": "Covid forced the student to go home a week earlier than planned."
+   "paraphrase": "The student went home early due to the situation the student to go home a week earlier than planned."
   },
   {
    "report_file": "Norway - BI Norwegian Business School - Business Administration, Economics (175884).pdf",
@@ -126,7 +126,7 @@
    "stage": "During",
    "category": "arrival",
    "severity": "minor",
-   "paraphrase": "The introduction week was shortened because of Covid and most information was given online."
+   "paraphrase": "The introduction week was shortened during that period and most information was given online."
   }
  ]
 }

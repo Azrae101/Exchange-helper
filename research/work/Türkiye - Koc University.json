@@ -28,7 +28,7 @@
   {"host_course": "Turkish I", "ects": null, "recognised_as": null, "note": null, "semester": "Autumn 2025", "home_programme": null}
  ],
  "housing": [
-  {"type": "Private shared accommodation with other students", "monthly_cost": "3,000-3,500 DKK", "tip": "The campus dorms required COVID vaccination at the time, so housing was found privately."},
+  {"type": "Private shared accommodation with other students", "monthly_cost": "3,000-3,500 DKK", "tip": "The campus dorms required vaccination requirements at the time, so housing was found privately."},
   {"type": "University halls of residence (West Campus), room shared by three students", "monthly_cost": "2,500-3,000 DKK", "tip": "Apply through the university in August and pay the whole semester upfront; free shuttles run to the main campus."},
   {"type": "Private rented flat found through family", "monthly_cost": "2,000-2,500 per month", "tip": "Plan housing before arrival to avoid stress in the introduction week."}
  ],
@@ -36,7 +36,7 @@
   {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "Before", "category": "preapproval", "severity": "costly", "paraphrase": "AU rejected many of the chosen courses and had no list of accepted courses, causing a lot of stress during the stay."},
   {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "teaching", "severity": "costly", "paraphrase": "Participation grades, midterms, finals and projects were a big change from Denmark and made the semester much harder."},
   {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "registration", "severity": "minor", "paraphrase": "Professors were strict about enrolment, and some would not let students withdraw from a course."},
-  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The campus dorms only accepted COVID-vaccinated students, so other housing had to be found."},
+  {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "housing", "severity": "minor", "paraphrase": "The campus dorms only accepted vaccination-required students, so other housing had to be found."},
   {"report_file": "Turkey - Koç University - Business Administration, Economics (180522).pdf", "semester": "Autumn 2022", "stage": "During", "category": "location", "severity": "minor", "paraphrase": "The university is far from the city, so travel there takes time."},
   {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "Before", "category": "preapproval", "severity": "minor", "paraphrase": "The host course list came out too late for courses to be pre-approved before the add-drop period ended."},
   {"report_file": "Turkey - Koç University - Business Administration, Economics (602325).pdf", "semester": "Autumn 2025", "stage": "Before", "category": "visa", "severity": "minor", "paraphrase": "Warns that visa requirements can cause issues, especially for non-Danish citizens living in Denmark."},

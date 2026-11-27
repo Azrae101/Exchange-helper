@@ -336,6 +336,7 @@ function renderGuides() {
       <p class="lede">${totalReports} travel reports from AU students at ${reports.length} universities, summarised:
         what went well, what went wrong, housing, costs and which courses got recognised.
         Search by university, country or topic.</p>
+      <p class="hint"><sup>*</sup> Some reports cover earlier exchanges, so temporary conditions and arrangements in those years may skew results.</p>
     </div>
     <div class="filter-bar" role="search">
       <div class="filter-search">
@@ -491,6 +492,7 @@ function renderUni(uniSlug, anchor) {
           ${REPORTS.updated ? `Summarised ${esc(fmtDate(REPORTS.updated))}.` : ""}</p>
         <p><span class="tag tag-added">Not checked by a student</span> Summaries can be wrong or out of date, so check the original reports before you decide.
           <a href="#about">How this wiki is maintained</a></p>
+        <p class="hint"><sup>*</sup> Some reports cover earlier exchanges, so temporary conditions and arrangements in those years may skew results.</p>
         ${d.guide ? `<p>A student has also written a guide: <a href="#guide-${d.guide.id}">read the ${esc(d.guide.name)} guide</a>.</p>` : ""}
       </div>
       ${reportFacts(r)}
@@ -1470,6 +1472,7 @@ function renderReports() {
     <p class="lede">An AI read the travel reports from AU's exchange database and pulled out
     courses, recognition, housing and tips. Students stay anonymous: no names or contact details are kept.
     Summaries can be wrong, so check the <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>
+    <p class="hint"><sup>*</sup> Some reports cover earlier exchanges, so temporary conditions and arrangements in those years may skew results.</p>
 
     <section class="course-search">
       <label for="course-search">Which host courses got recognised as what?</label>
