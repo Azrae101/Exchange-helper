@@ -1,0 +1,22 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#14233d" stroke="#eef3f9" stroke-width="3"/>
+  
+  <!-- Globe stylized as interconnected paths -->
+  <g fill="none" stroke="#5cc3ad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Horizontal lines (latitude) -->
+    <circle cx="100" cy="100" r="40" opacity="0.3"/>
+    <circle cx="100" cy="100" r="60" opacity="0.5"/>
+    
+    <!-- Vertical meridian -->
+    <path d="M 100 40 Q 85 100 100 160" opacity="0.4"/>
+    <path d="M 100 40 Q 115 100 100 160" opacity="0.4"/>
+    
+    <!-- Exchange/arrow symbolism -->
+    <path d="M 60 85 L 75 100 L 60 115" stroke-width="2.5"/>
+    <path d="M 140 85 L 125 100 L 140 115" stroke-width="2.5"/>
+  </g>
+  
+  <!-- Center accent dot -->
+  <circle cx="100" cy="100" r="4" fill="#f4d35e"/>
+</svg>
