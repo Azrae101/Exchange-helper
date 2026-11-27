@@ -478,7 +478,13 @@ input[type=date] { width: 100%; padding: .7rem; font: inherit; color: var(--ink)
 .report-summary { font-size: 1.05rem; }
 .tips-grid { display: grid; gap: 0 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
 .tips-grid ul { padding-left: 1.2rem; }
-.housing-table td:nth-child(2) { white-space: nowrap; }
+.housing-table { width: 100%; }
+.housing-table td:nth-child(1) { width: 20%; }
+.housing-table td:nth-child(2) { width: 15%; white-space: nowrap; }
+.housing-table td:nth-child(3) { width: 65%; }
+.housing-table td:nth-child(3) ul { list-style: none; padding-left: 0; margin: 0; }
+.housing-table td:nth-child(3) li { margin-bottom: .5rem; }
+.housing-table td:nth-child(3) li:last-child { margin-bottom: 0; }
 .country-heading { margin: 2rem 0 .5rem; font-size: 1.2rem; }
 .country-heading a { color: var(--ink); }
 .uni-links { margin-top: 1rem; }

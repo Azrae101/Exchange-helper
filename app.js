@@ -431,7 +431,6 @@ function renderGuides() {
 // ---------- Camps and summer schools: kept apart from semester exchanges ----------
 function renderCamps() {
   const guides = camps();
-  const ustc = destinations().find((d) => d.guide && d.guide.id === "ustc");
   const items = ((typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES.items) || [])
     .filter((it) => /camp|summer school|winter school/i.test(it.type || ""))
     .map((it) => ({ it, why: [], days: daysUntil(it.deadline) }))
@@ -443,7 +442,6 @@ function renderCamps() {
       <p class="lede">Short programmes of a few days to a few weeks, kept apart from semester exchanges.
         They have their own applications and often their own funding, and usually don't give credits at home.</p>
     </div>
-    ${ustc ? `<section class="country-group"><h2>Selected extensive guides</h2><ul class="guide-list">${destinationCard(ustc)}</ul></section>` : ""}
     <section class="country-group"><h2>From students who went</h2>
       ${guides.length ? `<ul class="guide-list">${guides.map(destinationCard).join("")}</ul>`
         : `<p class="empty">No camp guides yet.</p>`}
@@ -1444,11 +1442,24 @@ function reportFacts(r) {
   </dl>`;
 }
 function housingTable(housing) {
-  return `<div class="table-wrap"><table class="housing-table">
-    <thead><tr><th>Where students lived</th><th>Per month</th><th>Tip</th></tr></thead>
-    <tbody>${housing.map((h) => `<tr><td>${esc(capFirst(h.type) || "Not stated")}</td>
-      <td>${esc(capFirst(h.monthly_cost) || "Not stated")}</td><td>${esc(h.tip || "")}</td></tr>`).join("")}</tbody>
-  </table></div>`;
+  // One entry per housing option, with its price on top and the students' tips below at a readable width.
+  const grouped = {};
+  housing.forEach((h) => {
+    const key = `${h.type || "Not stated"}|${h.monthly_cost || "Not stated"}`;
+    if (!grouped[key]) {
+      grouped[key] = { type: h.type, cost: h.monthly_cost, tips: [] };
+    }
+    if (h.tip) grouped[key].tips.push(h.tip);
+  });
+
+  return `<div class="housing-list">${Object.values(grouped).map((g) => `
+    <article class="housing-item">
+      <div class="housing-head">
+        <p class="housing-type">${esc(capFirst(g.type) || "Not stated")}</p>
+        <p class="housing-cost"><span class="housing-label">Per month</span> ${esc(capFirst(g.cost) || "Not stated")}</p>
+      </div>
+      ${g.tips.length ? `<ul class="housing-tips">${g.tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+    </article>`).join("")}</div>`;
 }
 function reportBody(u, h = "h3") {
   return `<p class="report-summary">${esc(u.summary)}</p>
@@ -1558,12 +1569,14 @@ function renderReports() {
 }
 
 function courseTable(courses, showUni) {
+  const hasUni = showUni && courses.some((c) => c.uni);
+  const hasProgramme = courses.some((c) => c.home_programme);
+  const hasSemester = courses.some((c) => c.semester);
+  
   return `<div class="table-wrap"><table>
-    <thead><tr>${showUni ? "<th>University</th>" : ""}<th>Course abroad</th><th>ECTS</th><th>Recognised as at AU</th><th>Student's programme</th><th>Semester</th></tr></thead>
-    <tbody>${courses.map((c) => `<tr>${showUni ? `<td><a href="#uni-${slug(c.uni)}/courses">${esc(c.uni)}</a></td>` : ""}
-      <td>${esc(c.host_course)}${c.note ? `<br><span class="hint">${esc(c.note)}</span>` : ""}</td>
-      <td>${c.ects == null ? "?" : esc(c.ects)}</td><td>${esc(c.recognised_as || "Not stated")}</td>
-      <td>${esc(c.home_programme || "")}</td><td>${esc(c.semester || "")}</td></tr>`).join("")}</tbody>
+    <thead><tr>${hasUni ? "<th>University</th>" : ""}<th>Course abroad</th>${hasProgramme ? "<th>Student's programme</th>" : ""}${hasSemester ? "<th>Semester</th>" : ""}</tr></thead>
+    <tbody>${courses.map((c) => `<tr>${hasUni ? `<td><a href="#uni-${slug(c.uni)}/courses">${esc(c.uni)}</a></td>` : ""}
+      <td>${esc(c.host_course)}${c.note ? `<br><span class="hint">${esc(c.note)}</span>` : ""}</td>${hasProgramme ? `<td>${esc(c.home_programme || "")}</td>` : ""}${hasSemester ? `<td>${esc(c.semester || "")}</td>` : ""}</tr>`).join("")}</tbody>
   </table></div>`;
 }
 
