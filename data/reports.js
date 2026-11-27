@@ -1,4 +1,4 @@
-// Built by tools/build_research.py from research/work/. Don't edit by hand.
+// Built by tools/build_research.py from research/work/. Ranking fields added by tools/add_destination_fields.py.
 const REPORTS = {
  "updated": "2026-11-27",
  "universities": [
@@ -64,7 +64,16 @@ const REPORTS = {
      "text": "Classes rely on handwriting rather than laptops, unlike in Denmark.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 2.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Costs were low: under 2,000 DKK a month including rent."
   },
   {
    "name": "Adelaide University",
@@ -447,7 +456,16 @@ const REPORTS = {
      "text": "Adelaide is fairly expensive, like Australia in general.",
      "semester": "Spring 2027"
     }
-   ]
+   ],
+   "problems_per_report": 3.78,
+   "paperwork_problems": 12,
+   "paperwork_per_report": 1.33,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "It is expensive: most reported over 7,000 DKK a month in total, with rent above 5,000 DKK."
   },
   {
    "name": "Australian European Network",
@@ -528,7 +546,16 @@ const REPORTS = {
      "text": "Very few students were on campus because of fieldwork and online classes.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 6.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Total costs were over 7,000 DKK a month, with on-campus housing above 5,000 DKK."
   },
   {
    "name": "Australian National University",
@@ -910,7 +937,16 @@ const REPORTS = {
      "text": "Met mainly other internationals and hardly any Australians at master's level.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.9,
+   "paperwork_problems": 11,
+   "paperwork_per_report": 1.1,
+   "social_problems": 2,
+   "social_mentions": 3,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "It is expensive: halls cost more than 5,000 DKK a month and most students spent over 7,000 DKK a month in total, so scholarships matter."
   },
   {
    "name": "Deakin University",
@@ -1452,7 +1488,16 @@ const REPORTS = {
      "text": "Housing was tricky to find and residence life was not enjoyable.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.67,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.33,
+   "social_problems": 7,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Expect more than 7,000 DKK a month in total (a few said 6,000-7,000 DKK), with rent above 5,000 DKK."
   },
   {
    "name": "James Cook University",
@@ -1557,7 +1602,16 @@ const REPORTS = {
      "text": "Most trips around the region require a car.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.5,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 4,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Typical costs were 5,000 to 6,000 DKK a month including rent."
   },
   {
    "name": "Fachhochschule Oberösterreich",
@@ -1644,7 +1698,16 @@ const REPORTS = {
      "text": "Few events in a small town and little mixing with local students.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 1.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 3750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3750,
+   "cost_text": "Monthly costs were reported as 2,000-3,000 DKK in 2022 and over 7,000 DKK in 2024, with a dorm room at 3,000-4,500 DKK."
   },
   {
    "name": "KU Leuven",
@@ -2576,7 +2639,16 @@ const REPORTS = {
      "text": "Belgian students were reserved and already had their own circles, so close friendships with them were hard.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.95,
+   "paperwork_problems": 13,
+   "paperwork_per_report": 0.62,
+   "social_problems": 11,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Total monthly costs were mostly 4,000-7,000 DKK or more, with rent between 2,500 and over 5,000 DKK."
   },
   {
    "name": "Insper - Instituto de Ensino e Pesquisa",
@@ -2732,7 +2804,16 @@ const REPORTS = {
      "text": "The school was closed during that period on arrival, though it opened soon after.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.25,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 1.25,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Rent was 3,000-5,000+ DKK a month, with total costs mostly 4,000-6,000 DKK."
   },
   {
    "name": "Brock University",
@@ -2842,7 +2923,16 @@ const REPORTS = {
      "text": "Warns to make sure AU will accept the chosen courses.",
      "semester": "Autumn 2023"
     }
-   ]
+   ],
+   "problems_per_report": 2.67,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.67,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Monthly costs ranged from 2,000-3,000 DKK in a private shared room to more than 6,000-7,000 DKK when living in campus residence."
   },
   {
    "name": "CA - TASSEP Network",
@@ -2899,7 +2989,16 @@ const REPORTS = {
      "text": "Campus housing with the full meal plan was quite expensive.",
      "semester": "Spring 2023"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Monthly costs were over 7,000 DKK, with campus residence at 4,500-5,000 DKK."
   },
   {
    "name": "Concordia University",
@@ -3017,7 +3116,16 @@ const REPORTS = {
      "text": "With classes online there was no proper introduction, and the student paid for a Frosh event that turned out to be unnecessary.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.67,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Rent was 3,000-4,000 DKK a month and total costs 4,000-7,000 DKK."
   },
   {
    "name": "Dalhousie University",
@@ -3285,7 +3393,16 @@ const REPORTS = {
      "text": "Grading is based on many smaller assignments through the semester rather than one final exam, which differs from the Danish system.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 3.57,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.57,
+   "social_problems": 6,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Most paid 4,000-5,000 DKK or more a month for rent, and several spent over 7,000 DKK a month in total."
   },
   {
    "name": "McMaster University",
@@ -3436,7 +3553,16 @@ const REPORTS = {
      "text": "There was one introduction day before classes, and after that students were on their own.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 4.33,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Rent was 4,500 DKK or more a month, and total costs ranged from 3,000 to over 7,000 DKK."
   },
   {
    "name": "Pontificia Universidad Católica de Chile",
@@ -3571,7 +3697,16 @@ const REPORTS = {
      "text": "The student caught an illness and quarantine meant everything moved online, limiting campus and social life.",
      "semester": "Spring 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.67,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.67,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Monthly costs were 4,000-6,000 DKK, with rent of 2,000-4,000 DKK."
   },
   {
    "name": "China University of Political Science and Law",
@@ -3832,7 +3967,16 @@ const REPORTS = {
      "text": "Some professors were very hard to understand.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 4.25,
+   "paperwork_problems": 6,
+   "paperwork_per_report": 1.5,
+   "social_problems": 2,
+   "social_mentions": 2,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Preparation is heavy, with a visa obtained in person in Copenhagen and a health check whose reported cost ranged from about 1,800 to 12,000 DKK."
   },
   {
    "name": "East China Normal University",
@@ -3898,7 +4042,16 @@ const REPORTS = {
      "text": "There is no Christmas break; the semester ends in mid January and some exams are in February.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 5.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": null,
+   "rent_censored": false,
+   "monthly_cost_dkk": null,
+   "cost_text": "Costs were under 2,000 DKK a month since the student stayed at home."
   },
   {
    "name": "Czech Technical University (CTU) in Prague",
@@ -4118,7 +4271,16 @@ const REPORTS = {
      "text": "There was almost no interaction with local students.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.75,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 1.0,
+   "social_problems": 2,
+   "social_mentions": 2,
+   "rent_dkk": 2250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2250,
+   "cost_text": "Most lived in university dorms for about 1,500 to 3,000 DKK a month, and total monthly costs ranged from 2,000 to 7,000 DKK."
   },
   {
    "name": "Masaryk University",
@@ -4165,7 +4327,16 @@ const REPORTS = {
      "text": "Unfamiliar teaching and exam methods, and teachers who showed little trust in students, made the work much harder.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 2.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Living in a private apartment, monthly costs were above 7,000 DKK."
   },
   {
    "name": "University of Economics, Prague",
@@ -4443,7 +4614,16 @@ const REPORTS = {
      "text": "temporary restrictions on movement and early closing of bars and restaurants limited the stay.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 2.57,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.43,
+   "social_problems": 2,
+   "social_mentions": 2,
+   "rent_dkk": 3750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3750,
+   "cost_text": "Most rented private shared flats for about 2,500 to 4,500 DKK a month, and typical total costs were 5,000 to 7,000 DKK, more than several expected."
   },
   {
    "name": "American University in Cairo",
@@ -4548,7 +4728,16 @@ const REPORTS = {
      "text": "New Cairo is car-based and half-empty, while central areas mean long commutes in heavy traffic.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 0,
+   "rent_dkk": 3000,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3000,
+   "cost_text": "Monthly costs were 2,000-5,000 DKK, with rent 2,500-3,500 DKK."
   },
   {
    "name": "Aalto University",
@@ -4995,7 +5184,16 @@ const REPORTS = {
      "text": "One structural design course had weekly handwritten hand-ins that took a very large amount of time in the first period.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.5,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.33,
+   "social_problems": 2,
+   "social_mentions": 2,
+   "rent_dkk": 3500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3500,
+   "cost_text": "Typical total costs were 5,000 to 6,000 DKK a month, with rent around 2,500 to 4,500 DKK."
   },
   {
    "name": "Åbo Akademi University",
@@ -5173,7 +5371,16 @@ const REPORTS = {
      "text": "Grades are not transferred to AU, although top grades seemed easier to get.",
      "semester": "Spring 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 1.0,
+   "social_problems": 3,
+   "social_mentions": 1,
+   "rent_dkk": 2750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2750,
+   "cost_text": "Monthly costs were 3,000-6,000 DKK, with rent of 2,000-3,500 DKK."
   },
   {
    "name": "Ecole Nationale de la Statistique et de l'Administration Economique",
@@ -5238,7 +5445,16 @@ const REPORTS = {
      "text": "There were only a handful of Erasmus students and almost no contact with local students.",
      "semester": "Autumn 2022"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Costs were over 7,000 DKK a month, with rent in a residence above 5,000 DKK."
   },
   {
    "name": "Ecole de Management de Lyon",
@@ -5544,7 +5760,16 @@ const REPORTS = {
      "text": "French students contributed little to group work, leaving it to the international students.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.4,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.8,
+   "social_problems": 2,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent was mostly 4,000-5,000+ DKK a month and total costs were often above 7,000 DKK."
   },
   {
    "name": "Albert-Ludwigs-Universität Freiburg",
@@ -5997,7 +6222,16 @@ const REPORTS = {
      "text": "Some effort is needed to get talking with local students.",
      "semester": "Autumn 2025 and Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 2.9,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.4,
+   "social_problems": 4,
+   "social_mentions": 2,
+   "rent_dkk": 2750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2750,
+   "cost_text": "Almost everyone got a student dorm room through SWFR at about 2,000-3,000 DKK a month, and total monthly costs were usually 3,000-6,000 DKK."
   },
   {
    "name": "Goethe-Universität Frankfurt am Main",
@@ -6087,7 +6321,16 @@ const REPORTS = {
      "text": "Did not get a dorm room and the university gave little help, so a shared flat had to be found on Facebook.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "The student did not get a dorm room and found a shared flat on Facebook for 4,000-4,500 DKK a month, with total costs of 6,000-7,000 DKK."
   },
   {
    "name": "Aristoteleio Panepistimio Thessalonikis",
@@ -6348,7 +6591,16 @@ const REPORTS = {
      "text": "The university and professors were very slow to respond.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 4.17,
+   "paperwork_problems": 7,
+   "paperwork_per_report": 1.17,
+   "social_problems": 2,
+   "social_mentions": 2,
+   "rent_dkk": 3000,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3000,
+   "cost_text": "They valued the ESN events, free meals in the university canteen, the city and its low costs, with most spending 3,000-5,000 DKK a month."
   },
   {
    "name": "Oikonomiko Panepistimio Athinon (OPA)",
@@ -6804,7 +7056,16 @@ const REPORTS = {
      "text": "The area around the university can be shady at night.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.89,
+   "paperwork_problems": 7,
+   "paperwork_per_report": 0.78,
+   "social_problems": 7,
+   "social_mentions": 2,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Several warned about unsafe areas, demonstrations at the university and a late semester that runs into February; monthly costs were mostly 3,000-5,000 DKK, though a few spent over 7,000 DKK."
   },
   {
    "name": "University of Greenland",
@@ -7015,7 +7276,16 @@ const REPORTS = {
      "text": "Exchange students mostly stayed in their own bubble, and mixing with locals took effort.",
      "semester": "Autumn 2023"
     }
-   ]
+   ],
+   "problems_per_report": 1.75,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.38,
+   "social_problems": 4,
+   "social_mentions": 1,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Housing through the student housing office (KAF) was very cheap, under 1,500 DKK a month, and total monthly costs ranged from 2,000 to 6,000 DKK."
   },
   {
    "name": "Budapesti Corvinus Egyetem",
@@ -7257,7 +7527,16 @@ const REPORTS = {
      "text": "Missed some introduction activities because of a summer course at AU.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.12,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 0.62,
+   "social_problems": 3,
+   "social_mentions": 2,
+   "rent_dkk": 3750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3750,
+   "cost_text": "Students found their own housing (3,000-4,500 DKK a month for a shared flat) and typically spent 5,000-6,000 DKK a month in total, with most socialising mainly with other internationals."
   },
   {
    "name": "Pázmány Péter Katolikus Egyetem",
@@ -7430,7 +7709,16 @@ const REPORTS = {
      "text": "Masks were required and the last two weeks were taught online during that period.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 2.5,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.75,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 3750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3750,
+   "cost_text": "Monthly costs were 4,000-7,000 DKK, with rent of 3,000-4,500 DKK."
   },
   {
    "name": "University of Iceland",
@@ -8021,7 +8309,16 @@ const REPORTS = {
      "text": "An Icelandic ID number is needed before you can register at the university and see your timetable.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.94,
+   "paperwork_problems": 7,
+   "paperwork_per_report": 0.44,
+   "social_problems": 8,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Iceland is very expensive: most students spent more than 7,000 DKK a month, with rent usually above 5,000 DKK."
   },
   {
    "name": "Management Development Institute",
@@ -8180,7 +8477,16 @@ const REPORTS = {
      "text": "Safety off campus requires care, such as always using registered Uber rides rather than unregistered taxis.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.33,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.67,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "Costs were very low: about 1,500-2,500 DKK a month for on-campus housing and 2,000-4,000 DKK in total."
   },
   {
    "name": "Mary Immaculate College",
@@ -8471,7 +8777,16 @@ const REPORTS = {
      "text": "Only integrated with other international students; the college did not help students get to know locals.",
      "semester": "Spring 2023"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 1.0,
+   "social_problems": 4,
+   "social_mentions": 2,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent in housing arranged through the college was 3,000-5,000 DKK a month, with total costs from 2,000 to over 7,000 DKK."
   },
   {
    "name": "Ollscoil na Gaillimhe - University of Galway",
@@ -8636,7 +8951,16 @@ const REPORTS = {
      "text": "Host information was unclear about when to register for courses and how the university profile worked.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.25,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Rent was 3,500 to over 5,000 DKK a month and total costs 5,000 to over 7,000 DKK."
   },
   {
    "name": "University College Cork",
@@ -8787,7 +9111,16 @@ const REPORTS = {
      "text": "It was easy to meet international students but harder to get to know locals.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.33,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.33,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "The big problem is housing: Ireland has a housing crisis, rooms are hard to get and rent alone can exceed 5,000 DKK a month, with total costs above 7,000 DKK reported."
   },
   {
    "name": "Hebrew University of Jerusalem",
@@ -8967,7 +9300,16 @@ const REPORTS = {
      "text": "English-taught courses meant little contact with local students.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 10,
+   "paperwork_per_report": 2.5,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Total costs were about 6,000 to 7,000 DKK a month, with rent around 3,000 to 4,500 DKK."
   },
   {
    "name": "Tel Aviv University",
@@ -9111,7 +9453,16 @@ const REPORTS = {
      "text": "Tel Aviv is an extremely expensive city.",
      "semester": "Spring 2023"
     }
-   ]
+   ],
+   "problems_per_report": 6.5,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 2.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Both stress that Tel Aviv is extremely expensive: rent over 5,000 DKK and total costs over 7,000 DKK a month."
   },
   {
    "name": "Politecnico di Milano",
@@ -9613,7 +9964,16 @@ const REPORTS = {
      "text": "A rental booked through a third-party site was cancelled, the student had to pay double rent, and the university did not help.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 2.62,
+   "paperwork_problems": 6,
+   "paperwork_per_report": 0.38,
+   "social_problems": 5,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Most reported monthly costs above 7,000 DKK, with rent over 5,000 DKK."
   },
   {
    "name": "University Luiss Guido Carli",
@@ -11032,7 +11392,16 @@ const REPORTS = {
      "text": "Local students were friendly but sometimes struggled with English.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 2.97,
+   "paperwork_problems": 17,
+   "paperwork_per_report": 0.47,
+   "social_problems": 8,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Most reported total costs above 7,000 DKK a month, with rent usually above 5,000 DKK."
   },
   {
    "name": "Hitotsubashi University",
@@ -11141,7 +11510,16 @@ const REPORTS = {
      "text": "Some courses are lottery courses where a place is not guaranteed.",
      "semester": "Autumn 2025 and Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 2.67,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 1.33,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "Monthly costs were reported between 3,000 and 6,000 DKK including rent."
   },
   {
    "name": "Hokkaido University",
@@ -11222,7 +11600,16 @@ const REPORTS = {
      "text": "Hard to get to know local students, who take few English classes and are busy.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 1.5,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.5,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "They liked the large green campus, cheap university dorms (1,500-2,000 DKK a month) and travelling around Hokkaido, with total monthly costs of 3,000-6,000 DKK."
   },
   {
    "name": "Keio University",
@@ -11487,7 +11874,16 @@ const REPORTS = {
      "text": "Little interaction with local students.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 5.2,
+   "paperwork_problems": 6,
+   "paperwork_per_report": 1.2,
+   "social_problems": 4,
+   "social_mentions": 1,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Typical monthly costs were 4,000-7,000 DKK, with rent around 3,000-4,000 DKK."
   },
   {
    "name": "Kobe University",
@@ -11788,7 +12184,16 @@ const REPORTS = {
      "text": "The language barrier with local people was very present.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 10,
+   "paperwork_per_report": 1.43,
+   "social_problems": 4,
+   "social_mentions": 0,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "They valued the cheap university dorms (mostly under 2,500 DKK a month), the cheap cafeterias, the mountain campus with great views, the personal tutor and the easy travel to Osaka, Kyoto and the rest of Japan."
   },
   {
    "name": "Nagoya University",
@@ -11993,7 +12398,16 @@ const REPORTS = {
      "text": "Without Japanese, the language barrier makes it hard to become friends with Japanese students.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.5,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.75,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 1500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1500,
+   "cost_text": "They praised the guaranteed and cheap university dorms (mostly under 2,500 DKK a month), cheap campus cafeterias, a helpful exchange office and an easy social life with dorm neighbours."
   },
   {
    "name": "KIMEP University",
@@ -12067,11 +12481,20 @@ const REPORTS = {
      "text": "Medical documents such as a chest X-ray had to be obtained after arrival, though the buddy group helped.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 5.0,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 3.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "The on-campus dorm cost 1,500-2,000 DKK and total costs were 3,000-4,000 DKK a month."
   },
   {
    "name": "KDI School of Public Policy and Management",
-   "country": "Korea, Republic of",
+   "country": "South Korea",
    "report_count": 5,
    "recommend_yes": 4,
    "recommend_total": 4,
@@ -12287,11 +12710,20 @@ const REPORTS = {
      "text": "The school is in Sejong rather than Seoul, a quieter city that is very different.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.4,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.8,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 1500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1500,
+   "cost_text": "Monthly costs were about 2,000-5,000 DKK including a cheap campus dorm."
   },
   {
    "name": "Korea University",
-   "country": "Korea, Republic of",
+   "country": "South Korea",
    "report_count": 9,
    "recommend_yes": 9,
    "recommend_total": 9,
@@ -12743,11 +13175,20 @@ const REPORTS = {
      "text": "Professors did not answer emails, so contacting the teaching assistant was necessary.",
      "semester": "Spring 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.67,
+   "paperwork_problems": 7,
+   "paperwork_per_report": 0.78,
+   "social_problems": 4,
+   "social_mentions": 2,
+   "rent_dkk": 2750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2750,
+   "cost_text": "Typical monthly costs were 5,000-7,000 DKK (range 2,000 to over 7,000), with rent of about 1,500-3,500 DKK."
   },
   {
    "name": "Kyung Hee University",
-   "country": "Korea, Republic of",
+   "country": "South Korea",
    "report_count": 2,
    "recommend_yes": 2,
    "recommend_total": 2,
@@ -12880,11 +13321,20 @@ const REPORTS = {
      "text": "Dorm roommates are paired by nationality, and master's students may face a large age gap.",
      "semester": "Autumn 2023"
     }
-   ]
+   ],
+   "problems_per_report": 6.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.5,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": 1500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1500,
+   "cost_text": "Dorm rent was under 2,000 DKK a month; total monthly costs were 3,000-4,000 DKK for one student and over 7,000 DKK for the other."
   },
   {
    "name": "Seoul National University",
-   "country": "Korea, Republic of",
+   "country": "South Korea",
    "report_count": 4,
    "recommend_yes": 4,
    "recommend_total": 4,
@@ -13118,7 +13568,16 @@ const REPORTS = {
      "text": "All classes were online for the whole semester during that period.",
      "semester": "Autumn 2020"
     }
-   ]
+   ],
+   "problems_per_report": 5.25,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 1.0,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 2250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2250,
+   "cost_text": "Campus dorms cost under 1,500 DKK a month, while private housing cost 3,000-5,000 DKK; total monthly costs ranged from 2,000-3,000 DKK to over 7,000 DKK."
   },
   {
    "name": "Rigas Tehniska Universitate",
@@ -13256,7 +13715,16 @@ const REPORTS = {
      "text": "It was hard to integrate with Latvian students, many of whom are not comfortable speaking English.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 5.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 2250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2250,
+   "cost_text": "Total costs were 4,000-5,000 DKK a month, with rent around 2,000-2,500 DKK."
   },
   {
    "name": "Lietuvos sporto universitetas",
@@ -13320,7 +13788,16 @@ const REPORTS = {
      "text": "Interaction with local students was limited because they studied in Lithuanian.",
      "semester": "Autumn 2023"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Living is cheap: under 1,500 DKK for a dorm room and 2,000-3,000 DKK a month in total."
   },
   {
    "name": "Vilniaus Universitetas",
@@ -13561,7 +14038,16 @@ const REPORTS = {
      "text": "The academic level was lower than at AU, leaving more free time than expected.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 3.2,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.2,
+   "social_problems": 3,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Monthly costs ranged from 3,000-4,000 DKK for students in the dorms to over 7,000 DKK for those in private co-living."
   },
   {
    "name": "The University of Nottingham, Malaysia Campus",
@@ -13624,7 +14110,16 @@ const REPORTS = {
      "text": "All exams are handwritten and closed book.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "They enjoyed the people, the campus environment and a very good social life, and living was cheap at 2,000-3,000 DKK a month."
   },
   {
    "name": "Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)",
@@ -13779,7 +14274,16 @@ const REPORTS = {
      "text": "Courses rely heavily on group work and a lot of homework during the semester.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.25,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.75,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Typical monthly costs were 5,000-7,000 DKK including rent, though one student spent under 2,000 DKK."
   },
   {
    "name": "Universidad Anáhuac Mayab",
@@ -14025,7 +14529,16 @@ const REPORTS = {
      "text": "It is easy to end up in an international bubble because many Mexican students speak little English.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 4.5,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 1.25,
+   "social_problems": 2,
+   "social_mentions": 0,
+   "rent_dkk": 3000,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3000,
+   "cost_text": "Monthly costs were mostly 4,000-6,000 DKK, with rent around 2,000-4,000 DKK."
   },
   {
    "name": "Erasmus Universiteit Rotterdam",
@@ -14621,7 +15134,16 @@ const REPORTS = {
      "text": "Social contact was difficult when studying online from another country.",
      "semester": "Autumn 2020"
     }
-   ]
+   ],
+   "problems_per_report": 2.67,
+   "paperwork_problems": 6,
+   "paperwork_per_report": 0.33,
+   "social_problems": 8,
+   "social_mentions": 2,
+   "rent_dkk": 4500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4500,
+   "cost_text": "Almost every report warns about the Dutch housing crisis: university housing covers only some students and the private market is expensive, so total monthly costs were usually above 7,000 DKK."
   },
   {
    "name": "Auckland University of Technology",
@@ -14711,7 +15233,16 @@ const REPORTS = {
      "text": "Buses between campus and the city were frequent but inconsistent.",
      "semester": "Autumn 2023"
     }
-   ]
+   ],
+   "problems_per_report": 7.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 2.0,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Costs were over 7,000 DKK a month, with private rent of 4,500-5,000 DKK."
   },
   {
    "name": "University of Otago",
@@ -14854,7 +15385,16 @@ const REPORTS = {
      "text": "Had to adjust to internal assessment and assignments throughout the semester instead of only a final exam.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.33,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "UniFlats rent was 4,000-4,500 DKK a month, and total costs were 6,000 to over 7,000 DKK."
   },
   {
    "name": "BI Handelshøyskolen",
@@ -14992,7 +15532,16 @@ const REPORTS = {
      "text": "The introduction week was shortened during that period and most information was given online.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 2.0,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.6,
+   "social_problems": 2,
+   "social_mentions": 1,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent was usually 4,000-5,000+ DKK a month, with total costs of 6,000-7,000+ DKK."
   },
   {
    "name": "Høgskulen i Volda",
@@ -15180,7 +15729,16 @@ const REPORTS = {
      "text": "The academic level was lower than at AU, which felt a bit demotivating.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 2.75,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.5,
+   "social_problems": 2,
+   "social_mentions": 3,
+   "rent_dkk": 3000,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3000,
+   "cost_text": "Typical monthly costs were 3,000 to 7,000 DKK, with rent around 2,500 to 4,000 DKK."
   },
   {
    "name": "Høgskulen på Vestlandet",
@@ -15310,7 +15868,16 @@ const REPORTS = {
      "text": "Getting to know locals was harder than meeting international students.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 2.25,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 0.5,
+   "social_problems": 3,
+   "social_mentions": 1,
+   "rent_dkk": 2250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2250,
+   "cost_text": "Monthly costs were 3,000 to 5,000 DKK, with rent around 2,000 to 3,000 DKK."
   },
   {
    "name": "Universidad del Pacífico, Lima",
@@ -15374,7 +15941,16 @@ const REPORTS = {
      "text": "The campus area is not very interesting, and the recommended district is 40 to 50 minutes away by bus.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 2750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2750,
+   "cost_text": "Monthly costs were 5,000 to 6,000 DKK, with rent of 2,500 to 3,000 DKK."
   },
   {
    "name": "Uniwersytet Im. Adama Mickiewicza",
@@ -15400,7 +15976,16 @@ const REPORTS = {
     }
    ],
    "semesters": [],
-   "problems": []
+   "problems": [],
+   "problems_per_report": 0.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 3,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Living was cheap: under 1,500 DKK a month for a campus dorm and 3,000 to 4,000 DKK in total."
   },
   {
    "name": "Universidade Católica Portuguesa",
@@ -15541,7 +16126,16 @@ const REPORTS = {
      "text": "Made no Portuguese friends, as locals already had their own groups.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 2.75,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.25,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Rent was 3,500-5,000+ DKK a month and total costs mostly 5,000-6,000 DKK."
   },
   {
    "name": "Universidade de Lisboa",
@@ -15722,7 +16316,16 @@ const REPORTS = {
      "text": "The university had very few dorm rooms, so housing was found through a recommended private company.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.25,
+   "social_problems": 3,
+   "social_mentions": 1,
+   "rent_dkk": 4875,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4875,
+   "cost_text": "Rent was 4,000-5,000+ DKK a month, and total costs were 5,000-7,000+ DKK."
   },
   {
    "name": "Universidade do Porto",
@@ -16019,7 +16622,16 @@ const REPORTS = {
      "text": "Course descriptions were published rather late.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.67,
+   "social_problems": 4,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Rent ranged from 2,500 to over 5,000 DKK a month, with total costs mostly 5,000-7,000+ DKK."
   },
   {
    "name": "Nanyang Technological University",
@@ -16102,7 +16714,16 @@ const REPORTS = {
      "text": "Attendance is taken in every class and grades depend on midterms, participation and group projects, unlike in Denmark.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 3250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3250,
+   "cost_text": "Monthly costs were 6,000-7,000 DKK, with on-campus housing at 3,000-3,500 DKK."
   },
   {
    "name": "National University of Singapore",
@@ -16508,7 +17129,16 @@ const REPORTS = {
      "text": "Got only one of ten requested courses in the first round, which delayed both course registration and housing.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 2.6,
+   "paperwork_problems": 6,
+   "paperwork_per_report": 0.6,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 3500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3500,
+   "cost_text": "Monthly costs were reported at 3,000-7,000 DKK, with on-campus rent of about 2,000-5,000 DKK."
   },
   {
    "name": "Singapore Management University",
@@ -16608,7 +17238,16 @@ const REPORTS = {
      "text": "Bidding for courses with virtual dollars was stressful the first time.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 2.33,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Monthly costs were 6,000 DKK to more than 7,000 DKK, with rent above 5,000 DKK."
   },
   {
    "name": "University of Ljubljana",
@@ -17074,7 +17713,16 @@ const REPORTS = {
      "text": "Did not become close with Slovenian classmates.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 3.08,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.33,
+   "social_problems": 7,
+   "social_mentions": 2,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Total monthly costs were mostly 4,000-7,000 DKK, with rent around 3,000-4,500 DKK (a university dorm room was 1,500-2,000 DKK)."
   },
   {
    "name": "Autonomous University of Madrid",
@@ -17149,7 +17797,16 @@ const REPORTS = {
      "text": "Local students were not very open in class, so contact had to be initiated by the student.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 5.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 1,
+   "social_mentions": 2,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Rent in the university-linked residence was above 5,000 DKK a month."
   },
   {
    "name": "Charles III University of Madrid",
@@ -17815,7 +18472,16 @@ const REPORTS = {
      "text": "Testing positive for an illness at Christmas prevented a planned return to Madrid for New Year, and masks were required in class.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.47,
+   "paperwork_problems": 12,
+   "paperwork_per_report": 0.71,
+   "social_problems": 7,
+   "social_mentions": 2,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent was typically 4,000 to 5,000 DKK a month and total costs usually above 7,000 DKK."
   },
   {
    "name": "Institut Barcelona d’Estudis Internacionals, Fundacio Privada",
@@ -17944,7 +18610,16 @@ const REPORTS = {
      "text": "There was little contact with local students, as most students at IBEI are international.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 5.5,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 1.0,
+   "social_problems": 2,
+   "social_mentions": 1,
+   "rent_dkk": 5125,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5125,
+   "cost_text": "Barcelona is expensive: rent was 4,500 DKK or more and total monthly costs 6,000-7,000+ DKK."
   },
   {
    "name": "Karlstad University",
@@ -18047,7 +18722,16 @@ const REPORTS = {
      "text": "There was little integration with local students.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.5,
+   "social_problems": 1,
+   "social_mentions": 3,
+   "rent_dkk": 3500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3500,
+   "cost_text": "Rent was 3,000-4,000 DKK and total monthly costs 4,000-6,000 DKK."
   },
   {
    "name": "Karolinska Institute",
@@ -18445,7 +19129,16 @@ const REPORTS = {
      "text": "The courses demand a lot of work, so it is not a relaxed semester.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 2.82,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 0.27,
+   "social_problems": 4,
+   "social_mentions": 0,
+   "rent_dkk": 4250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4250,
+   "cost_text": "Housing through KI Housing is easy to get and usually costs 4,000-5,000 DKK a month, with total monthly costs of 5,000 to over 7,000 DKK."
   },
   {
    "name": "Eidgenössische Technische Hochschule (ETH) Zürich",
@@ -18697,7 +19390,16 @@ const REPORTS = {
      "text": "Exams overlapping with the next Aarhus semester had to be moved earlier or taken as distance exams, which must be arranged early.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.2,
+   "social_problems": 4,
+   "social_mentions": 0,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent was typically 3,500-5,000+ DKK a month, with total costs mostly 5,000-7,000+ DKK."
   },
   {
    "name": "Universität Basel",
@@ -18753,7 +19455,16 @@ const REPORTS = {
      "text": "The host university offered housing guidance, but it was not very helpful.",
      "semester": "Autumn 2022"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Switzerland is expensive: rent was over 5,000 DKK and total costs over 7,000 DKK a month."
   },
   {
    "name": "Universität Bern",
@@ -18818,7 +19529,16 @@ const REPORTS = {
      "text": "Getting to know Swiss students was harder than meeting other internationals.",
      "semester": "Spring 2022"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 1,
+   "social_mentions": 3,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "It is costly: rent over 5,000 DKK and total costs over 7,000 DKK a month."
   },
   {
    "name": "National Chengchi University",
@@ -18923,7 +19643,16 @@ const REPORTS = {
      "text": "The campus is outside downtown Taipei, so the metro is needed to get into town.",
      "semester": "Spring 2023"
     }
-   ]
+   ],
+   "problems_per_report": 4.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 2.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 1250,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1250,
+   "cost_text": "Monthly costs were 2,000-3,000 DKK, with on-campus housing under 1,500 DKK."
   },
   {
    "name": "National Taiwan University",
@@ -19082,7 +19811,16 @@ const REPORTS = {
      "text": "The university did nothing to help students socialise, and the student was the only exchange student in class with locals reluctant to speak English.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.67,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.33,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "Monthly costs were 2,000-6,000 DKK, with dorm rent of 1,500-2,500 DKK."
   },
   {
    "name": "Chulalongkorn University",
@@ -19241,7 +19979,16 @@ const REPORTS = {
      "text": "Buses are unreliable and the heat makes walking more than 15 minutes hard.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.67,
+   "paperwork_problems": 5,
+   "paperwork_per_report": 1.67,
+   "social_problems": 2,
+   "social_mentions": 0,
+   "rent_dkk": 2750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 2750,
+   "cost_text": "Rent was 2,500-4,000 DKK a month and total monthly costs 3,000-6,000 DKK."
   },
   {
    "name": "Thammasat University",
@@ -19427,7 +20174,16 @@ const REPORTS = {
      "text": "There was limited contact with local students.",
      "semester": "Autumn 2024"
     }
-   ]
+   ],
+   "problems_per_report": 4.5,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 1.5,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 1750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 1750,
+   "cost_text": "Rent was 1,500-2,000 DKK a month and total monthly costs 3,000-5,000 DKK."
   },
   {
    "name": "Bogaziçi Üniversitesi",
@@ -19612,7 +20368,16 @@ const REPORTS = {
      "text": "Commuting from popular areas to campus took one to one and a half hours.",
      "semester": "Autumn 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.5,
+   "paperwork_problems": 0,
+   "paperwork_per_report": 0.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 3500,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3500,
+   "cost_text": "Housing ran about 3,000 to 4,000 DKK a month and total costs about 5,000 to 7,000 DKK."
   },
   {
    "name": "Koc University",
@@ -19820,7 +20585,16 @@ const REPORTS = {
      "text": "Course places were limited, so students had to be quick to get the courses they wanted.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 4.67,
+   "paperwork_problems": 3,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 3000,
+   "rent_censored": false,
+   "monthly_cost_dkk": 3000,
+   "cost_text": "Total costs were about 4,000 to 6,000 DKK a month."
   },
   {
    "name": "Sabanci Üniversitesi",
@@ -19898,7 +20672,16 @@ const REPORTS = {
      "text": "Academically it was the hardest semester the student had ever had.",
      "semester": null
     }
-   ]
+   ],
+   "problems_per_report": 2.5,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 0.5,
+   "social_problems": 1,
+   "social_mentions": 0,
+   "rent_dkk": null,
+   "rent_censored": false,
+   "monthly_cost_dkk": null,
+   "cost_text": "Total costs were reported at 4,000 to 5,000 DKK and over 7,000 DKK a month."
   },
   {
    "name": "Aberystwyth University",
@@ -20156,7 +20939,16 @@ const REPORTS = {
      "text": "University accommodation cannot be paid monthly; the whole stay had to be paid in one payment in February.",
      "semester": "Spring 2026"
     }
-   ]
+   ],
+   "problems_per_report": 3.8,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 0.8,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Rent was 2,500 to over 5,000 DKK a month and total costs mostly 4,000-6,000 DKK."
   },
   {
    "name": "Bath Spa University",
@@ -20213,7 +21005,16 @@ const REPORTS = {
      "text": "With teaching mainly online during that period and living off campus, it was hard to get to know local classmates.",
      "semester": "Autumn 2021"
     }
-   ]
+   ],
+   "problems_per_report": 3.0,
+   "paperwork_problems": 2,
+   "paperwork_per_report": 2.0,
+   "social_problems": 1,
+   "social_mentions": 1,
+   "rent_dkk": 4750,
+   "rent_censored": false,
+   "monthly_cost_dkk": 4750,
+   "cost_text": "Monthly costs were 6,000-7,000 DKK, with a private room at 4,500-5,000 DKK."
   },
   {
    "name": "Centenary College of Louisiana",
@@ -20295,7 +21096,16 @@ const REPORTS = {
      "text": "The administration was lacking, with no budget for exchange students and no representative after the previous one left.",
      "semester": "Spring 2024"
     }
-   ]
+   ],
+   "problems_per_report": 6.0,
+   "paperwork_problems": 1,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 2,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Dorm rent was above 5,000 DKK and total costs above 7,000 DKK a month."
   },
   {
    "name": "Georgia State University",
@@ -20484,7 +21294,16 @@ const REPORTS = {
      "text": "Most off-campus leases require an American guarantor, which is hard for international students, and having an own lease brought some issues.",
      "semester": "Spring 2025"
     }
-   ]
+   ],
+   "problems_per_report": 3.5,
+   "paperwork_problems": 4,
+   "paperwork_per_report": 1.0,
+   "social_problems": 0,
+   "social_mentions": 1,
+   "rent_dkk": 5500,
+   "rent_censored": true,
+   "monthly_cost_dkk": 5500,
+   "cost_text": "Everyone spent over 7,000 DKK a month, with rent above 5,000 DKK."
   }
  ]
 };

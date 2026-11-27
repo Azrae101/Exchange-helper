@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where to go – Exchange Helper</title>
+  <meta name="description" content="Rank exchange destinations by popularity, rating, social life, paperwork and cost, using what Aarhus University students wrote in their travel reports.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --bar:#2a7f6f; --barbg:#e3eaf2; --focus:#f4d35e; color-scheme: light; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --bar:#5cc3ad; --barbg:#2a3949; --focus:#8a7420; color-scheme: dark; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:1.0625rem/1.55 "Atkinson Hyperlegible", system-ui, sans-serif; }
+    h1,h2,.brand,.val { font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; margin:0; line-height:1.1; }
+    a { color:inherit; } p { margin:0; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--focus); outline-offset:3px; border-radius:3px; }
+    .wrap { max-width:62rem; margin:0 auto; padding:0 clamp(1.1rem,4vw,3rem); }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding-block:1.25rem; }
+    .brand { font-size:1.45rem; font-weight:700; text-decoration:none; }
+    .top nav { display:flex; gap:1.4rem; flex-wrap:wrap; } .top nav a { text-decoration:none; } .top nav a:hover, .top nav a[aria-current] { text-decoration:underline; text-underline-offset:5px; }
+    h1 { font-size:clamp(2.2rem,5vw,3.6rem); font-weight:800; letter-spacing:-.02em; margin-top:clamp(1.5rem,4vw,3rem); }
+    .lede { color:var(--muted); max-width:42rem; margin-top:1rem; font-size:1.12rem; }
+    .controls { margin-top:2rem; display:grid; gap:1rem; position:sticky; top:0; background:var(--paper); padding-block:.9rem; border-bottom:1px solid var(--line); z-index:2; }
+    .row { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+    .row > span { color:var(--muted); font-size:.95rem; margin-right:.4rem; }
+    .chip { font:inherit; font-weight:700; padding:.5rem .95rem; border-radius:999px; border:2px solid var(--ink); background:transparent; color:var(--ink); cursor:pointer; }
+    .chip[aria-pressed="true"] { background:var(--ink); color:var(--paper); }
+    label.check { display:flex; gap:.5rem; align-items:center; color:var(--muted); font-size:.95rem; margin-left:auto; }
+    .why { margin-top:1.4rem; color:var(--muted); max-width:46rem; }
+    ol.list { list-style:none; margin:1rem 0 0; padding:0; counter-reset:r; }
+    ol.list li { counter-increment:r; display:grid; grid-template-columns:2.6rem minmax(0,1fr) minmax(8rem,14rem); gap:1rem; align-items:center; padding:1.05rem 0; border-top:1px solid var(--line); }
+    ol.list li::before { content:counter(r); font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1.5rem; color:var(--muted); text-align:right; }
+    .name { font-weight:700; font-size:1.12rem; overflow-wrap:anywhere; } .country { color:var(--muted); font-weight:400; }
+    .facts { color:var(--muted); font-size:.93rem; margin-top:.2rem; } .facts b { color:var(--ink); }
+    .meter .val { font-weight:800; font-size:1.25rem; } .meter .val small { font-family:"Atkinson Hyperlegible",sans-serif; font-weight:400; font-size:.85rem; color:var(--muted); }
+    .track { height:.55rem; background:var(--barbg); border-radius:3px; margin-top:.4rem; overflow:hidden; } .fill { height:100%; background:var(--bar); border-radius:3px; }
+    .empty, .hidden-note { color:var(--muted); padding:2rem 0; }
+    footer { border-top:1px solid var(--line); margin-top:3rem; padding-block:2rem 3rem; color:var(--muted); font-size:.92rem; } footer p { max-width:50rem; } footer p + p { margin-top:.6rem; }
+    @media (max-width:40rem) { ol.list li { grid-template-columns:2rem minmax(0,1fr); } .meter { grid-column:2; } label.check { margin-left:0; } .controls { position:static; } }
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="index.html">Exchange Helper</a>
+    <nav aria-label="Main">
+      <a href="home.html#exchanges">Guides</a>
+      <a href="destinations.html" aria-current="page">Where to go</a>
+      <a href="home.html#plan">Plan my exchange</a>
+      <a href="home.html#matcher">Course matcher</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <h1>Where to go</h1>
+    <p class="lede" id="lede">Pick what matters most and see which universities and countries come out on top, based on what Aarhus University students wrote after their exchange.</p>
+
+    <div class="controls">
+      <div class="row" role="group" aria-label="Rank by" id="metrics"><span>Rank by</span></div>
+      <div class="row">
+        <div class="row" role="group" aria-label="Group by" id="views"><span>Show</span></div>
+        <label class="check"><input type="checkbox" id="small"> Include places with fewer than 3 reports</label>
+      </div>
+    </div>
+
+    <p class="why" id="why" aria-live="polite"></p>
+    <ol class="list" id="list"></ol>
+    <p class="hidden-note" id="hidden"></p>
+  </main>
+
+  <footer class="wrap">
+    <p><strong>How to read this.</strong> Every figure comes from student travel reports, so places with few reports can look better or worse than they are. By default we only rank places with at least 3 reports, and ratings and problem rates are pulled toward the average for small samples, so a place with many reports can rank just above one with a slightly better raw figure.</p>
+    <p>Cost is typical monthly rent from the housing entries in the reports, not total living costs. “5,000+” means students reported more than 5,000 DKK, so the real figure may be higher. Check the guide and your international office before you decide.</p>
+    <p><a href="home.html#exchanges">Read the full report summaries</a> · <a href="index.html">What Exchange Helper is</a></p>
+  </footer>
+
+  <script src="data/reports.js"></script>
+  <script>
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+    const fmt = (n) => Math.round(n).toLocaleString("en");
+    const MIN = 3, K = 3; // minimum reports to rank, and how strongly small samples are pulled toward the average
+
+    const reportsWith = (u, test) => new Set(u.problems.filter(test).map((p) => p.report)).size;
+    const PAPER = new Set(["documents","visa","application","host-contact","english-test","preapproval","recognition","transcript"]);
+
+    // One record per university, with everything the rankings need.
+    const unis = REPORTS.universities.map((u) => ({
+      name: u.name, country: u.country, n: u.report_count, yes: u.recommend_yes, rated: u.recommend_total,
+      paper: u.paperwork_problems, socialReports: reportsWith(u, (p) => p.category === "social"),
+      praise: u.social_mentions, cost: u.monthly_cost_dkk, capped: u.rent_censored, costText: u.cost_text,
+    }));
+    const sum = (a, f) => a.reduce((t, x) => t + f(x), 0);
+    const median = (a) => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+
+    const byCountry = {};
+    unis.forEach((u) => (byCountry[u.country] ||= []).push(u));
+    const countries = Object.entries(byCountry).map(([c, us]) => {
+      const costs = us.filter((u) => u.cost).map((u) => u.cost);
+      return { name: c, country: `${us.length} ${us.length === 1 ? "university" : "universities"}`, n: sum(us, (u) => u.n),
+        yes: sum(us, (u) => u.yes), rated: sum(us, (u) => u.rated), paper: sum(us, (u) => u.paper),
+        socialReports: sum(us, (u) => u.socialReports), praise: sum(us, (u) => u.praise),
+        cost: costs.length ? median(costs) : null, capped: costs.length && median(costs) >= 5000 };
+    });
+
+    const avg = (rows, num, den) => sum(rows, num) / Math.max(1, sum(rows, den));
+    const smooth = (x, n, prior) => (x + K * prior) / (n + K);
+
+    // Each metric returns { score, better } for a row: lower score ranks higher when asc is true.
+    const METRICS = {
+      popular: { label: "Most popular", asc: false, why: "Ranked by how many students wrote a travel report about the place.",
+        score: (r) => r.n, value: (r) => `${r.n}<small> reports</small>`, fact: "n" },
+      rated: { label: "Highest rated", asc: false, why: "Ranked by the share of students who would recommend the place. Places with few reports are pulled toward the average so one happy student doesn’t put a place first.",
+        score: (r, g) => smooth(r.yes, r.rated, g.rec), value: (r) => `${r.rated ? Math.round(100 * r.yes / r.rated) : 0}%<small> would recommend</small>`, fact: "rec" },
+      social: { label: "Best social life", asc: true, why: "Ranked by how rarely students wrote that it was hard to meet people, with praise for the social side as the tie-break. Fewer complaints is not the same as a wild social scene.",
+        score: (r, g) => smooth(r.socialReports, r.n, g.soc) - r.praise * 1e-4, value: (r) => `${Math.round(100 * r.socialReports / r.n)}%<small> had trouble meeting people</small>`, fact: "soc" },
+      paper: { label: "Easiest paperwork", asc: true, why: "Ranked by paperwork problems per report: documents, visa, application, waiting for the host, pre-approval, credit recognition and transcripts.",
+        score: (r, g) => smooth(r.paper, r.n, g.paper), value: (r) => `${(r.paper / r.n).toFixed(1)}<small> problems per report</small>`, fact: "paper" },
+      cheap: { label: "Cheapest", asc: true, why: "Ranked by typical monthly rent in DKK from the housing entries. This is rent only. Places where students reported more than 5,000 DKK are grouped at the end.",
+        score: (r) => r.cost, value: (r) => r.capped ? `5,000+<small> DKK rent a month</small>` : `~${fmt(r.cost)}<small> DKK rent a month</small>`, fact: "cost", need: (r) => r.cost != null },
+    };
+
+    let metric = "popular", view = "unis", includeSmall = false;
+
+    function render() {
+      const rows = view === "unis" ? unis : countries;
+      const g = { rec: avg(rows, (r) => r.yes, (r) => r.rated), soc: avg(rows, (r) => r.socialReports, (r) => r.n), paper: avg(rows, (r) => r.paper, (r) => r.n) };
+      const M = METRICS[metric];
+      document.getElementById("why").textContent = M.why;
+      const pool = rows.filter((r) => (M.need ? M.need(r) : true));
+      const shown = pool.filter((r) => includeSmall || r.n >= MIN);
+      const sign = M.asc ? 1 : -1;
+      shown.sort((a, b) => sign * (M.score(a, g) - M.score(b, g)) || b.n - a.n || a.name.localeCompare(b.name));
+
+      const scores = shown.map((r) => M.score(r, g)), lo = Math.min(...scores), hi = Math.max(...scores);
+      const goodness = (s) => hi === lo ? 1 : M.asc ? (hi - s) / (hi - lo) : (s - lo) / (hi - lo);
+      const list = document.getElementById("list");
+      list.innerHTML = shown.length ? shown.map((r) => `
+        <li>
+          <div>
+            <div class="name">${esc(r.name)} <span class="country">${esc(r.country)}</span></div>
+            <p class="facts">${facts(r)}</p>
+          </div>
+          <div class="meter"><div class="val">${M.value(r)}</div>
+            <div class="track" aria-hidden="true"><div class="fill" style="width:${Math.max(6, Math.round(100 * goodness(M.score(r, g))))}%"></div></div></div>
+        </li>`).join("") : `<li class="empty">Nothing to rank here yet. Try including places with fewer than 3 reports.</li>`;
+
+      const hiddenN = pool.length - shown.length;
+      document.getElementById("hidden").textContent = hiddenN > 0
+        ? `${hiddenN} ${view === "unis" ? "universities" : "countries"} with fewer than ${MIN} reports are hidden. Tick the box above to include them.` : "";
+    }
+
+    function facts(r) {
+      const f = [`<b>${r.n}</b> ${r.n === 1 ? "report" : "reports"}`];
+      if (r.rated) f.push(`<b>${Math.round(100 * r.yes / r.rated)}%</b> recommend`);
+      f.push(`<b>${(r.paper / r.n).toFixed(1)}</b> paperwork problems each`);
+      f.push(r.cost ? `rent <b>${r.capped ? "5,000+" : "~" + fmt(r.cost)}</b> DKK` : "no rent reported");
+      return f.join(" · ");
+    }
+
+    function chips(id, items, current, onPick) {
+      const box = document.getElementById(id);
+      Object.entries(items).forEach(([key, label]) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "chip"; b.textContent = label; b.dataset.key = key;
+        b.setAttribute("aria-pressed", String(key === current));
+        b.addEventListener("click", () => { box.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b))); onPick(key); render(); });
+        box.appendChild(b);
+      });
+    }
+
+    document.getElementById("lede").textContent =
+      `Pick what matters most and see which universities and countries come out on top, based on ${sum(unis, (u) => u.n)} travel reports about ${unis.length} universities in ${countries.length} countries.`;
+    chips("metrics", Object.fromEntries(Object.entries(METRICS).map(([k, m]) => [k, m.label])), metric, (k) => { metric = k; });
+    chips("views", { unis: "Universities", countries: "Countries" }, view, (k) => { view = k; });
+    document.getElementById("small").addEventListener("change", (e) => { includeSmall = e.target.checked; render(); });
+    render();
+  </script>
+</body>
+</html>
