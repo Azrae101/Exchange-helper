@@ -309,6 +309,7 @@ function route() {
   else if (head === "about") renderAbout(rest[0]);
   else if (head === "plan") renderPlan(rest[0]);
   else if (head === "camps") renderCamps();
+  else if (head === "coming-soon") renderSoon();
   else renderGuides();
   previousHash = hash;
 }
@@ -354,6 +355,8 @@ function renderGuides() {
     <p class="hint hub-links"><a href="#reports">Which host courses got recognised as what?</a> ·
       <a href="#camps">Looking for camps and summer schools?</a> ·
       <a href="#about">Where this comes from</a></p>
+    <p class="soon-strip"><span class="tag tag-urgent">Coming soon</span>
+      <span>Ask Exchange Helper and an AI Wiki Editor are planned, not available yet. <a href="#coming-soon">Read more and try the demo</a></span></p>
     <p id="hub-status" class="hint" aria-live="polite"></p>
     <div id="hub-results"></div>
     <p class="contribute-cta">Back from an exchange? <a href="#share">Share what you learned</a>. It takes about ten minutes.</p>`;
@@ -1074,6 +1077,161 @@ function renderPlan(arg) {
     renderPlan();
   });
   if (arg && !arg.startsWith("dest-")) scrollToAnchor(arg);
+}
+
+// ---------- Coming soon: planned AI features (nothing here uses AI) ----------
+// How many reports mention each problem category, across all universities
+function categoryCounts() {
+  const counts = {};
+  reportUnis().forEach((r) => (r.problems || []).forEach((p) => {
+    (counts[p.category] ||= new Set()).add(r.name + "#" + p.report);
+  }));
+  return Object.entries(counts).map(([category, s]) => ({ category, label: (CATEGORY_INFO[category] || [category])[0], count: s.size }))
+    .sort((a, b) => b.count - a.count);
+}
+
+// The demo chat: every answer is written here in advance, filled in with numbers from data/reports.js
+function chatAnswers() {
+  const unis = reportUnis();
+  const total = unis.reduce((n, u) => n + u.report_count, 0);
+  const pct = (n) => Math.round((n / total) * 100);
+  const cat = (c) => categoryCounts().find((x) => x.category === c) || { count: 0 };
+  const top = categoryCounts().slice(0, 3);
+  const loved = unis.filter((u) => u.report_count >= 5 && u.recommend_total)
+    .sort((a, b) => b.recommend_yes / b.recommend_total - a.recommend_yes / a.recommend_total || b.report_count - a.report_count).slice(0, 5);
+  const courses = unis.reduce((n, u) => n + u.courses.length, 0);
+  return {
+    start: {
+      q: "How early should I start?",
+      a: `<p>Earlier than you think. In the one exchange we have exact dates for, the application at home went in
+          <strong>about 17 months</strong> before the semester started, and the host application about 6 months before.</p>
+          <p>Your own deadlines are set by your home university and the host, so check them there.</p>
+          <p><a href="#plan">Open Plan my exchange</a> to see every step with suggested dates.</p>`,
+      next: ["problems", "courses", "reliable"],
+    },
+    problems: {
+      q: "What goes wrong most often?",
+      a: `<p>Across all ${total} AU travel reports, the problems students mention most are:</p>
+          <ul>${top.map((c) => `<li><strong>${esc(c.label)}</strong>: ${c.count} reports (${pct(c.count)}%)</li>`).join("")}</ul>
+          <p>Each university page shows what went wrong there, stage by stage.</p>`,
+      next: ["housing", "visa", "recommend"],
+    },
+    recommend: {
+      q: "Which universities do students recommend most?",
+      a: `<p>Among universities with at least 5 travel reports, these have the highest share of students who would recommend them:</p>
+          <ul>${loved.map((u) => `<li><a href="${reportHref(u)}">${esc(u.name)}</a> (${esc(u.country)}): ${u.recommend_yes} of ${u.recommend_total}</li>`).join("")}</ul>
+          <p>A high score doesn't mean it fits you. Read what students said about courses and costs too.</p>`,
+      next: ["problems", "courses", "start"],
+    },
+    housing: {
+      q: "How do I find housing?",
+      a: `<p>Housing problems come up in <strong>${cat("housing").count} of ${total} reports (${pct(cat("housing").count)}%)</strong>,
+          ${top[0] && top[0].category === "housing" ? "more than any other problem" : "one of the most common problems"}:
+          for example high rent, living far from campus, or leases that couldn't be ended early.</p>
+          <p>Every university page lists where students lived and what they paid. Search “housing” on the
+          <a href="#exchanges">Exchanges page</a> to compare.</p>`,
+      next: ["visa", "money", "start"],
+    },
+    visa: {
+      q: "Do I need a visa?",
+      a: `<p>It depends on the country and your citizenship, so the embassy or the host university is the only reliable answer.</p>
+          <p>Visa trouble shows up in <strong>${cat("visa").count} reports</strong>: late documents from the host, embassy visits and health checks.
+          Start as soon as the host sends the documents.</p>
+          <p>The “Visa, insurance and moving” stage in <a href="#plan/visa-insurance-and-moving">Plan my exchange</a> shows what students ran into.</p>`,
+      next: ["start", "money", "reliable"],
+    },
+    money: {
+      q: "How do I pay for it?",
+      a: `<p>Look for grants early. In the example exchange, the student started 5 months before and wished they had started sooner.</p>
+          <p>Grants and funding come up in ${cat("funding").count} reports, and cost of living in ${cat("money").count}.
+          University pages show what students paid per month.</p>
+          <p><a href="#finder">Find opportunities</a> lists funded programmes.</p>`,
+      next: ["housing", "camps", "start"],
+    },
+    courses: {
+      q: "Will my courses be recognised?",
+      a: `<p>Get courses pre-approved at home before you go, and get more approved than you need. Course lists change.</p>
+          <p>The travel reports name <strong>${courses} courses</strong> and what they counted as.
+          <a href="#reports">Search them</a>, or try the <a href="#matcher">course matcher</a>.</p>`,
+      next: ["problems", "start", "reliable"],
+    },
+    camps: {
+      q: "What's the difference between an exchange and a camp?",
+      a: `<p>An exchange is a full semester at a partner university, usually with credits that count at home.
+          A camp or summer school lasts days or weeks, has its own application, and usually gives no credits.</p>
+          <p>See <a href="#camps">Camps and summer schools</a>.</p>`,
+      next: ["money", "start"],
+    },
+    reliable: {
+      q: "Can I trust this information?",
+      a: `<p>Travel report pages are AI summaries of what AU students wrote. No student has checked them, and they can be wrong.
+          Student guides are written from the author's own exchange. Every page says where it comes from and when it was last checked.</p>
+          <p>Read <a href="#about">How this wiki is maintained</a>, and always confirm deadlines with your international office.</p>`,
+      next: ["problems", "start"],
+    },
+  };
+}
+const CHAT_START = ["start", "problems", "recommend", "housing", "visa", "courses", "camps", "reliable"];
+
+function renderSoon() {
+  const answers = chatAnswers();
+  app.innerHTML = `
+    <div class="hero">
+      <h1>Coming soon</h1>
+      <p class="lede">Two features we're planning. Neither exists yet, and nothing on this page uses AI.</p>
+    </div>
+
+    <div class="soon-grid">
+      <article class="soon-card">
+        <p><span class="tag tag-urgent">Planned · not available yet</span></p>
+        <h2>AI Wiki Editor</h2>
+        <p>A tool for the people who maintain the wiki. It would help them:</p>
+        <ul>
+          <li>sort new information into the right university and stage</li>
+          <li>spot sections that may be out of date or that conflict with the travel reports</li>
+          <li>review student suggestions, confirmations and flags faster</li>
+        </ul>
+        <p class="hint">A person would still decide every change. Today, maintainers do all of this by hand:
+          see <a href="#about">How this wiki is maintained</a>.</p>
+      </article>
+
+      <article class="soon-card">
+        <p><span class="tag tag-urgent">Planned · not available yet</span></p>
+        <h2>Ask Exchange Helper</h2>
+        <p>An assistant that would answer your exchange questions and point you to the right travel reports, guides and stages.</p>
+        <p class="hint">Below is a demo of how it could feel. It has a fixed set of questions with pre-written answers.
+          You can't type, and it doesn't use AI.</p>
+      </article>
+    </div>
+
+    <section class="chat-demo" aria-labelledby="chat-title">
+      <div class="chat-head">
+        <h2 id="chat-title">Ask Exchange Helper</h2>
+        <span class="tag">Demo: pre-written answers, not AI</span>
+      </div>
+      <div class="chat-log" id="chat-log" aria-live="polite">
+        <div class="bubble bot"><p>Hi! I'm a demo of Ask Exchange Helper. Pick a question below.
+          The numbers in my answers come from the ${reportUnis().reduce((n, u) => n + u.report_count, 0)} AU travel reports on this site.</p></div>
+      </div>
+      <div class="chat-options" id="chat-options" role="group" aria-label="Questions you can ask"></div>
+    </section>`;
+
+  const log = document.getElementById("chat-log");
+  const options = document.getElementById("chat-options");
+  const showOptions = (keys, restart) => {
+    options.innerHTML = keys.map((k) => `<button type="button" class="chat-choice" data-q="${k}">${esc(answers[k].q)}</button>`).join("")
+      + (restart ? `<button type="button" class="chat-choice secondary" data-restart>See all questions</button>` : "");
+  };
+  options.addEventListener("click", (event) => {
+    const btn = event.target.closest("button");
+    if (!btn) return;
+    if (btn.hasAttribute("data-restart")) { showOptions(CHAT_START, false); return; }
+    const a = answers[btn.dataset.q];
+    log.insertAdjacentHTML("beforeend", `<div class="bubble you"><p>${esc(a.q)}</p></div><div class="bubble bot">${a.a}</div>`);
+    log.scrollTop = log.scrollHeight;
+    showOptions(a.next, true);
+  });
+  showOptions(CHAT_START, false);
 }
 
 // ---------- How this wiki is maintained ----------
