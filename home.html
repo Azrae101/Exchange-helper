@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Exchange Helper</title>
   <meta name="description" content="Guides, course matching and travel report summaries for students planning an exchange.">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-180.png">
+  <link rel="apple-touch-icon" href="img/favicon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    :root { --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --hero:#14233d; --hero-text:#eef3f9; --focus:#f4d35e; color-scheme: light; }
-    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --hero:#0b121b; --hero-text:#9fb0c3; --focus:#8a7420; color-scheme: dark; } }
+    :root { --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --hero:#14233d; --hero-text:#eef3f9; --focus:#f4d35e; --gutter:clamp(1.1rem,4vw,3rem); color-scheme: light; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --hero:#0b121b; --hero-text:#eef3f9; --focus:#8a7420; color-scheme: dark; } }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; } @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif; }
     h1, h2, h3, .brand { font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; line-height: 1.08; margin: 0; }
     a { color: inherit; } p { margin: 0; }
     a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 2px; }
-    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 3rem); }
+    .wrap { max-width: 68rem; margin: 0 auto; padding-inline: var(--gutter); }
     .hero { background: var(--hero); color: var(--hero-text); }
     .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding-block: 1.25rem; }
-    .brand { font-size: 1.45rem; font-weight: 700; text-decoration: none; }
+    .brand { font-size:0; text-decoration:none; color: inherit; }
+    .brand img { height:2.5rem; width:auto; display:block; }
     .top nav { display: flex; gap: 1.4rem; flex-wrap: wrap; align-items: center; }
     .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
     .top nav a.open { border: 2px solid currentColor; padding: .3rem .9rem; border-radius: 6px; font-weight: 700; }
@@ -31,7 +33,7 @@
 <body>
   <div class="hero">
     <header class="wrap top">
-      <a class="brand" href="index.html">Exchange Helper</a>
+      <a class="brand" href="index.html"><img src="img/logo.svg" alt="Exchange Helper"></a>
       <nav aria-label="Main">
         <a href="destinations.html">Where to go</a>
         <a href="#exchanges">Reviews</a>
@@ -46,8 +48,10 @@
   <main id="app"></main>
 
   <footer>
+   <div class="wrap">
     <p>Prototype for Business Development Lab. Guides are written by students, not universities. Always check with your international office.</p>
     <p><a href="index.html">What is Exchange Helper?</a> · <a href="#about">How this wiki is maintained</a> · <a href="#coming-soon">Coming soon</a> · <a id="feedback-link" href="#">Tell us what's missing</a></p>
+   </div>
   </footer>
 
   <script src="data/guides.js"></script>

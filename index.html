@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Exchange Helper – what goes wrong on exchange, and how to avoid it</title>
   <meta name="description" content="9 in 10 Aarhus University students would recommend their exchange. We read 453 travel reports to help you plan an exchange that goes as well as theirs.">
-  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-180.png">
+  <link rel="apple-touch-icon" href="img/favicon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
@@ -14,21 +15,24 @@
       --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --focus:#f4d35e;
       --hero:#14233d; --hero-text:#eef3f9; --hero-muted:#a9b9cd; --idle:#2e4466; --yes:#5cc3ad; --good:#2a7f6f;
       --dot:#c9d4e0; --on:#c27c0e; --blk:#a4161a;
+      --c-housing:#c27c0e; --c-courses:#a4161a; --c-admin:#2a7f6f; --cta-bg:#1d3557; --cta-text:#eef3f9;
+      --gutter:clamp(1.1rem,4vw,3rem);
       color-scheme: light;
     }
-    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --focus:#8a7420; --hero:#0b121b; --hero-text:#9fb0c3; --hero-muted:#6b7f99; --idle:#25354b; --good:#5cc3ad; --dot:#2f3f52; --on:#e3a23b; --blk:#ff6b6b; color-scheme: dark; } }
+    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --focus:#8a7420; --hero:#0b121b; --hero-text:#eef3f9; --hero-muted:#a9b9cd; --idle:#25354b; --good:#5cc3ad; --dot:#2f3f52; --on:#e3a23b; --blk:#ff6b6b; --c-housing:#e3a23b; --c-courses:#ff7b7b; --c-admin:#5cc3ad; --cta-bg:#1f3556; --cta-text:#eef3f9; color-scheme: dark; } }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; } @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
     body { margin:0; background:var(--paper); color:var(--ink); font:1.0625rem/1.6 "Atkinson Hyperlegible", system-ui, sans-serif; }
     h1,h2,h3,.brand,.big { font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; line-height:1.06; margin:0; }
     a { color:inherit; } p { margin:0; }
     a:focus-visible, button:focus-visible { outline:3px solid var(--focus); outline-offset:3px; border-radius:4px; }
-    .wrap { max-width:68rem; margin:0 auto; padding:0 clamp(1.1rem,4vw,3rem); }
+    .wrap { max-width:68rem; margin:0 auto; padding:0 var(--gutter); }
 
     /* Hero: dark panel, one dot per student */
     .hero { background:var(--hero); color:var(--hero-text); }
     .top { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding-block:1.25rem; }
-    .brand { font-size:1.45rem; font-weight:700; text-decoration:none; }
+    .brand { font-size:0; }
+    .brand img { height:2.5rem; width:auto; display:block; }
     .top nav { display:flex; gap:1.4rem; flex-wrap:wrap; align-items:center; }
     .top nav a { text-decoration:none; } .top nav a:hover { text-decoration:underline; text-underline-offset:5px; }
     .top nav a.open { border:2px solid currentColor; padding:.3rem .9rem; border-radius:6px; font-weight:700; }
@@ -67,20 +71,28 @@
     .fix h3 { font-size:1.3rem; margin-top:.4rem; } .fix .what { color:var(--muted); margin-top:.5rem; max-width:30rem; }
     .fix ul { list-style:none; margin:0; padding:0; display:grid; gap:1.25rem; }
     .fix li a.tool { font-family:"Bricolage Grotesque",sans-serif; font-size:1.35rem; font-weight:700; text-decoration:none; border-bottom:3px solid var(--c); }
-    .fix li a.tool:hover { background:var(--c); color:#fff; }
+    .fix li a.tool:hover { background:var(--c); color:var(--paper); }
     .fix li p { color:var(--muted); margin-top:.35rem; max-width:34rem; }
 
-    .cta { background:var(--ink); color:var(--paper); }
+    .cta { background:var(--cta-bg); color:var(--cta-text); }
     .cta h2 { max-width:18ch; } .cta p { margin-top:1rem; max-width:36rem; opacity:.85; }
     .actions { display:flex; flex-wrap:wrap; gap:1rem; margin-top:2rem; }
     .button { display:inline-block; padding:.9rem 1.5rem; border-radius:6px; text-decoration:none; font-weight:700; border:2px solid currentColor; }
     .button.primary { background:var(--paper); color:var(--ink); border-color:var(--paper); }
+    .cta .button.primary { background:var(--cta-text); color:var(--cta-bg); border-color:var(--cta-text); }
     .hero-actions { margin-top:2rem; padding-bottom:clamp(2.5rem,6vw,4rem); }
     .hero .button.primary { background:var(--hero-text); color:#14233d; border-color:var(--hero-text); }
     .button:hover { text-decoration:underline; text-underline-offset:4px; }
     footer.method { padding-block:2rem 3rem; color:var(--muted); font-size:.92rem; } footer.method p { max-width:50rem; } footer.method p + p { margin-top:.6rem; }
     .error { padding:2rem 0; color:var(--blk); }
 
+    @media (max-width:40rem) {
+      .top { padding-block:.75rem 0; gap:.25rem; }
+      .top nav { flex:1 0 100%; flex-wrap:nowrap; overflow-x:auto; gap:1.25rem; margin-right:calc(-1 * var(--gutter)); padding-right:var(--gutter); scrollbar-width:none; }
+      .top nav::-webkit-scrollbar { display:none; }
+      .top nav a { white-space:nowrap; padding-block:.7rem; }
+      .top nav a.open { padding-block:.3rem; }
+    }
     @media (max-width:52rem) { .picks { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media (max-width:46rem) { .fix { grid-template-columns:1fr; gap:1.25rem; } .field { grid-template-columns:repeat(auto-fill,minmax(.5rem,1fr)); gap:.2rem; } }
   </style>
@@ -88,7 +100,7 @@
 <body>
   <div class="hero">
     <header class="wrap top">
-      <a class="brand" href="index.html">Exchange Helper</a>
+      <a class="brand" href="index.html"><img src="img/logo.svg" alt="Exchange Helper"></a>
       <nav aria-label="Main">
         <a href="destinations.html">Where to go</a>
         <a href="home.html#exchanges">Reviews</a>
@@ -155,13 +167,13 @@
   <script>
     // Where each problem leads. Routes are the ones in home.html.
     const FIX = {
-      housing: { color: "#c27c0e", what: "Leases that can’t be broken, rooms that cost more than planned, mould, waiting lists.",
+      housing: { color: "var(--c-housing)", what: "Leases that can’t be broken, rooms that cost more than planned, mould, waiting lists.",
         tools: [["Where to go", "destinations.html", "Rank universities by typical rent before you pick one."],
                 ["Destination guides", "home.html#exchanges", "Read what students paid, where they lived and what they would do differently."]] },
-      courses: { color: "#a4161a", what: "Courses that are full, cancelled or taught in another language, and pre-approvals that fall through after you arrive.",
+      courses: { color: "var(--c-courses)", what: "Courses that are full, cancelled or taught in another language, and pre-approvals that fall through after you arrive.",
         tools: [["Course matcher", "home.html#matcher", "See which courses previous students took and what they counted as at home."],
                 ["Plan my exchange", "home.html#plan", "Get more courses pre-approved than you need, and check them again when the host publishes this year’s list."]] },
-      admin: { color: "#2a7f6f", what: "Hosts that don’t answer, late acceptance letters, visas and documents that take longer than expected.",
+      admin: { color: "var(--c-admin)", what: "Hosts that don’t answer, late acceptance letters, visas and documents that take longer than expected.",
         tools: [["Plan my exchange", "home.html#plan", "A task list by stage, with who sets each deadline and when to start."]] },
     };
     const SHORT = { housing: "had a serious housing problem", courses: "were hit by a course problem", admin: "waited or struggled with paperwork before leaving" };
