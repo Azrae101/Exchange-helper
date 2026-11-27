@@ -35,3 +35,11 @@ All guide content is in `data/guides.js`. Lines starting with "TODO" are hidden 
 - `#share/<id>/<stage>`: the contribution form, pre-filled for a guide and stage.
 
 Give every guide a `country` in `data/guides.js` so it lands under the right country.
+
+## Keeping information correct
+How it works for students is explained on the site at `#about` ("How this wiki is maintained", linked in the footer).
+- Every guide section shows where it comes from ("Checked by a student" or "Added from other sources"), when it was last checked or updated, and any confirmations. Sections not checked for 12 months are marked automatically.
+- Students can suggest an edit, confirm a section is still right, or flag it as outdated or conflicting. Each one opens a pre-filled email; flag and confirmation emails include a ready-made entry to paste in.
+- Flags live in `data/flags.js`. Add a flag while you check it, so students see the warning, then set `status: "resolved"` with a `resolution` note. Keep resolved flags.
+- In `data/guides.js`, set `updated` on a guide when you edit it, `checked` on a section you have checked against its source, and add confirmations to the section's `verifiedBy`.
+- Travel report pages show how many reports and which semesters they cover, and the date `tools/build_research.py` last built them.

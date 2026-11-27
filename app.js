@@ -62,6 +62,99 @@ function notFound(what) {
   app.innerHTML = `<h1>${esc(what)} not found</h1><p><a href="#guides">See all destinations</a></p>`;
 }
 
+// ---------- Information quality: dates, verification and flags ----------
+const STALE_MONTHS = 12;
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const today = () => new Date().toISOString().slice(0, 10);
+function fmtDate(s) {
+  if (!s) return "";
+  const [y, m, d] = String(s).split("-").map(Number);
+  return [d, MONTHS[m - 1], y].filter(Boolean).join(" ");
+}
+function monthsSince(s) {
+  const [y, m, d] = String(s).split("-").map(Number);
+  return (Date.now() - new Date(y, (m || 1) - 1, d || 1)) / (30.44 * 864e5);
+}
+const FLAG_TYPES = {
+  outdated: "May be outdated",
+  conflict: "Conflicts with another source",
+  wrong: "Looks wrong",
+  source: "Source missing",
+};
+const allFlags = () => (typeof FLAGS !== "undefined" ? FLAGS : []);
+const openFlags = (pred) => allFlags().filter((f) => f.status !== "resolved" && pred(f));
+const guideSectionFlags = (g, sec) => openFlags((f) => f.guide === g.id && f.section === sec.title);
+const uniFlags = (name) => openFlags((f) => f.university === name);
+function destinationFlags(d) {
+  return openFlags((f) => (d.guide && f.guide === d.guide.id) || (d.report && f.university === d.report.name));
+}
+// Flags this browser has sent but a maintainer hasn't added to data/flags.js yet
+const MY_FLAGS_KEY = "my-flags";
+function myFlags() { try { return JSON.parse(localStorage.getItem(MY_FLAGS_KEY)) || []; } catch { return []; } }
+function saveMyFlag(f) { try { localStorage.setItem(MY_FLAGS_KEY, JSON.stringify([...myFlags(), f])); } catch {} }
+const sameTarget = (a, b) => a.guide === b.guide && a.section === b.section && a.university === b.university && a.part === b.part;
+
+function flagHref(f) {
+  if (f.university) return `#uni-${slug(f.university)}/${f.part || "summary"}`;
+  const g = GUIDES.find((x) => x.id === f.guide);
+  const i = g ? g.sections.findIndex((s) => s.title === f.section) : -1;
+  return i < 0 ? `#guide-${f.guide}` : `#guide-${f.guide}/${slug(inferStage(g.sections[i]))}/sec-${i}`;
+}
+function flagNotes(flags) {
+  return flags.map((f) => `<div class="flag-note" role="note">
+    <strong>Flagged: ${esc(FLAG_TYPES[f.type] || "Needs checking")}</strong> <span class="hint">reported ${esc(fmtDate(f.reported))}</span>
+    <p>${esc(f.note)}</p>
+    <p class="hint">A maintainer is checking this. <a href="#about/flags">How flags are handled</a></p></div>`).join("");
+}
+// target: { guide, section } or { university, part }; href: link back to the flagged place
+function flagForm(key, target, href, label) {
+  const mine = myFlags().filter((f) => sameTarget(f, target));
+  return `<details class="flag-form">
+    <summary>Flag outdated or conflicting information</summary>
+    <form data-target="${esc(JSON.stringify(target))}" data-href="${esc(href)}" data-label="${esc(label)}">
+      <fieldset><legend>What's the problem?</legend>
+        ${Object.entries(FLAG_TYPES).map(([value, text], i) =>
+          `<label class="inline"><input type="radio" name="flag-type-${key}" value="${value}" ${i ? "" : "checked"}> ${esc(text)}</label>`).join("")}
+      </fieldset>
+      <label for="flag-note-${key}">What should the next student know? <span class="hint">Add a link to a newer or official source if you have one</span></label>
+      <textarea id="flag-note-${key}"></textarea>
+      <button type="submit">Send flag</button>
+      <p class="hint flag-status" aria-live="polite"></p>
+    </form>
+  </details>
+  ${mine.length ? `<p class="hint my-flag">You flagged this on ${esc(fmtDate(mine[mine.length - 1].reported))}. Only you see this until a maintainer has checked it.</p>` : ""}`;
+}
+// One handler for every flag form on any page
+app.addEventListener("submit", (event) => {
+  const form = event.target.closest(".flag-form form");
+  if (!form) return;
+  event.preventDefault();
+  const status = form.querySelector(".flag-status");
+  const note = form.querySelector("textarea").value.trim();
+  if (!note) { status.textContent = "Describe what's outdated or conflicting first."; form.querySelector("textarea").focus(); return; }
+  const target = JSON.parse(form.dataset.target);
+  const type = form.querySelector("input[type=radio]:checked").value;
+  const entry = { id: `${today()}-${slug(target.section || target.university)}`, ...target, type, reported: today(), status: "open", note };
+  saveMyFlag(entry);
+  const body = [`Problem: ${FLAG_TYPES[type]}`, `Where: ${form.dataset.label}`, `Link: ${location.href.split("#")[0]}${form.dataset.href}`, "",
+    note, "", "-- For the maintainer: paste this into data/flags.js while you check it --", JSON.stringify(entry, null, 2) + ","].join("\n");
+  location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes flag: " + form.dataset.label)}&body=${encodeURIComponent(body)}`;
+  status.textContent = "Thanks. Your email app should open with the flag filled in. Send it, and a maintainer will check it.";
+});
+
+function confirmHref(g, sec, permalink) {
+  const subject = `Swapnotes confirmation: ${g.name}, ${sec.title}`;
+  const body = `I've been through this too, and this section is still right.\n\nGuide: ${g.name}\nSection: ${sec.title}\n`
+    + `Link: ${location.href.split("#")[0]}${permalink}\nMy programme and semester abroad: \nAnything to add or correct: \n\n`
+    + `-- For the maintainer: add this to the section's verifiedBy in data/guides.js --\n{ by: "<programme, semester>", date: "${today()}" }\n`;
+  return `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+// Verification status of a guide section, from the guide data
+function sectionStatus(g, sec) {
+  const checked = sec.checked || g.updated || "";
+  return { checked, stale: !!checked && monthsSince(checked) > STALE_MONTHS, confirmations: sec.verifiedBy || [] };
+}
+
 // ---------- Destinations: student guides + travel reports, grouped by country ----------
 function guideCountry(g) {
   return g.country || String(g.city || "").split("\n")[0].split(",").pop().trim() || "Other";
@@ -99,6 +192,7 @@ function destinationCard(d) {
     d.guide ? `<span class="tag tag-strong">Student guide</span>` : "",
     r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : "",
     r && r.recommend_total ? `<span class="tag">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
+    destinationFlags(d).length ? `<span class="tag tag-urgent">${plural(destinationFlags(d).length, "open flag")}</span>` : "",
   ].join("");
   return `<li><a href="${d.href}">
     ${d.guide ? badge(d.guide) : `<span class="stamp">${esc(initials(d.name))}</span>`}
@@ -196,6 +290,7 @@ function route() {
   else if (head === "reports") renderReports();
   else if (head === "matcher") renderMatcher();
   else if (head === "share") renderShare(rest[0], rest[1]);
+  else if (head === "about") renderAbout(rest[0]);
   else renderGuides();
   previousHash = hash;
 }
@@ -310,6 +405,9 @@ function renderUni(uniSlug, anchor) {
   const d = destinations().find((x) => x.report === r);
   const others = destinations().filter((x) => x.country === d.country && x !== d);
   const opps = opportunitiesFor(d.country);
+  const sem = r.semesters || [];
+  const flags = uniFlags(r.name);
+  const partFlags = (part) => flagNotes(flags.filter((f) => (f.part || "summary") === part));
 
   app.innerHTML = `
     ${crumbs([["#guides", "Destinations"], [`#country-${slug(d.country)}`, d.country]], r.name)}
@@ -318,10 +416,14 @@ function renderUni(uniSlug, anchor) {
         ${d.guide ? badge(d.guide, true) : `<span class="stamp big">${esc(initials(r.name))}</span>`}
         <div><h1>${esc(r.name)}</h1><p class="lede">${esc(d.country)}<br>${plural(r.report_count, "travel report")} from AU students</p></div>
       </div>
-      ${d.guide
-        ? `<p class="callout">A student has written a guide for this university. <a href="#guide-${d.guide.id}">Read the ${esc(d.guide.name)} guide</a>.</p>`
-        : `<p class="callout">No student guide yet. Below is an AI summary of AU travel reports, and summaries can be wrong.
-            Check the <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>`}
+      <div class="callout source-box">
+        <p><strong>Source:</strong> an AI summary of ${plural(r.report_count, "travel report")} AU students filed in
+          <a href="${MOVEON_URL}" target="_blank" rel="noopener">AU's MoveON database</a>${sem.length ? `, covering ${esc(sem[0])}${sem.length > 1 ? ` to ${esc(sem[sem.length - 1])}` : ""}` : ""}.
+          ${REPORTS.updated ? `Summarised ${esc(fmtDate(REPORTS.updated))}.` : ""}</p>
+        <p><span class="tag tag-added">Not checked by a student</span> Summaries can be wrong or out of date, so check the original reports before you decide.
+          <a href="#about">How this wiki is maintained</a></p>
+        ${d.guide ? `<p>A student has also written a guide: <a href="#guide-${d.guide.id}">read the ${esc(d.guide.name)} guide</a>.</p>` : ""}
+      </div>
       <dl class="facts">
         <div><dt>Travel reports</dt><dd>${r.report_count}</dd></div>
         ${r.recommend_total ? `<div><dt>Would recommend</dt><dd>${r.recommend_yes} of ${r.recommend_total}</dd></div>` : ""}
@@ -335,13 +437,16 @@ function renderUni(uniSlug, anchor) {
         ${r.housing.length ? `<li><a href="${reportHref(r)}/housing">Housing</a></li>` : ""}
         ${r.courses.length ? `<li><a href="${reportHref(r)}/courses">Courses</a></li>` : ""}
       </ol></nav>
-      <section id="summary"><h2>What students said</h2><p>${esc(r.summary)}</p></section>
-      ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2><ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
-      ${r.top_warnings.length ? `<section id="warnings"><h2>Watch out</h2><ul>${r.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
-      ${r.housing.length ? `<section id="housing"><h2>Housing</h2><ul>${r.housing.map((h) =>
+      <section id="summary"><h2>What students said</h2>${partFlags("summary")}<p>${esc(r.summary)}</p></section>
+      ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2>${partFlags("tips")}<ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
+      ${r.top_warnings.length ? `<section id="warnings"><h2>Watch out</h2>${partFlags("warnings")}<ul>${r.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
+      ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}<ul>${r.housing.map((h) =>
         `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul></section>` : ""}
-      ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${courseTable(r.courses)}
+      ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${partFlags("courses")}${courseTable(r.courses)}
         <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p></section>` : ""}
+      <section class="report-flag"><h2>Something here outdated or conflicting?</h2>
+        <p class="hint">Tell us what changed, ideally with a link. Say which part (summary, tips, housing or courses) it's about.</p>
+        ${flagForm("u", { university: r.name, part: "summary" }, reportHref(r), `${r.name}, travel report summary`)}</section>
       <aside class="related"><h2>Related</h2><ul>
         ${others.length ? `<li>Also in ${esc(d.country)}: ${others.map((o) => `<a href="${o.href}">${esc(o.name)}</a>`).join(", ")}</li>` : ""}
         <li><a href="#country-${slug(d.country)}">Everything about ${esc(d.country)}</a></li>
@@ -477,17 +582,26 @@ function renderSection(g, sec, si, opts = {}) {
 
   const stage = inferStage(sec);
   const permalink = `#guide-${g.id}/${slug(stage)}/sec-${si}`;
+  const { checked, stale, confirmations } = sectionStatus(g, sec);
+  const confirmedBy = confirmations.map((c) => `${c.by} (${fmtDate(c.date)})`).join(", ");
   const tags = [
     showStage ? `<a class="tag" href="#guide-${esc(g.id)}/${slug(stage)}">${esc(stage)}</a>` : "",
     sec.level ? `<span class="tag">${esc(LEVEL_LABELS[sec.level] || sec.level)}</span>` : "",
-    sec.added ? `<span class="tag tag-added">Added from other sources</span>` : "",
+    sec.added
+      ? `<span class="tag tag-added">Added from other sources${confirmations.length ? "" : " · not yet confirmed by a student"}</span>`
+      : `<span class="tag tag-strong">Checked by a student</span>`,
+    confirmations.length ? `<span class="tag tag-strong" title="${esc(confirmedBy)}">Confirmed by ${plural(confirmations.length, sec.added ? "student" : "more student")}</span>` : "",
+    checked ? `<span class="tag ${stale ? "tag-urgent" : ""}">${sec.checked ? "Checked" : "Updated"} ${esc(fmtDate(checked))}${stale ? " · over a year ago" : ""}</span>` : "",
   ].join("");
+  const flags = guideSectionFlags(g, sec);
   const actionHtml = actions ? `<p class="section-actions">
     <a href="${esc(permalink)}">Link to this section</a>
-    <a href="${esc(suggestEditHref(g, sec, permalink))}">Suggest an edit</a></p>` : "";
-  return `<section ${anchor ? `id="sec-${si}"` : ""} class="${sec.added ? "added" : ""}">
+    <a href="${esc(suggestEditHref(g, sec, permalink))}">Suggest an edit</a>
+    <a href="${esc(confirmHref(g, sec, permalink))}">Confirm it's still right</a></p>
+    ${flagForm("s" + si, { guide: g.id, section: sec.title }, permalink, `${g.name}, ${sec.title}`)}` : "";
+  return `<section ${anchor ? `id="sec-${si}"` : ""} class="${sec.added ? "added" : ""} ${flags.length ? "flagged" : ""}">
     ${tags ? `<p class="section-tags">${tags}</p>` : ""}
-    <h2>${esc(sec.title)}</h2>${intro}${body}${outro}${actionHtml}</section>`;
+    <h2>${esc(sec.title)}</h2>${flagNotes(flags)}${intro}${body}${outro}${actionHtml}</section>`;
 }
 
 function renderGuide(id, stageSlug, anchor) {
@@ -555,6 +669,16 @@ function renderGuide(id, stageSlug, anchor) {
     }).join("")}
   </nav>`;
 
+  const own = g.sections.filter((s) => !s.added).length;
+  const stale = g.sections.filter((s) => sectionStatus(g, s).stale).length;
+  const flagCount = openFlags((f) => f.guide === g.id).length;
+  const qualityLine = `<p class="quality-line">
+    ${g.updated ? `<span>Last updated ${esc(fmtDate(g.updated))}</span>` : ""}
+    <span>${own} of ${g.sections.length} sections from the author's own exchange</span>
+    ${stale ? `<span class="warn">${plural(stale, "section")} last checked over a year ago</span>` : ""}
+    ${flagCount ? `<a class="warn" href="#about/flags">${plural(flagCount, "open flag")}</a>` : ""}
+    <a href="#about">How this wiki is maintained</a></p>`;
+
   const others = destinations().filter((x) => x.country === d.country && x !== d);
   const opps = opportunitiesFor(d.country);
   const related = `<aside class="related"><h2>Related</h2><ul>
@@ -574,6 +698,7 @@ function renderGuide(id, stageSlug, anchor) {
         <div><h1>${esc(g.name)}</h1><p class="lede">${esc(g.kind || "Exchange")}<br>${esc(g.city)}</p></div>
       </div>
       <p class="byline">Written by ${esc(g.author)}</p>
+      ${qualityLine}
       <p>${esc(g.summary)}</p>
       ${g.facts && g.facts.length ? `<dl class="facts">${g.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
       ${stageNav}
@@ -595,6 +720,87 @@ function renderGuide(id, stageSlug, anchor) {
   if (!scrollToAnchor(anchor) && previousHash.split("/")[0] === "guide-" + g.id) {
     document.getElementById("guide-stages").scrollIntoView({ block: "start" });
   }
+}
+
+// ---------- How this wiki is maintained ----------
+function renderAbout(anchor) {
+  const open = openFlags(() => true);
+  const resolved = allFlags().filter((f) => f.status === "resolved");
+  const whereLabel = (f) => f.university ? `${f.university} · travel reports` : `${(GUIDES.find((g) => g.id === f.guide) || {}).name || f.guide} · ${f.section}`;
+  const flagItem = (f) => `<li><a href="${flagHref(f)}">${esc(whereLabel(f))}</a>
+    <span class="hint">${esc(FLAG_TYPES[f.type] || "Needs checking")} · reported ${esc(fmtDate(f.reported))}</span>
+    <p>${esc(f.note)}</p>${f.resolution ? `<p class="hint">Resolved: ${esc(f.resolution)}</p>` : ""}</li>`;
+  const stale = GUIDES.flatMap((g) => g.sections.map((s, i) => ({ g, s, i })))
+    .filter(({ g, s }) => sectionStatus(g, s).stale);
+
+  app.innerHTML = `
+    <h1>How this wiki is maintained</h1>
+    <p class="lede">Everything here comes from students or from AU's travel reports, not from universities.
+      This page explains where each piece of information comes from, how current it is, and how to fix it when it's wrong.</p>
+
+    <section id="sources"><h2>Where the information comes from</h2>
+      <ul>
+        <li><strong>Student guides</strong> are written by a student from their own exchange, with the semester they went.</li>
+        <li><strong>Sections added from other sources</strong> come from official pages, like a university's course rules or a ministry's visa page.
+          They link to that source and stay marked until a student who went confirms them.</li>
+        <li><strong>Travel report pages</strong> are AI summaries of the reports AU students file in MoveON.
+          No student has checked them, and they can be wrong. Each page says how many reports and which semesters it covers.</li>
+      </ul>
+    </section>
+
+    <section id="labels"><h2>What the labels mean</h2>
+      <dl class="label-list">
+        <div><dt><span class="tag tag-strong">Checked by a student</span></dt><dd>Written by the guide's author from their own exchange.</dd></div>
+        <div><dt><span class="tag tag-added">Added from other sources · not yet confirmed by a student</span></dt><dd>Taken from an official or other source. Check the linked source yourself.</dd></div>
+        <div><dt><span class="tag tag-strong">Confirmed by 1 more student</span></dt><dd>Another student who went later said it's still right. Hover the label to see who and when.</dd></div>
+        <div><dt><span class="tag">Checked March 2027</span></dt><dd>When someone last checked the section against its source.</dd></div>
+        <div><dt><span class="tag">Updated 27 November 2026</span></dt><dd>Not checked separately yet, so this is when the guide was last edited.</dd></div>
+        <div><dt><span class="tag tag-urgent">Checked October 2025 · over a year ago</span></dt><dd>Not checked or updated for more than ${STALE_MONTHS} months. Confirm it before you rely on it.</dd></div>
+        <div><dt><span class="tag tag-urgent">Flagged</span></dt><dd>Someone reported that it may be outdated, conflicting or wrong. A maintainer is checking it.</dd></div>
+      </dl>
+    </section>
+
+    <section id="contribute"><h2>How to help</h2>
+      <p>Every guide section has these links at the bottom:</p>
+      <ul>
+        <li><strong>Suggest an edit</strong>: tell us what should change. A link to an official source helps.</li>
+        <li><strong>Confirm it's still right</strong>: if you went later and it matched your experience. This adds a “Confirmed by” label.</li>
+        <li><strong>Flag outdated or conflicting information</strong>: when something has changed, or two sources disagree.</li>
+      </ul>
+      <p>Each one opens your email app with everything filled in. To add a whole new stage or guide, <a href="#share">write a guide</a>.</p>
+    </section>
+
+    <section id="process"><h2>What happens next</h2>
+      <ol>
+        <li>A maintainer reads every suggestion, confirmation and flag.</li>
+        <li>For a flag, they add it to the site straight away, so other students see the warning while it's being checked.</li>
+        <li>They check the source: an official page, the original travel reports, or the student who wrote the section.</li>
+        <li>They update the section and its “Checked” date, or add the confirmation. Then they mark the flag as resolved, with a note on what changed.</li>
+        <li>Sections not checked for ${STALE_MONTHS} months are marked automatically, so they get looked at again.</li>
+      </ol>
+      <p class="hint">We never publish names or contact details of other students. Guide authors choose how their name is shown.</p>
+    </section>
+
+    <section id="flags"><h2>Open flags</h2>
+      ${open.length ? `<ul class="flag-list">${open.map(flagItem).join("")}</ul>` : `<p class="empty">No open flags right now.</p>`}
+      ${resolved.length ? `<details><summary>${plural(resolved.length, "resolved flag")}</summary><ul class="flag-list">${resolved.map(flagItem).join("")}</ul></details>` : ""}
+    </section>
+
+    ${stale.length ? `<section id="stale"><h2>Due for a check</h2>
+      <p>These sections were last checked more than ${STALE_MONTHS} months ago. If you've been there recently, confirm or correct them.</p>
+      <ul>${stale.map(({ g, s, i }) => `<li><a href="#guide-${g.id}/${slug(inferStage(s))}/sec-${i}">${esc(g.name)} · ${esc(s.title)}</a>
+        <span class="hint">checked ${esc(fmtDate(sectionStatus(g, s).checked))}</span></li>`).join("")}</ul></section>` : ""}
+
+    <section id="maintainers"><h2>For maintainers</h2>
+      <ul>
+        <li>Guides are in <code>data/guides.js</code>. Set <code>updated</code> on the guide, <code>checked</code> on a section you've checked,
+          and add confirmations to its <code>verifiedBy</code>.</li>
+        <li>Flags are in <code>data/flags.js</code>. Flag emails include a ready-made entry to paste in. Set <code>status: "resolved"</code> and a
+          <code>resolution</code> note when it's fixed, and keep the entry.</li>
+        <li>Travel report pages are rebuilt from <code>research/work/</code> with <code>tools/build_research.py</code>, which also sets their date.</li>
+      </ul>
+    </section>`;
+  scrollToAnchor(anchor);
 }
 
 // ---------- Opportunity finder ----------
@@ -845,6 +1051,8 @@ function renderShare(targetId, stageSlug) {
       <li><strong>Send it.</strong> Your email app opens with everything filled in. Your draft stays saved in this browser until you clear it.</li>
       <li><strong>We add it to the site.</strong> We'll email you if something is unclear before it goes up.</li>
     </ol>
+    <p class="hint">Only want to fix one thing? Use “Suggest an edit”, “Confirm it's still right” or “Flag” at the bottom of any guide section.
+      <a href="#about">How this wiki is maintained</a></p>
     <form id="share-form" novalidate>
       <fieldset class="profile"><legend>Your exchange</legend>
         <div class="two-col">

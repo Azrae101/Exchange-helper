@@ -8,7 +8,9 @@ the travel reports).
 
 import csv
 import json
+import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,15 +23,29 @@ SITE_FIELDS = ["name", "country", "report_count", "recommend_yes", "recommend_to
 CSV_FIELDS = ["report_file", "university", "semester", "stage", "category", "severity", "paraphrase"]
 
 
+SEASONS = {"spring": 0, "summer": 1, "autumn": 2, "fall": 2, "winter": 3}
+
+
+def semesters(u):
+    """The semesters the reports cover, oldest first (from problems and courses)."""
+    found = {}
+    for row in u["problems"] + u["courses"]:
+        m = re.match(r"(spring|summer|autumn|fall|winter)\s+(\d{4})$", (row.get("semester") or "").strip(), re.I)
+        if m:
+            found[m.group(0).title()] = (int(m.group(2)), SEASONS[m.group(1).lower()])
+    return sorted(found, key=found.get)
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     unis = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(WORK.glob("*.json"))]
     unis.sort(key=lambda u: (u["country"], u["name"]))
 
-    site = [{k: u[k] for k in SITE_FIELDS} for u in unis]
+    site = [{**{k: u[k] for k in SITE_FIELDS}, "semesters": semesters(u)} for u in unis]
+    data = {"updated": date.today().isoformat(), "universities": site}
     OUT_JS.write_text(
         "// Built by tools/build_research.py from research/work/. Don't edit by hand.\n"
-        "const REPORTS = " + json.dumps({"universities": site}, ensure_ascii=False, indent=1) + ";\n",
+        "const REPORTS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8",
     )
 

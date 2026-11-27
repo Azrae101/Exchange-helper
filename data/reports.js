@@ -1,5 +1,6 @@
 // Built by tools/build_research.py from research/work/. Don't edit by hand.
 const REPORTS = {
+ "updated": "2026-11-27",
  "universities": [
   {
    "name": "Universidad Nacional de Rosario",
@@ -26,6 +27,9 @@ const REPORTS = {
      "monthly_cost": "under 1,500 DKK",
      "tip": "Found online without help from the university, close to the city centre."
     }
+   ],
+   "semesters": [
+    "Spring 2024"
    ]
   },
   {
@@ -129,6 +133,12 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "No guidance from the host. Flatmates is recommended."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2026",
+    "Spring 2027"
    ]
   },
   {
@@ -157,6 +167,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found through the student accommodation page. One residential college was reported as worth avoiding, and off-campus places go fast."
     }
+   ],
+   "semesters": [
+    "Spring 2024"
    ]
   },
   {
@@ -297,6 +310,14 @@ const REPORTS = {
      "monthly_cost": "about 400 AUD a week (around 6,800 DKK a month) plus fees",
      "tip": "Overpriced but convenient. Check the contract length, as some run until January."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -479,6 +500,12 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found via the residence website. Start looking months ahead, and consider living near the city centre."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Spring 2023",
+    "Spring 2025",
+    "Autumn 2025"
    ]
   },
   {
@@ -538,6 +565,10 @@ const REPORTS = {
      "monthly_cost": "4,000-4,500 DKK",
      "tip": "Booked and paid via the university website before arrival. Shared campus housing is a great way to make friends."
     }
+   ],
+   "semesters": [
+    "Spring 2024",
+    "Spring 2025"
    ]
   },
   {
@@ -571,6 +602,10 @@ const REPORTS = {
      "monthly_cost": "4000 - 4500 DKK",
      "tip": "You can apply for a dorm room as part of the exchange application."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Autumn 2024"
    ]
   },
   {
@@ -830,6 +865,13 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found in a Facebook group; start as soon as you get your place and request a video call to avoid scams."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -875,6 +917,11 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Insper has no campus housing; former students run a room-sharing platform, and Airbnb is also good."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -915,6 +962,10 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Easy to apply on the university website. Quarry View and Village are a walk from the dining halls."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Autumn 2023"
    ]
   },
   {
@@ -943,6 +994,9 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Apply through the housing portal you get by email. Avoid the full meal plan if you can, as it is expensive."
     }
+   ],
+   "semesters": [
+    "Spring 2023"
    ]
   },
   {
@@ -982,6 +1036,11 @@ const REPORTS = {
      "monthly_cost": "3,500-4,000 DKK",
      "tip": "Found in August through a Facebook group; on-campus housing is very expensive, and living midway between Loyola and downtown would cut commuting."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Autumn 2021",
+    "Autumn 2022"
    ]
   },
   {
@@ -1042,6 +1101,12 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Lived with six roommates, mostly exchange students; dorms are mainly for first-year students and require a meal plan."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Spring 2022",
+    "Spring 2023",
+    "Spring 2024"
    ]
   },
   {
@@ -1082,6 +1147,11 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "University housing is almost impossible for autumn exchange students; most found housing through Airbnb, and a mentor gave advice on which areas to choose."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -1122,6 +1192,11 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Arranged before arrival."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Spring 2023",
+    "Spring 2024"
    ]
   },
   {
@@ -1240,6 +1315,11 @@ const REPORTS = {
      "monthly_cost": "Less than 1,500 DKK",
      "tip": "Provided by the campus; students who lived off campus regretted it. Buy a proper mattress online, not the thin one in the campus supermarket."
     }
+   ],
+   "semesters": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -1261,7 +1341,10 @@ const REPORTS = {
     "The semester runs to mid January, with some exams in February."
    ],
    "courses": [],
-   "housing": []
+   "housing": [],
+   "semesters": [
+    "Autumn 2021"
+   ]
   },
   {
    "name": "Czech Technical University (CTU) in Prague",
@@ -1386,6 +1469,11 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Research dorms carefully, as some have many international students and some have almost none."
     }
+   ],
+   "semesters": [
+    "Spring 2024",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -1412,6 +1500,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Use the websites the university recommends; have a backup in case a booking falls through."
     }
+   ],
+   "semesters": [
+    "Autumn 2024"
    ]
   },
   {
@@ -1537,6 +1628,13 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": "Found through a Facebook group; the university offers one dorm, mostly shared rooms."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -1572,6 +1670,10 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Did not get into the dorms and found a place through a local contact; most people stay in an Airbnb for a month and view apartments before renting."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2024"
    ]
   },
   {
@@ -1770,6 +1872,13 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Needs an Aalto account, but you can ask for access before you have one. Felt safer than Facebook."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Autumn 2025"
    ]
   },
   {
@@ -1820,6 +1929,12 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Lived in a dorm only for exchange students that has since closed; many others lived in TYS housing."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2026"
    ]
   },
   {
@@ -1848,6 +1963,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Recommended by the university and used by almost all ENSAE Erasmus students, though cheaper options exist."
     }
+   ],
+   "semesters": [
+    "Autumn 2022"
    ]
   },
   {
@@ -2011,6 +2129,11 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Signed in April when there were many good offers; the school held webinars about Studapart, and some agencies charge hefty fees."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -2223,6 +2346,13 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Arranged with help from SWFR, close to the university park."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Autumn 2022",
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2025"
    ]
   },
   {
@@ -2284,6 +2414,9 @@ const REPORTS = {
      "monthly_cost": "4,000-4,500 DKK",
      "tip": "Found on Facebook after not getting a dorm room; the university was not much help, and some dorms (Ginnheimer) looked awful."
     }
+   ],
+   "semesters": [
+    "Autumn 2025"
    ]
   },
   {
@@ -2339,6 +2472,10 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "The university offered help, but the student found the place independently."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2024"
    ]
   },
   {
@@ -2506,6 +2643,13 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "AirBnB apartment found a month before arrival; sites like studyinathens offer cheap rooms."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -2595,6 +2739,14 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Found through a Facebook group."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -2693,6 +2845,12 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Found online. Finding housing was the most stressful part of preparation. Advises against Anita's Apartments."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -2779,6 +2937,11 @@ const REPORTS = {
      "monthly_cost": "3,500-4,000 DKK",
      "tip": "Booked with a friend through Airbnb; the university did offer help with accommodation."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Spring 2023",
+    "Autumn 2025"
    ]
   },
   {
@@ -2981,6 +3144,17 @@ const REPORTS = {
      "monthly_cost": "4,000-4,500 DKK",
      "tip": "Found on Facebook; housing is very hard to find and expensive."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Spring 2022",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Autumn 2025"
    ]
   },
   {
@@ -3054,6 +3228,10 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Standards are lower than in Denmark and the bed was very bad, but staff were helpful."
     }
+   ],
+   "semesters": [
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -3217,6 +3395,12 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "The host university put the student in contact with the landlord."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -3311,6 +3495,11 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "The host university offered a lottery for on-campus accommodation, which the student won."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2025"
    ]
   },
   {
@@ -3399,6 +3588,11 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found through personal contacts. Housing is hard to find and expensive."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2025"
    ]
   },
   {
@@ -3444,6 +3638,11 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Personal contacts helped find cheap accommodation."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Spring 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -3478,6 +3677,10 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "Found through Tel Aviv Housing for Students; the university only helps students in its dorms."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Spring 2023"
    ]
   },
   {
@@ -3632,6 +3835,16 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Booked through a third-party site; the provider cancelled the contract and the student paid double rent. Look very early."
     }
+   ],
+   "semesters": [
+    "Autumn 2020",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -4182,6 +4395,17 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Recommended by a previous Erasmus student; central areas such as Prati, Trastevere or Monti were recommended."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Spring 2022",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Autumn 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -4221,6 +4445,10 @@ const REPORTS = {
      "monthly_cost": "less than 1,500 DKK",
      "tip": "The university secures housing for all exchange students."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023"
    ]
   },
   {
@@ -4272,6 +4500,10 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "Provided by the university; rooms are assigned at random from your priorities."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2024"
    ]
   },
   {
@@ -4322,6 +4554,11 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Booked through the university dorm platform; many students live in cheaper Kanagawa and commute by train."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023",
+    "Spring 2024"
    ]
   },
   {
@@ -4391,6 +4628,12 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Apply for university housing before departure."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -4445,6 +4688,11 @@ const REPORTS = {
      "monthly_cost": "Less than 1,500 DKK",
      "tip": "The university applies for a dorm room on the student's behalf; you cannot pick which of the three dorms, but a room is guaranteed."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024"
    ]
   },
   {
@@ -4474,6 +4722,9 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "Affordable, central, and exchange students are prioritised; apply months ahead. Residents were to be moved off campus during renovation from May 2025."
     }
+   ],
+   "semesters": [
+    "Autumn 2024"
    ]
   },
   {
@@ -4592,6 +4843,10 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "Apply through E-KDIS, the school helps and it is easy."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2025"
    ]
   },
   {
@@ -4775,6 +5030,13 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Goshipages or Airbnb work well; COCO-house and Crimson are known as good communities for foreigners."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2025"
    ]
   },
   {
@@ -4810,6 +5072,10 @@ const REPORTS = {
      "monthly_cost": "Less than 1,500 DKK",
      "tip": "Applied together with the university application; very cheap, roommates are usually paired by nationality, and master's students may find the age gap large."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Autumn 2023"
    ]
   },
   {
@@ -4872,6 +5138,12 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Found after arrival through an acquaintance; recommends looking beforehand on housing websites and Facebook pages."
     }
+   ],
+   "semesters": [
+    "Autumn 2020",
+    "Autumn 2023",
+    "Spring 2024",
+    "Spring 2026"
    ]
   },
   {
@@ -4965,6 +5237,9 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": null
     }
+   ],
+   "semesters": [
+    "Spring 2026"
    ]
   },
   {
@@ -4992,6 +5267,9 @@ const REPORTS = {
      "monthly_cost": "less than 1,500 DKK",
      "tip": "Offered by the university, which also suggested alternatives; easy to get."
     }
+   ],
+   "semesters": [
+    "Autumn 2023"
    ]
   },
   {
@@ -5098,6 +5376,11 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Found through the Vilnius University website. Living in the centre is recommended."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Autumn 2024",
+    "Spring 2026"
    ]
   },
   {
@@ -5124,6 +5407,9 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "Highly recommended by the student."
     }
+   ],
+   "semesters": [
+    "Spring 2025"
    ]
   },
   {
@@ -5167,6 +5453,12 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": "Torres Tec and Villas Tec are popular and close to campus, but cheaper places exist."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -5261,6 +5553,12 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Rented through Housing Mérida, with lease and deposit settled before arrival."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Spring 2023",
+    "Spring 2024",
+    "Spring 2026"
    ]
   },
   {
@@ -5460,6 +5758,17 @@ const REPORTS = {
      "monthly_cost": "about 1,000 EUR",
      "tip": "Did not get one of the few student housing spots. Living near the city centre suits EUC."
     }
+   ],
+   "semesters": [
+    "Autumn 2020",
+    "Autumn 2021",
+    "Spring 2022",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2026"
    ]
   },
   {
@@ -5489,6 +5798,9 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Found privately two days after arrival; the university's student accommodation was too expensive for what it offered."
     }
+   ],
+   "semesters": [
+    "Autumn 2023"
    ]
   },
   {
@@ -5569,6 +5881,11 @@ const REPORTS = {
      "monthly_cost": "4,000-4,500 DKK",
      "tip": "Assigned by the university; a good way to build a network quickly."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Spring 2024",
+    "Spring 2025"
    ]
   },
   {
@@ -5619,6 +5936,12 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Found on the private market; BI offers a lot of help to those who need it. Find housing early."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2023",
+    "Autumn 2025"
    ]
   },
   {
@@ -5712,6 +6035,11 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": null
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Spring 2022",
+    "Spring 2026"
    ]
   },
   {
@@ -5764,6 +6092,10 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "The student organisation helped a lot. Live privately if you want to mix with locals."
     }
+   ],
+   "semesters": [
+    "Autumn 2022",
+    "Spring 2026"
    ]
   },
   {
@@ -5791,6 +6123,9 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": "Found through a previous exchange student. Miraflores is a good district to live in."
     }
+   ],
+   "semesters": [
+    "Autumn 2024"
    ]
   },
   {
@@ -5815,7 +6150,8 @@ const REPORTS = {
      "monthly_cost": "less than 1,500 DKK",
      "tip": "Arranged with help from the host university."
     }
-   ]
+   ],
+   "semesters": []
   },
   {
    "name": "Universidade Católica Portuguesa",
@@ -5860,6 +6196,12 @@ const REPORTS = {
      "monthly_cost": "3,500-4,000 DKK",
      "tip": "Found via one of the many websites the host listed; good housing in Lisbon is booked very fast."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -5938,6 +6280,11 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "Found on Coolivin three months before departure, a company on the university's recommended list, two minutes from campus."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Spring 2025",
+    "Autumn 2025"
    ]
   },
   {
@@ -6082,6 +6429,13 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Found online and through the host's recommendation two months before leaving; most residents were Portuguese or Brazilian."
     }
+   ],
+   "semesters": [
+    "Autumn 2020",
+    "Autumn 2021",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -6128,6 +6482,9 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Applied via the link in the housing email in early November and got an answer in mid-December; single or double rooms, assigned randomly, and not all have air conditioning."
     }
+   ],
+   "semesters": [
+    "Spring 2025"
    ]
   },
   {
@@ -6316,6 +6673,14 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": "Apply after admission via the portal link the university sends; PGP is close to the MRT and mostly local students."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -6354,6 +6719,10 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found through Dash Living; SMU only gives suggestions. Live near the city centre or an MRT station."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -6512,6 +6881,16 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Found on HousingAnywhere, recommended by the university; ESN also helps people find housing."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -6542,6 +6921,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Found among residences the university collaborates with; staying in an Airbnb and searching on idealista.es would have been cheaper."
     }
+   ],
+   "semesters": [
+    "Spring 2024"
    ]
   },
   {
@@ -6725,6 +7107,15 @@ const REPORTS = {
      "monthly_cost": "4,000-4,500 DKK",
      "tip": "Booked through Spotahome and ended up with HelpHousing, so you can go to HelpHousing directly."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Spring 2022",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Autumn 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -6760,6 +7151,10 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "Found through BCU housing, which IBEI recommends; prices vary a lot and single rooms can be about 300 EUR."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Spring 2026"
    ]
   },
   {
@@ -6809,6 +7204,10 @@ const REPORTS = {
      "monthly_cost": "3,500-4,000 DKK",
      "tip": "Applied through the host university, which guarantees housing; very social."
     }
+   ],
+   "semesters": [
+    "Spring 2022",
+    "Spring 2025"
    ]
   },
   {
@@ -6946,6 +7345,17 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "You can apply before final acceptance and send the confirmation later."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Autumn 2022",
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2024",
+    "Spring 2025",
+    "Autumn 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -7029,6 +7439,13 @@ const REPORTS = {
      "monthly_cost": "3,500-4,000 DKK",
      "tip": "Applied through WOKO in June via ETH's housing office and got an offer in July."
     }
+   ],
+   "semesters": [
+    "Spring 2021",
+    "Autumn 2021",
+    "Autumn 2023",
+    "Spring 2024",
+    "Spring 2025"
    ]
   },
   {
@@ -7056,6 +7473,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "The university's housing guidance was not very good; WGzimmer.ch or Unimarkt work best."
     }
+   ],
+   "semesters": [
+    "Autumn 2022"
    ]
   },
   {
@@ -7084,6 +7504,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "Recommended by the university, but there were issues with management; a room via wg.ch is cheaper and more social."
     }
+   ],
+   "semesters": [
+    "Spring 2022"
    ]
   },
   {
@@ -7152,6 +7575,9 @@ const REPORTS = {
      "monthly_cost": "less than 1,500 DKK",
      "tip": "The university gave a lot of guidance, but only close to the semester start."
     }
+   ],
+   "semesters": [
+    "Spring 2023"
    ]
   },
   {
@@ -7216,6 +7642,11 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 DKK",
      "tip": "Apply for all dorm options through the exchange portal, as places are not guaranteed; Prince House Shui Yuan is very close to campus."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Spring 2024",
+    "Autumn 2025"
    ]
   },
   {
@@ -7281,6 +7712,10 @@ const REPORTS = {
      "monthly_cost": "2,500-3,000 DKK",
      "tip": "On-campus housing never answered, so the first month was in a hotel and then an Airbnb condo; the university did not help. Live near a metro or BTS stop."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Autumn 2025"
    ]
   },
   {
@@ -7389,6 +7824,10 @@ const REPORTS = {
      "monthly_cost": "1,500-2,000 DKK",
      "tip": "Found through the university; Amarin Mansion is highly recommended, with around 120 exchange students, even though the rooms are basic."
     }
+   ],
+   "semesters": [
+    "Autumn 2023",
+    "Autumn 2024"
    ]
   },
   {
@@ -7512,6 +7951,10 @@ const REPORTS = {
      "monthly_cost": "3,000-3,500 DKK",
      "tip": "Karaköy and Cihangir are nice areas but about an hour from campus; Sisli is closer; Facebook groups are another option."
     }
+   ],
+   "semesters": [
+    "Spring 2025",
+    "Autumn 2025"
    ]
   },
   {
@@ -7601,6 +8044,11 @@ const REPORTS = {
      "monthly_cost": "2,000-2,500 per month",
      "tip": "Plan housing before arrival to avoid stress in the introduction week."
     }
+   ],
+   "semesters": [
+    "Autumn 2021",
+    "Autumn 2022",
+    "Autumn 2025"
    ]
   },
   {
@@ -7634,6 +8082,9 @@ const REPORTS = {
      "monthly_cost": null,
      "tip": "The university offers campus housing, but it is not recommended."
     }
+   ],
+   "semesters": [
+    "Autumn 2022"
    ]
   },
   {
@@ -7733,6 +8184,11 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "You are assigned a residence, so email the accommodation team with preferences; the whole stay is paid in one go in early February."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Spring 2025",
+    "Spring 2026"
    ]
   },
   {
@@ -7761,6 +8217,9 @@ const REPORTS = {
      "monthly_cost": "4,500-5,000 DKK",
      "tip": "Found two weeks before arrival via Spareroom, Rightmove, Gumtree and Facebook; lived about 6 km from campus with a couple who became the main social circle."
     }
+   ],
+   "semesters": [
+    "Autumn 2021"
    ]
   },
   {
@@ -7790,6 +8249,9 @@ const REPORTS = {
      "monthly_cost": "more than 5,000 DKK",
      "tip": "The college assigned a room in its dormitories and handled everything."
     }
+   ],
+   "semesters": [
+    "Spring 2024"
    ]
   },
   {
@@ -7860,6 +8322,11 @@ const REPORTS = {
      "monthly_cost": "More than 5,000 DKK",
      "tip": "Found by searching online and checking reviews; next time the student would sublease rather than sign an own lease."
     }
+   ],
+   "semesters": [
+    "Spring 2023",
+    "Autumn 2023",
+    "Spring 2025"
    ]
   }
  ]

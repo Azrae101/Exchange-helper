@@ -341,3 +341,34 @@ button.secondary { background: var(--surface); color: var(--ink); border: 1px so
   .button-row button { flex: 1 1 100%; }
   table { font-size: .95rem; }
 }
+
+/* ---------- Information quality ---------- */
+.section-tags .tag-strong { color: var(--stamp); border-color: var(--stamp); }
+.section-tags .tag-urgent { color: var(--pending); border-color: var(--pending); }
+.quality-line { display: flex; flex-wrap: wrap; gap: .25rem 1rem; font-size: .95rem; color: var(--muted); }
+.quality-line .warn { color: var(--pending); font-weight: 700; }
+.flag-note { margin: .75rem 0 1rem; padding: .75rem 1rem; border: 1px solid var(--pending); border-left-width: 4px; border-radius: 4px; background: var(--surface); }
+.flag-note p { margin: .3rem 0 0; }
+.flag-note strong { color: var(--pending); }
+.flag-form { margin-top: .5rem; font-size: .95rem; }
+.flag-form summary { cursor: pointer; color: var(--muted); text-decoration: underline; }
+.flag-form summary:hover { color: var(--stamp); }
+.flag-form form { margin-top: .75rem; padding: .75rem 1rem 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+.flag-form fieldset { border: 0; padding: 0; margin: 0; }
+.flag-form legend { font-weight: 700; margin-bottom: .35rem; }
+.flag-form textarea { min-height: 5rem; }
+.flag-form button { margin-top: .75rem; }
+.my-flag { color: var(--pending); }
+.source-box p { margin: .35rem 0; }
+.source-box .tag { font-size: .85rem; margin-right: .35rem; }
+.label-list { display: grid; gap: .75rem; }
+.label-list div { display: grid; grid-template-columns: minmax(0, 22rem) 1fr; gap: 1rem; align-items: baseline; }
+.label-list dd { margin: 0; }
+.label-list .tag { display: inline-block; }
+.flag-list { list-style: none; padding: 0; }
+.flag-list li { padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.flag-list .hint { display: block; }
+.flag-list p { margin: .3rem 0 0; }
+@media (max-width: 40rem) {
+  .label-list div { grid-template-columns: 1fr; gap: .25rem; }
+}

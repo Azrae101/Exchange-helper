@@ -1,6 +1,12 @@
 // All guide content lives here. Edit this file to add or change guides.
 // Section types: "timeline" (date + text), "text" (paragraphs), "steps" (ordered), "list" (bullets), "checklist" (tickable, saved in the browser).
 // Optional on a section: intro (text before), outro (text after), added: true (marks text not written by the guide's author).
+// Quality fields (shown on the site, see "How this wiki is maintained"):
+//   updated (on a guide): date the guide was last edited, "YYYY-MM-DD".
+//   checked (on a section): when the section was last checked against its source, "YYYY-MM" or "YYYY-MM-DD".
+//     Without it, the guide's updated date is used. Sections checked more than 12 months ago are marked on the site.
+//   verifiedBy (on a section): other students who confirmed it, e.g. [{ by: "Law, spring 2027", date: "2027-06-01" }].
+//   Flags on outdated or conflicting information live in data/flags.js.
 // logo: path to the university's logo file. If the file is missing, the site shows the code (e.g. TYO) as a stamp instead.
 // An item is either a string or { text, url }.
 
@@ -25,6 +31,7 @@ const GUIDES = [
     country: "Japan",
     city: "Tokyo, Japan\nYotsuya campus",
     author: "Clara, Cognitive Science (BSc), Aarhus University\nspring semester 2026",
+    updated: "2026-11-27",
     summary:
       "I took a semester of electives (tilvalg) at Sophia through its English-taught exchange programme in the Faculty of Liberal Arts. " +
       "The semester runs April to July, but the paperwork starts about a year and a half earlier: I applied in November 2024 and landed in Tokyo in April 2026. " +
@@ -237,6 +244,7 @@ const GUIDES = [
         title: "Sophia's registration rules for exchange students",
         type: "list",
         added: true,
+        checked: "2025-10",
         stage: "Courses and pre-approval",
         level: "destination",
         intro: "Added from Sophia's course registration page for exchange students (read in October 2025). Check the current version before you plan.",
@@ -467,6 +475,7 @@ const GUIDES = [
     "country": "China",
     "city": "Hefei, Anhui, China\nEast Campus",
     "author": "Clara, Cognitive Science (BSc), Aarhus University\nInternational Winter Camp, December 2025",
+    "updated": "2026-11-27",
     "summary": "The camp ran from December 22 to 31 with around 30 participants. (The dates are a bit different this year). It mixed academic lectures, cultural activities and excursions around Hefei and Anhui province.",
     "facts": [
       [
