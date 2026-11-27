@@ -1,6 +1,6 @@
 // ---- Settings: replace with your own links ----
 const FEEDBACK_URL = "https://forms.gle/REPLACE_ME";   // Google Form for feedback
-const SHARE_EMAIL = "your.email@student.utwente.nl";    // where shared guides go
+const SHARE_EMAIL = "clar.holst@gmail.com";    // where shared guides go
 
 const app = document.getElementById("app");
 document.getElementById("feedback-link").href = FEEDBACK_URL;
@@ -68,8 +68,9 @@ const MONTHS = ["January", "February", "March", "April", "May", "June", "July", 
 const today = () => new Date().toISOString().slice(0, 10);
 function fmtDate(s) {
   if (!s) return "";
+  // DD.MM.YYYY, leaving out the parts a date doesn't have: "2025-10" -> "10.2025", "2025" -> "2025"
   const [y, m, d] = String(s).split("-").map(Number);
-  return [d, MONTHS[m - 1], y].filter(Boolean).join(" ");
+  return [d, m].filter(Boolean).map((n) => String(n).padStart(2, "0")).concat(y).join(".");
 }
 function monthsSince(s) {
   const [y, m, d] = String(s).split("-").map(Number);
@@ -198,10 +199,14 @@ function semesterRange(r) {
 }
 
 // Card for a university: travel reports first, a student guide is a bonus
-function destinationCard(d) {
+// opts.rank: place in a ranked list; opts.value: the ranked value as a tag.
+// Ignores a non-object second argument, so .map(destinationCard) keeps working.
+function destinationCard(d, opts) {
+  const { rank, value } = opts && typeof opts === "object" ? opts : {};
   const r = d.report;
   const flags = destinationFlags(d).length;
   const tags = [
+    value || "",
     r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : `<span class="tag">No travel reports yet</span>`,
     r && r.recommend_total ? `<span class="tag ${r.recommend_yes / r.recommend_total >= 0.8 ? "tag-strong" : ""}">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
     r && semesterRange(r) ? `<span class="tag">${esc(semesterRange(r))}</span>` : "",
@@ -209,6 +214,7 @@ function destinationCard(d) {
     flags ? `<span class="tag tag-urgent">${plural(flags, "open flag")}</span>` : "",
   ].join("");
   return `<li><a href="${d.href}">
+    ${rank ? `<span class="rank-no" aria-label="Rank ${rank}">${rank}</span>` : ""}
     ${d.guide ? badge(d.guide) : `<span class="stamp">${esc(initials(d.name))}</span>`}
     <div><h3>${esc(d.name)}</h3>
       <p>${esc(placeOf(d))}${d.isCamp ? `<br>${esc(d.type)}` : ""}</p>
@@ -294,8 +300,12 @@ function route() {
   const [head, ...rest] = hash.split("/");
   const section = head.startsWith("guide-") && isCampGuide(GUIDES.find((g) => g.id === head.slice(6))) ? "camps"
     : /^(guide|stage|country|uni)-/.test(head) || head === "guides" || head === "reports" ? "exchanges" : head;
-  document.querySelectorAll(".top nav a").forEach((a) =>
-    a.classList.toggle("active", a.getAttribute("href") === "#" + section));
+  // Nav links point at home.html#<section>, so compare the hash part only
+  document.querySelectorAll(".top nav a").forEach((a) => {
+    const on = !a.classList.contains("open") && a.hash === "#" + section;
+    a.classList.toggle("active", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
 
   window.scrollTo(0, 0);
   if (head.startsWith("stage-")) renderStagePage(decodeURIComponent(head.slice(6)));
@@ -317,11 +327,76 @@ window.addEventListener("hashchange", route);
 
 // ---------- Exchanges (start page): travel reports first ----------
 const HUB_KEY = "hub-filters";
+// The Reviews page ranks with the same metrics as Where to go (rankings.js), plus plain A-Z
+const HUB_SORTS = { az: "A-Z", ...Object.fromEntries(Object.entries(RANKINGS.METRICS).map(([k, m]) => [k, m.label])) };
+const HUB_VIEWS = { unis: "Universities", countries: "Countries" };
 const SORTS = {
   country: "Country (A-Z)",
   reports: "Most travel reports",
   recommend: "Most recommended",
 };
+// ---------- Rankings on the Reviews page ----------
+// Priors (the averages small samples are pulled toward) always come from every university,
+// so a country filter doesn't change a university's score.
+let rankPriorCache;
+function rankPriors() {
+  if (rankPriorCache) return rankPriorCache;
+  const unis = reportUnis().map(RANKINGS.uniRow);
+  return (rankPriorCache = { unis: RANKINGS.priors(unis), countries: RANKINGS.priors(RANKINGS.countryRows(unis)) });
+}
+const rankValue = (metric, row) => `<span class="tag tag-rank">${RANKINGS.METRICS[metric].value(row)}</span>`;
+
+// One country with its university cards. before/after go around the country name in the heading.
+function countryGroup(country, cards, before = "", after = "") {
+  return `<section class="country-group">
+    <h2>${before}<a href="#country-${slug(country)}">${esc(country)}</a>
+      <span class="hint">${plural(cards.length, "university", "universities")}</span>${after}</h2>
+    <ul class="guide-list">${cards.join("")}</ul></section>`;
+}
+
+// Universities ranked by one metric, in up to three groups:
+// enough reports to rank (3+), fewer reports (ranked among themselves), and places the metric can't score.
+function rankUniCards(ds, metric) {
+  const rows = ds.filter((d) => d.report).map((d) => Object.assign(RANKINGS.uniRow(d.report), { d }));
+  const { ranked, unranked } = RANKINGS.rank(rows, metric, rankPriors().unis);
+  const none = [...unranked.map((r) => r.d), ...ds.filter((d) => !d.report)];
+  return { ranked, none };
+}
+function rankedUnis(ds, metric) {
+  const { ranked, none } = rankUniCards(ds, metric);
+  const big = ranked.filter((r) => r.n >= RANKINGS.MIN), small = ranked.filter((r) => r.n < RANKINGS.MIN);
+  const list = (rows, from = 1) => `<ol class="guide-list ranked">${rows.map((r, i) =>
+    destinationCard(r.d, { rank: from + i, value: rankValue(metric, r) })).join("")}</ol>`;
+  return (big.length ? list(big) : "")
+    + (small.length ? `<h2 class="results-heading">Fewer than ${RANKINGS.MIN} travel reports</h2>
+        <p class="hint">Ranked separately, because one or two students can make a place look better or worse than it is.</p>${list(small)}` : "")
+    + (none.length ? `<h2 class="results-heading">Not ranked</h2>
+        <p class="hint">${metric === "cheap" ? "No rent reported, or no travel reports yet." : "No travel reports yet."}</p>
+        <ul class="guide-list">${none.map((d) => destinationCard(d)).join("")}</ul>` : "");
+}
+function rankedCountries(ds, metric) {
+  const byCountry = {};
+  ds.forEach((d) => (byCountry[d.country] ||= []).push(d));
+  const uniRows = ds.filter((d) => d.report).map((d) => RANKINGS.uniRow(d.report));
+  // Countries the metric can't score (no rent, or only guide-only places) fall into "rest"
+  const { ranked } = RANKINGS.rank(RANKINGS.countryRows(uniRows), metric, rankPriors().countries);
+  const rankedNames = ranked.map((r) => r.name);
+  const rest = Object.keys(byCountry).filter((c) => !rankedNames.includes(c)).sort((a, b) => a.localeCompare(b));
+  const group = (c, before, row) => {
+    const { ranked: rs, none } = rankUniCards(byCountry[c], metric);
+    const cards = [...rs.map((r) => destinationCard(r.d, { value: rankValue(metric, r) })), ...none.map((d) => destinationCard(d))];
+    return countryGroup(c, cards, before, row ? rankValue(metric, row) : "");
+  };
+  const big = ranked.filter((r) => r.n >= RANKINGS.MIN), small = ranked.filter((r) => r.n < RANKINGS.MIN);
+  return big.map((r, i) => group(r.name, `<span class="rank-no">${i + 1}</span>`, r)).join("")
+    + (small.length ? `<h2 class="results-heading">Fewer than ${RANKINGS.MIN} travel reports</h2>
+        <p class="hint">Ranked separately, because one or two students can make a country look better or worse than it is.</p>` : "")
+    + small.map((r, i) => group(r.name, `<span class="rank-no">${i + 1}</span>`, r)).join("")
+    + (rest.length ? `<h2 class="results-heading">Not ranked</h2><p class="hint">${
+        metric === "cheap" ? "No rent reported, or no travel reports yet." : "No travel reports yet."}</p>` : "")
+    + rest.map((c) => group(c, "")).join("");
+}
+
 function renderGuides() {
   const all = exchanges();
   const reports = reportUnis();
@@ -329,9 +404,13 @@ function renderGuides() {
   const countries = [...new Set(all.map((d) => d.country))].sort((a, b) => a.localeCompare(b));
   let saved = {};
   try { saved = JSON.parse(sessionStorage.getItem(HUB_KEY)) || {}; } catch {}
+  // Older saved choices from the previous sort menu
+  const legacy = { country: ["az", "countries"], reports: ["popular", "unis"], recommend: ["rated", "unis"] }[saved.sort];
+  let sort = legacy ? legacy[0] : HUB_SORTS[saved.sort] ? saved.sort : "az";
+  let view = legacy ? legacy[1] : HUB_VIEWS[saved.view] ? saved.view : "countries";
 
   app.innerHTML = `
-    <div class="hero">
+    <div class="hero dark-banner">
       <h1>What AU students said about their exchange</h1>
       <p class="lede">${totalReports} travel reports from AU students at ${reports.length} universities, summarised:
         what went well, what went wrong, housing, costs and which courses got recognised.
@@ -348,10 +427,17 @@ function renderGuides() {
         <select id="hub-country"><option value="">All countries</option>
           ${countries.map((c) => `<option ${saved.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
         </select></div>
-      <div><label for="hub-sort">Sort by</label>
-        <select id="hub-sort">
-          ${Object.entries(SORTS).map(([v, t]) => `<option value="${v}" ${saved.sort === v ? "selected" : ""}>${t}</option>`).join("")}
-        </select></div>
+    </div>
+    <div class="rank-bar">
+      <div class="rank-row"><span id="rank-label">Rank by</span>
+        <div class="seg" role="group" aria-labelledby="rank-label" id="hub-sort">
+          ${Object.entries(HUB_SORTS).map(([k, t]) => `<button type="button" data-key="${k}" aria-pressed="${k === sort}">${esc(t)}</button>`).join("")}
+        </div></div>
+      <div class="rank-row"><span id="view-label">Show</span>
+        <div class="seg" role="group" aria-labelledby="view-label" id="hub-view">
+          ${Object.entries(HUB_VIEWS).map(([k, t]) => `<button type="button" data-key="${k}" aria-pressed="${k === view}">${esc(t)}</button>`).join("")}
+        </div></div>
+      <p class="hint" id="hub-why" aria-live="polite"></p>
     </div>
     <p class="hint hub-links"><a href="#reports">Which host courses got recognised as what?</a> ·
       <a href="#camps">Looking for camps and summer schools?</a> ·
@@ -364,10 +450,12 @@ function renderGuides() {
 
   const q = document.getElementById("hub-q");
   const countrySel = document.getElementById("hub-country");
-  const sortSel = document.getElementById("hub-sort");
   const update = () => {
-    const f = { q: q.value, country: countrySel.value, sort: sortSel.value };
+    const f = { q: q.value, country: countrySel.value, sort, view };
     try { sessionStorage.setItem(HUB_KEY, JSON.stringify(f)); } catch {}
+    document.getElementById("hub-why").textContent = sort === "az"
+      ? (view === "countries" ? "Countries and universities in alphabetical order." : "Universities in alphabetical order.")
+      : RANKINGS.METRICS[sort].why;
     const inFilter = (x) => !x.isCamp && (!f.country || x.country === f.country);
     const shown = all.filter(inFilter);
     const terms = searchTerms(f.q);
@@ -386,20 +474,13 @@ function renderGuides() {
       }
       
       if (!shown.length) out.innerHTML = pinnedSection + `<p class="empty">No universities match these filters.</p>`;
-      else if (f.sort === "reports" || f.sort === "recommend") {
-        const rate = (d) => d.report && d.report.recommend_total ? d.report.recommend_yes / d.report.recommend_total : -1;
-        const count = (d) => d.report ? d.report.report_count : 0;
-        const sorted = [...shown].sort(f.sort === "reports"
-          ? (a, b) => count(b) - count(a) || a.name.localeCompare(b.name)
-          : (a, b) => rate(b) - rate(a) || count(b) - count(a));
-        out.innerHTML = pinnedSection + `<ul class="guide-list">${sorted.map(destinationCard).join("")}</ul>`;
+      else if (sort === "az") {
+        const byName = [...shown].sort((a, b) => a.name.localeCompare(b.name));
+        out.innerHTML = pinnedSection + (view === "unis"
+          ? `<ul class="guide-list">${byName.map((d) => destinationCard(d)).join("")}</ul>`
+          : byCountry.map((c) => countryGroup(c, shown.filter((d) => d.country === c).map((d) => destinationCard(d)))).join(""));
       } else {
-        out.innerHTML = pinnedSection + byCountry.map((c) => {
-          const ds = shown.filter((d) => d.country === c);
-          return `<section class="country-group">
-            <h2><a href="#country-${slug(c)}">${esc(c)}</a> <span class="hint">${plural(ds.length, "university", "universities")}</span></h2>
-            <ul class="guide-list">${ds.map(destinationCard).join("")}</ul></section>`;
-        }).join("");
+        out.innerHTML = pinnedSection + (view === "unis" ? rankedUnis(shown, sort) : rankedCountries(shown, sort));
       }
       fixMissingLogos();
       return;
@@ -424,11 +505,36 @@ function renderGuides() {
   };
   q.addEventListener("input", update);
   countrySel.addEventListener("change", update);
-  sortSel.addEventListener("change", update);
+  const pick = (id, set) => document.querySelectorAll(`#${id} button`).forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    set(b.dataset.key);
+    update();
+  }));
+  pick("hub-sort", (k) => { sort = k; });
+  pick("hub-view", (k) => { view = k; });
   update();
 }
 
 // ---------- Camps and summer schools: kept apart from semester exchanges ----------
+const isSchool = (type) => /school/i.test(type || "");
+
+// A camp guide gets a bigger card than a university: the key facts are the point
+function campGuideCard(d) {
+  const g = d.guide;
+  const flags = destinationFlags(d).length;
+  const facts = (g.facts || []).slice(0, 4).map((f) => (Array.isArray(f) ? f : [f.label, f.value]));
+  return `<li><a class="camp-card" href="${d.href}">
+    <div class="camp-card-head">${badge(g)}
+      <div><p class="eyebrow">${esc(g.kind || "Camp")}</p><h3>${esc(g.name)}</h3><p class="hint">${esc(placeOf(d))}</p></div>
+    </div>
+    <p class="camp-summary">${esc(g.summary || "")}</p>
+    ${facts.length ? `<dl class="camp-facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
+    <p class="camp-foot"><span class="tag tag-strong">Student guide</span>
+      ${flags ? `<span class="tag tag-urgent">${plural(flags, "open flag")}</span>` : ""}
+      <span class="go">Read the guide <span aria-hidden="true">→</span></span></p>
+  </a></li>`;
+}
+
 function renderCamps() {
   const guides = camps();
   const items = ((typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES.items) || [])
@@ -436,22 +542,56 @@ function renderCamps() {
     .map((it) => ({ it, why: [], days: daysUntil(it.deadline) }))
     .filter((x) => x.days === null || x.days >= 0)
     .sort((a, b) => (a.days ?? 9999) - (b.days ?? 9999));
+  const nSchools = items.filter((x) => isSchool(x.it.type)).length;
+  const next = items.find((x) => x.days !== null);
+  const filters = nSchools && nSchools < items.length ? `
+    <div class="seg" role="group" aria-label="Show">
+      <button type="button" data-kind="all" aria-pressed="true">All <span>${items.length}</span></button>
+      <button type="button" data-kind="camp" aria-pressed="false">Camps <span>${items.length - nSchools}</span></button>
+      <button type="button" data-kind="school" aria-pressed="false">Summer and winter schools <span>${nSchools}</span></button>
+    </div>` : "";
+
   app.innerHTML = `
-    <div class="hero">
+    <div class="hero dark-banner camps-hero">
+      <p class="eyebrow">Short programmes abroad</p>
       <h1>Camps and summer schools</h1>
-      <p class="lede">Short programmes of a few days to a few weeks, kept apart from semester exchanges.
-        They have their own applications and often their own funding, and usually don't give credits at home.</p>
+      <p class="lede">A few days to a few weeks abroad, kept apart from semester exchanges.</p>
+      <ul class="camp-points">
+        <li><b>Days to weeks</b><span>Much shorter than a semester</span></li>
+        <li><b>Own application</b><span>Separate from your exchange application</span></li>
+        <li><b>Often own funding</b><span>Check what the listing covers</span></li>
+        <li><b>Usually no credits</b><span>Ask your programme if you need ECTS</span></li>
+      </ul>
     </div>
-    <section class="country-group"><h2>From students who went</h2>
-      ${guides.length ? `<ul class="guide-list">${guides.map(destinationCard).join("")}</ul>`
+
+    <section class="block">
+      <div class="block-head"><h2>From students who went</h2>
+        <p class="hint">What the camp was like, written by AU students afterwards.</p></div>
+      ${guides.length ? `<ul class="camp-guides">${guides.map(campGuideCard).join("")}</ul>`
         : `<p class="empty">No camp guides yet.</p>`}
     </section>
-    <section class="country-group"><h2>Open camps and summer schools</h2>
-      <p class="hint">From the opportunity finder. Always check the official site before applying.</p>
+
+    <section class="block">
+      <div class="block-head"><h2>Open to apply</h2>
+        <p class="hint">${plural(items.length, "listing")} from the opportunity finder, soonest deadline first${
+          next ? `. Next deadline ${esc(fmtDate(next.it.deadline))}` : ""}. Always check the official site before applying.</p></div>
+      ${filters}
       ${items.length ? `<ol class="opps">${items.map(oppCard).join("")}</ol>` : `<p class="empty">No open listings right now.</p>`}
-      <p><a href="#finder">Search all opportunities</a></p>
+      <p class="more"><a href="#finder">Search all opportunities <span aria-hidden="true">→</span></a></p>
     </section>
-    <p class="contribute-cta">Been on a camp or summer school? <a href="#share">Write a guide</a>.</p>`;
+
+    <aside class="cta-card">
+      <div><h2>Been on a camp or summer school?</h2>
+        <p>Write a guide so the next student knows what to expect.</p></div>
+      <a class="btn" href="#share">Write a guide</a>
+    </aside>`;
+
+  app.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+    app.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    app.querySelectorAll(".opps .opp").forEach((li) => {
+      li.hidden = b.dataset.kind !== "all" && (b.dataset.kind === "school") !== isSchool(li.dataset.type);
+    });
+  }));
   fixMissingLogos();
 }
 
@@ -1403,17 +1543,30 @@ function renderFinder() {
   update();
 }
 
+// The fetcher writes this when it couldn't summarise a listing; the buttons already say it
+const PLACEHOLDER_SUMMARY = /^details are available on the original listing/i;
+
+// Card for one opportunity, used on the camps page and in the finder.
+// The deadline gets its own box because it's the thing students act on.
 function oppCard({ it, why, days }) {
-  const deadline = it.deadline
-    ? (days < 0 ? `Deadline passed (${esc(it.deadline)})` : `Deadline ${esc(it.deadline)}<br>${days} day${days === 1 ? "" : "s"} left`)
-    : "Deadline not stated";
-  const meta = [it.type, it.organiser, it.country].filter(Boolean).map(esc).join("<br>");
-  return `<li class="opp">
-    <h3>${esc(it.name || it.title)}</h3>
-    <p class="hint">${meta}</p>
-    <p class="opp-tags"><span class="tag ${it.funding === "fully funded" ? "tag-strong" : ""}">${esc(it.funding || "funding unknown")}</span>
-      <span class="tag ${days !== null && days >= 0 && days <= 14 ? "tag-urgent" : ""}">${deadline}</span></p>
-    <p>${esc(it.summary || "")}</p>
+  const date = esc(fmtDate(it.deadline));
+  const when = !it.deadline
+    ? `<div class="opp-when unknown"><b>–</b><span>No deadline stated</span></div>`
+    : days < 0
+      ? `<div class="opp-when closed"><b>Closed</b><span>${date}</span></div>`
+      : `<div class="opp-when${days <= 14 ? " urgent" : ""}"><b>${days}</b><span>day${days === 1 ? "" : "s"} left</span><small>${date}</small></div>`;
+  const name = String(it.name || it.title || "").replace(/\s*\(\s*\)/g, "");
+  const meta = [it.organiser, it.country, it.programme_dates].filter(Boolean).map(esc).join(" · ");
+  const summary = it.summary && !PLACEHOLDER_SUMMARY.test(it.summary) ? it.summary : "";
+  return `<li class="opp" data-type="${esc(it.type || "")}">
+    <div class="opp-top">
+      <p class="opp-tags">${it.type ? `<span class="tag">${esc(capFirst(it.type))}</span>` : ""}
+        <span class="tag ${it.funding === "fully funded" ? "tag-strong" : ""}">${esc(capFirst(it.funding || "funding unknown"))}</span></p>
+      ${when}
+    </div>
+    <h3>${esc(name)}</h3>
+    ${meta ? `<p class="hint">${meta}</p>` : ""}
+    ${summary ? `<p class="opp-summary">${esc(summary)}</p>` : ""}
     ${it.eligibility ? `<p class="hint">Who can apply: ${esc(it.eligibility)}</p>` : ""}
     ${it.covers && it.covers.length ? `<p class="hint">Covers: ${it.covers.map(esc).join(", ")}</p>` : ""}
     ${why.length ? `<p class="hint">Matches: ${why.map(esc).join(", ")}</p>` : ""}
@@ -1657,18 +1810,21 @@ function renderShare(targetId, stageSlug) {
     <p class="lede">Ten minutes of your time can save someone weeks of emails.</p>
     ${target ? `<p class="callout">You're adding to <a href="${target.href}">${esc(target.name)}</a>${focusStage ? `, stage “${esc(focusStage)}”` : ""}.
       Write only what's new or different, and we'll fit it into the guide.</p>` : ""}
+    <p class="callout"><strong>Nothing here is required.</strong> Fill in as much or as little as you like.
+      One sentence about one stage already helps the next student, and we're glad you're here.</p>
     <ol class="how-steps">
-      <li><strong>Write what you know.</strong> Skip any stage you don't remember. One good stage is already useful.</li>
+      <li><strong>Write what you know.</strong> Skip anything you don't remember or don't want to share.</li>
       <li><strong>Send it.</strong> Your email app opens with everything filled in. Your draft stays saved in this browser until you clear it.</li>
-      <li><strong>We add it to the site.</strong> We'll email you if something is unclear before it goes up.</li>
+      <li><strong>We read it and approve it.</strong> Nothing goes on the site until it has been read and approved.
+        We'll email you if something is unclear.</li>
     </ol>
     <p class="hint">Only want to fix one thing? Use “Suggest an edit”, “Confirm it's still right” or “Flag” at the bottom of any guide section.
       <a href="#about">How this wiki is maintained</a></p>
     <form id="share-form" novalidate>
       <fieldset class="profile"><legend>Your exchange</legend>
         <div class="two-col">
-          <div><label for="s-uni">University <span class="hint">required</span></label>
-            <input type="text" id="s-uni" required value="${v("s-uni")}"></div>
+          <div><label for="s-uni">University</label>
+            <input type="text" id="s-uni" value="${v("s-uni")}"></div>
           <div><label for="s-place">City and country</label><input type="text" id="s-place" value="${v("s-place")}"></div>
           <div><label for="s-kind">Kind of stay</label><select id="s-kind">
             ${KINDS.map((k) => `<option ${draft["s-kind"] === k ? "selected" : ""}>${k}</option>`).join("")}</select></div>
@@ -1691,7 +1847,8 @@ function renderShare(targetId, stageSlug) {
       <label for="s-tips">What do you wish you'd known?</label><textarea id="s-tips">${v("s-tips")}</textarea>
       <label for="s-contact">How other students can reach you <span class="hint">optional, e.g. email or LinkedIn</span></label>
       <input type="text" id="s-contact" value="${v("s-contact")}">
-      <label class="inline consent"><input type="checkbox" id="s-consent"> I wrote this myself, and it may be published on the site.</label>
+      <label class="inline consent"><input type="checkbox" id="s-consent"> I wrote this myself, and it may be published on the site once it's approved.
+        <span class="hint">Optional. If you leave it unticked, we'll ask you before publishing anything.</span></label>
       <p id="share-status" class="hint" aria-live="polite"></p>
       <div class="button-row">
         <button type="submit" id="send">Send guide</button>
@@ -1712,6 +1869,8 @@ function renderShare(targetId, stageSlug) {
       `University: ${val("s-uni")}`, `City and country: ${val("s-place")}`, `Kind: ${val("s-kind")}`,
       `When: ${val("s-when")}`, `Programme and home university: ${val("s-programme")}`,
       `Name to show: ${val("s-name") || "(anonymous)"}`, `Contact for other students: ${val("s-contact") || "(none)"}`,
+      `May be published once approved: ${document.getElementById("s-consent").checked ? "yes" : "not ticked, ask before publishing"}`,
+      "Status: waiting for approval",
     ];
     if (target) out.push(`Adding to: ${target.name}${focusStage ? `, ${focusStage}` : ""}`);
     out.push("");
@@ -1720,26 +1879,19 @@ function renderShare(targetId, stageSlug) {
     if (val("s-tips")) out.push("## What I wish I'd known", val("s-tips"), "");
     return out.join("\n");
   };
+  // No field is required. We only stop a completely blank form, so nobody sends an empty email by accident.
   const check = () => {
-    const hasContent = [...EXCHANGE_STAGES.map((_, i) => stageField(i)), "s-courses", "s-tips"].some((f) => val(f));
-    const problem = !val("s-uni") ? ["s-uni", "Add the university you went to."]
-      : !hasContent ? [stageField(0), "Write something in at least one stage, the courses or the tips."]
-      : !document.getElementById("s-consent").checked ? ["s-consent", "Tick the box to confirm you wrote this and it may be published."]
-      : null;
-    if (problem) {
-      status.textContent = problem[1];
-      const el = document.getElementById(problem[0]);
-      el.closest("details")?.setAttribute("open", "");
-      el.focus();
-    }
-    return !problem;
+    if (SHARE_FIELDS.some((f) => val(f) && f !== "s-kind")) return true;
+    status.textContent = "There's nothing to send yet. Write anything you like, even one line.";
+    return false;
   };
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!check()) return;
-    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Exchange Helper guide: " + val("s-uni"))}&body=${encodeURIComponent(text())}`;
-    status.textContent = "Your email app should open now. If nothing happens, use Copy text.";
+    const subject = "Exchange Helper guide (waiting for approval): " + (val("s-uni") || "no university given");
+    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
+    status.textContent = "Thank you for sharing! Your email app should open now. We'll read it and approve it before it goes on the site. If nothing opens, use Copy text.";
   });
   document.getElementById("copy").addEventListener("click", () => {
     if (!check()) return;

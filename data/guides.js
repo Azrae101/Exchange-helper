@@ -245,6 +245,7 @@ const GUIDES = [
         type: "list",
         added: true,
         checked: "2025-10",
+        verifiedBy: [{ by: "A student (programme and semester not given)", date: "2026-11-27" }],
         stage: "Courses and pre-approval",
         level: "destination",
         intro: "Added from Sophia's course registration page for exchange students (read in October 2025). Check the current version before you plan.",
@@ -447,6 +448,7 @@ const GUIDES = [
           { text: "Order an extra official transcript if you need one (from 10 September).", label: "Order online", url: "https://piloti.sophia.ac.jp/eng/academicrecords/certificate/" },
           "Sophia emails one official transcript to AU in mid-September, then send your recognition request",
         ],
+        outro: "When AU transferred my credits home, all my Sophia courses were counted as pass/fail.",
       },
     ],
 
@@ -460,7 +462,7 @@ const GUIDES = [
       { code: "ARPH3060", host: "Introduction to Ethics", credits: 4, home: "Tilvalg", status: "approved" },
     ],
     coursesNote: {
-      text: "The final transcript lists 16 Sophia credits in total. Sophia credits are converted to ECTS by AU.",
+      text: "The final transcript lists 16 Sophia credits in total. Sophia credits are converted to ECTS by AU, and all my courses were counted as pass/fail when the credits were transferred home.",
       label: "Search Sophia's syllabus",
       url: "https://piloti.sophia.ac.jp/eng/academic/syllabi/syllabus-inquiry/",
     },

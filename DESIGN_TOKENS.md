@@ -55,6 +55,16 @@
 --after: #b26b00;       /* Post-exchange (brown) */
 ```
 
+
+### Shape and depth (style.css)
+```css
+--radius: 10px;        /* cards, panels */
+--radius-sm: 6px;      /* tags, small boxes */
+--shadow: ...;         /* resting card; darker in dark mode */
+--shadow-hover: ...;   /* card on hover */
+--hero / --hero-text / --hero-muted / --yes   /* now also defined in style.css */
+```
+
 ---
 
 ## Typography
