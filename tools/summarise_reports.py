@@ -1,5 +1,5 @@
 """
-Reads AU travel reports (PDFs) and turns them into data/reports.js for the Swapnotes site.
+Reads AU travel reports (PDFs) and turns them into data/reports.js for the Exchange Helper site.
 
 The AI does the reading once, offline. The website stays static (GitHub Pages),
 and no API key ever ends up in the browser.

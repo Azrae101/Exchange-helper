@@ -173,16 +173,34 @@ const GUIDES = [
     author: "Clara, Cognitive Science (BSc), Aarhus University",
     when: "International Winter Camp, December 2025",
     summary:
-      "A ten-day winter camp run by USTC's International College: academic lectures, lab tours, Chinese language and culture classes, and field trips around Hefei, with free accommodation on campus. " +
+      "A ten-day winter camp run by USTC's International College: academic lectures, lab tours, Chinese language and culture classes, and field trips around Hefei, staying on campus. " +
       "It's a short, low-risk way to see what studying in China is like, and a good way to check out USTC if you're considering a master's there.",
     facts: [
       ["Dates", "22 to 31 December 2025"],
       ["Format", "10-day camp, no credits"],
-      ["Accommodation", "Free, twin room on campus"],
+      ["Accommodation", "Twin room on campus"],
       ["Language", "English, plus basic Chinese classes"],
+      ["Next camp", "19 December 2026 to 1 January 2027"],
+      ["Fee (2026/27)", "3,000 CNY, scholarships available"],
     ],
 
     sections: [
+      {
+        title: "The 2026/27 camp: dates, fee and who can apply",
+        type: "list",
+        intro: "From USTC's official call for applications. Check the page for changes before you apply.",
+        items: [
+          "Dates: 19 December 2026 to 1 January 2027 in Hefei, a few days longer than the 2025 camp.",
+          "Deadline: 8 November 2026 (China time, UTC+8). The online application and all required documents must be in by then.",
+          "Fee: 3,000 CNY, which covers tuition, a twin room on campus and the field trips. Insurance and travel are not included.",
+          "Scholarship: strong applicants can get the USTC Fellowship, which can cover some or all of travel, medical insurance, accommodation and a stipend.",
+          "Who can apply: non-Chinese citizens with a valid passport and good English, who are bachelor's or master's students or have finished one of those degrees.",
+          "You can't apply if you've already been to a USTC International Winter or Summer Camp.",
+          "How to apply: in USTC's online application system, register, then choose Start Application, Application, Non-Degree Programs Application and Winter Camp. Fill in the form, upload the documents (fields with an asterisk are required) and submit.",
+          "Questions: email visiting@ustc.edu.cn or call +86 551 6360 3531.",
+          { text: "Official call for applications at USTC's International College", url: "https://ic.ustc.edu.cn/?abroad=179" },
+        ],
+      },
       {
         title: "How I found it and applied",
         type: "list",
@@ -190,7 +208,7 @@ const GUIDES = [
           { text: "I found the camp through a site that lists exchange programmes and camps.", url: "https://opportunitiescorners.com/category/exchange-programs/", label: "Opportunities Corners" },
           "In the motivation, I connected the camp to concrete goals: my studies, my startup, and that I was considering a master's at USTC. Naming what you want from the lectures, lab tours and cultural exchange makes it specific.",
           "I was asked to be a student representative and speak at the opening ceremony. Have two or three minutes ready about who you are and why you came, just in case.",
-          "TODO: application deadline, documents and how long it took to hear back",
+          "TODO: which documents you uploaded and how long it took to hear back",
           "TODO: visa, what you needed as a Danish citizen and how long it took",
         ],
       },

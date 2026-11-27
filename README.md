@@ -1,4 +1,4 @@
-# Swapnotes
+# Exchange Helper
 
 Exchange and camp guides from students who already went, plus summaries of AU travel reports.
 

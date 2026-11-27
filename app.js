@@ -383,7 +383,7 @@ function renderShare() {
   document.getElementById("send").onclick = () => {
     const body = ["University: " + val("s-uni"), "", "How I applied:", val("s-steps"), "",
       "Courses:", val("s-courses"), "", "Tips:", val("s-tips")].join("\n");
-    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes guide: " + val("s-uni"))}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Exchange Helper guide: " + val("s-uni"))}&body=${encodeURIComponent(body)}`;
   };
 }
 const val = (id) => document.getElementById(id).value.trim();
