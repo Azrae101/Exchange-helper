@@ -138,12 +138,12 @@ app.addEventListener("submit", (event) => {
   saveMyFlag(entry);
   const body = [`Problem: ${FLAG_TYPES[type]}`, `Where: ${form.dataset.label}`, `Link: ${location.href.split("#")[0]}${form.dataset.href}`, "",
     note, "", "-- For the maintainer: paste this into data/flags.js while you check it --", JSON.stringify(entry, null, 2) + ","].join("\n");
-  location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes flag: " + form.dataset.label)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Exchange Helper flag: " + form.dataset.label)}&body=${encodeURIComponent(body)}`;
   status.textContent = "Thanks. Your email app should open with the flag filled in. Send it, and a maintainer will check it.";
 });
 
 function confirmHref(g, sec, permalink) {
-  const subject = `Swapnotes confirmation: ${g.name}, ${sec.title}`;
+  const subject = `Exchange Helper confirmation: ${g.name}, ${sec.title}`;
   const body = `I've been through this too, and this section is still right.\n\nGuide: ${g.name}\nSection: ${sec.title}\n`
     + `Link: ${location.href.split("#")[0]}${permalink}\nMy programme and semester abroad: \nAnything to add or correct: \n\n`
     + `-- For the maintainer: add this to the section's verifiedBy in data/guides.js --\n{ by: "<programme, semester>", date: "${today()}" }\n`;
@@ -493,12 +493,7 @@ function renderUni(uniSlug, anchor) {
           <a href="#about">How this wiki is maintained</a></p>
         ${d.guide ? `<p>A student has also written a guide: <a href="#guide-${d.guide.id}">read the ${esc(d.guide.name)} guide</a>.</p>` : ""}
       </div>
-      <dl class="facts">
-        <div><dt>Travel reports</dt><dd>${r.report_count}</dd></div>
-        ${r.recommend_total ? `<div><dt>Would recommend</dt><dd>${r.recommend_yes} of ${r.recommend_total}</dd></div>` : ""}
-        <div><dt>Courses mentioned</dt><dd>${r.courses.length}</dd></div>
-        <div><dt>Housing reports</dt><dd>${r.housing.length}</dd></div>
-      </dl>
+      ${reportFacts(r)}
       <nav class="toc" aria-label="On this page"><p class="hint">On this page</p><ol>
         <li><a href="${reportHref(r)}/summary">What students said</a></li>
         ${r.top_tips.length ? `<li><a href="${reportHref(r)}/tips">Tips</a></li>` : ""}
@@ -518,8 +513,7 @@ function renderUni(uniSlug, anchor) {
           return cats.length ? `<div><dt>${esc(s)}</dt><dd>${cats.map((c) =>
             `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${r.report_count}</span>`).join(" ")}</dd></div>` : "";
         }).join("")}</dl></section>` : ""}
-      ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}<ul>${r.housing.map((h) =>
-        `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul></section>` : ""}
+      ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}${housingTable(r.housing)}</section>` : ""}
       ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${partFlags("courses")}${courseTable(r.courses)}
         <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p></section>` : ""}
       <section class="report-flag"><h2>Something here outdated or conflicting?</h2>
@@ -635,7 +629,7 @@ function loadChecks(id) { try { return JSON.parse(localStorage.getItem("checks-"
 function saveChecks(id, v) { try { localStorage.setItem("checks-" + id, JSON.stringify(v)); } catch {} }
 
 function suggestEditHref(g, sec, permalink) {
-  const subject = `Swapnotes correction: ${g.name}, ${sec.title}`;
+  const subject = `Exchange Helper correction: ${g.name}, ${sec.title}`;
   const body = `Guide: ${g.name}\nSection: ${sec.title}\nLink: ${location.href.split("#")[0]}${permalink}\n\n`
     + `What should change, and how do you know? (A link to an official source helps.)\n\n`;
   return `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -1421,6 +1415,40 @@ function oppCard({ it, why, days }) {
 // ---------- Travel reports (AI-summarised) ----------
 const MOVEON_URL = "https://au.adv-pub.moveon4.de/exchange-home/";
 
+// Shared layout for one university's travel reports, used here and on the university page
+const capFirst = (t) => t ? String(t).charAt(0).toUpperCase() + String(t).slice(1) : t;
+function recommendMeter(r) {
+  if (!r.recommend_total) return `<span class="hint">No ratings given</span>`;
+  const pct = Math.round((r.recommend_yes / r.recommend_total) * 100);
+  return `<span class="meter" aria-hidden="true"><span style="width:${pct}%"></span></span>
+    <span>${r.recommend_yes} of ${r.recommend_total} would recommend</span>`;
+}
+function reportFacts(r) {
+  return `<dl class="facts">
+    <div><dt>Travel reports</dt><dd>${r.report_count}</dd></div>
+    <div><dt>Semesters</dt><dd>${esc(semesterRange(r) || "Not stated")}</dd></div>
+    <div><dt>Would recommend</dt><dd>${r.recommend_total ? `${r.recommend_yes} of ${r.recommend_total}` : "No ratings"}</dd></div>
+    <div><dt>Courses named</dt><dd>${r.courses.length}</dd></div>
+  </dl>`;
+}
+function housingTable(housing) {
+  return `<div class="table-wrap"><table class="housing-table">
+    <thead><tr><th>Where students lived</th><th>Per month</th><th>Tip</th></tr></thead>
+    <tbody>${housing.map((h) => `<tr><td>${esc(capFirst(h.type) || "Not stated")}</td>
+      <td>${esc(capFirst(h.monthly_cost) || "Not stated")}</td><td>${esc(h.tip || "")}</td></tr>`).join("")}</tbody>
+  </table></div>`;
+}
+function reportBody(u, h = "h3") {
+  return `<p class="report-summary">${esc(u.summary)}</p>
+    <div class="tips-grid">
+      ${u.top_tips.length ? `<div><${h}>Tips</${h}><ul>${u.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+      ${u.top_warnings.length ? `<div><${h}>Watch out</${h}><ul>${u.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+    </div>
+    ${u.housing.length ? `<${h}>Housing</${h}>${housingTable(u.housing)}` : ""}
+    ${u.courses.length ? `<${h}>Courses taken</${h}>${courseTable(u.courses)}` : ""}`;
+}
+
+const REPORTS_KEY = "reports-filters";
 function renderReports() {
   const unis = reportUnis();
   const total = unis.reduce((n, u) => n + u.report_count, 0);
@@ -1432,30 +1460,75 @@ function renderReports() {
       and run <code>python tools/summarise_reports.py</code>.</p>`;
     return;
   }
+  const countries = [...new Set(unis.map((u) => u.country))].sort((a, b) => a.localeCompare(b));
+  let saved = {};
+  try { saved = JSON.parse(sessionStorage.getItem(REPORTS_KEY)) || {}; } catch {}
 
   app.innerHTML = `
+    ${crumbs([["#exchanges", "Exchanges"]], "All travel reports")}
     <h1>What ${total} AU student${total === 1 ? "" : "s"} said about their exchange</h1>
     <p class="lede">An AI read the travel reports from AU's exchange database and pulled out
-    courses, recognition, housing and tips. Summaries can be wrong. Check the
-    <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>
+    courses, recognition, housing and tips. Students stay anonymous: no names or contact details are kept.
+    Summaries can be wrong, so check the <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>
 
-    <label for="course-search">Which host courses got recognised as what?</label>
-    <input type="text" id="course-search" placeholder="Try “psychology”, “statistics” or “tilvalg”">
-    <div id="course-hits" aria-live="polite"></div>
+    <section class="course-search">
+      <label for="course-search">Which host courses got recognised as what?</label>
+      <input type="text" id="course-search" placeholder="Try “psychology”, “statistics” or “tilvalg”">
+      <div id="course-hits" aria-live="polite"></div>
+    </section>
 
     <h2 style="margin-top:3rem">By university</h2>
-    <div class="uni-list">${unis.map((u) => `
-      <details class="uni">
-        <summary><strong>${esc(u.name)}</strong>
-          <span class="hint">${esc(u.country || "")} · ${u.report_count} report${u.report_count === 1 ? "" : "s"}${u.recommend_total ? `<br>${u.recommend_yes} of ${u.recommend_total} would recommend` : ""}</span></summary>
-        <p><a href="${reportHref(u)}">Open the ${esc(u.name)} page</a></p>
-        <p>${esc(u.summary)}</p>
-        ${u.top_tips.length ? `<h3>Tips</h3><ul>${u.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-        ${u.top_warnings.length ? `<h3>Watch out</h3><ul>${u.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-        ${u.housing.length ? `<h3>Housing</h3><ul>${u.housing.map((h) => `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul>` : ""}
-        ${u.courses.length ? `<h3>Courses taken</h3>${courseTable(u.courses)}` : ""}
-      </details>`).join("")}
-    </div>`;
+    <div class="filter-bar" role="search">
+      <div class="filter-search"><label for="rep-q">University or city</label>
+        <input type="search" id="rep-q" value="${esc(saved.q || "")}" autocomplete="off" placeholder="e.g. Leuven"></div>
+      <div><label for="rep-country">Country</label>
+        <select id="rep-country"><option value="">All countries</option>
+          ${countries.map((c) => `<option ${saved.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select></div>
+      <div><label for="rep-sort">Sort by</label>
+        <select id="rep-sort">${Object.entries(SORTS).map(([v, t]) => `<option value="${v}" ${saved.sort === v ? "selected" : ""}>${t}</option>`).join("")}</select></div>
+    </div>
+    <p id="rep-status" class="hint" aria-live="polite"></p>
+    <div id="rep-list"></div>`;
+
+  const card = (u) => `
+    <details class="uni" id="report-${slug(u.name)}">
+      <summary>
+        <span class="uni-name"><strong>${esc(u.name)}</strong> <span class="hint">${esc(u.country)}</span></span>
+        <span class="uni-meta">
+          <span class="tag">${plural(u.report_count, "report")}</span>
+          ${semesterRange(u) ? `<span class="tag">${esc(semesterRange(u))}</span>` : ""}
+          <span class="uni-rec">${recommendMeter(u)}</span>
+        </span>
+      </summary>
+      <div class="uni-body">
+        ${reportBody(u)}
+        <p class="uni-links"><a href="${reportHref(u)}">Open the ${esc(u.name)} page</a> for problems by stage, flags and more.</p>
+      </div>
+    </details>`;
+
+  const update = () => {
+    const f = { q: val("rep-q"), country: document.getElementById("rep-country").value, sort: document.getElementById("rep-sort").value };
+    try { sessionStorage.setItem(REPORTS_KEY, JSON.stringify(f)); } catch {}
+    const q = f.q.toLowerCase();
+    const shown = unis.filter((u) => (!f.country || u.country === f.country) && (!q || `${u.name} ${u.country} ${u.summary}`.toLowerCase().includes(q)));
+    const rate = (u) => u.recommend_total ? u.recommend_yes / u.recommend_total : -1;
+    document.getElementById("rep-status").textContent =
+      `${plural(shown.length, "university", "universities")}, ${plural(shown.reduce((n, u) => n + u.report_count, 0), "report")}`;
+    const list = document.getElementById("rep-list");
+    if (!shown.length) { list.innerHTML = `<p class="empty">No universities match. Try another name or country.</p>`; return; }
+    if (f.sort === "reports" || f.sort === "recommend") {
+      const sorted = [...shown].sort(f.sort === "reports"
+        ? (a, b) => b.report_count - a.report_count || a.name.localeCompare(b.name)
+        : (a, b) => rate(b) - rate(a) || b.report_count - a.report_count);
+      list.innerHTML = `<div class="uni-list">${sorted.map(card).join("")}</div>`;
+    } else {
+      list.innerHTML = [...new Set(shown.map((u) => u.country))].map((c) => `
+        <section class="country-group"><h3 class="country-heading"><a href="#country-${slug(c)}">${esc(c)}</a></h3>
+          <div class="uni-list">${shown.filter((u) => u.country === c).map(card).join("")}</div></section>`).join("");
+    }
+  };
+  ["rep-q", "rep-country", "rep-sort"].forEach((id) => document.getElementById(id).addEventListener("input", update));
+  update();
 
   const allCourses = unis.flatMap((u) => u.courses.map((c) => ({ ...c, uni: u.name })));
   const input = document.getElementById("course-search");
@@ -1476,7 +1549,7 @@ function courseTable(courses, showUni) {
     <thead><tr>${showUni ? "<th>University</th>" : ""}<th>Course abroad</th><th>ECTS</th><th>Recognised as at AU</th><th>Student's programme</th><th>Semester</th></tr></thead>
     <tbody>${courses.map((c) => `<tr>${showUni ? `<td><a href="#uni-${slug(c.uni)}/courses">${esc(c.uni)}</a></td>` : ""}
       <td>${esc(c.host_course)}${c.note ? `<br><span class="hint">${esc(c.note)}</span>` : ""}</td>
-      <td>${c.ects ?? "?"}</td><td>${esc(c.recognised_as || "not stated")}</td>
+      <td>${c.ects == null ? "?" : esc(c.ects)}</td><td>${esc(c.recognised_as || "Not stated")}</td>
       <td>${esc(c.home_programme || "")}</td><td>${esc(c.semester || "")}</td></tr>`).join("")}</tbody>
   </table></div>`;
 }
@@ -1639,7 +1712,7 @@ function renderShare(targetId, stageSlug) {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!check()) return;
-    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Swapnotes guide: " + val("s-uni"))}&body=${encodeURIComponent(text())}`;
+    location.href = `mailto:${SHARE_EMAIL}?subject=${encodeURIComponent("Exchange Helper guide: " + val("s-uni"))}&body=${encodeURIComponent(text())}`;
     status.textContent = "Your email app should open now. If nothing happens, use Copy text.";
   });
   document.getElementById("copy").addEventListener("click", () => {

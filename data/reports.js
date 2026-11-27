@@ -8,13 +8,13 @@ const REPORTS = {
    "report_count": 1,
    "recommend_yes": 1,
    "recommend_total": 1,
-   "summary": "One Spanish Studies student (spring 2024) rated the stay 5 out of 5, mainly for the language practice, the culture and how quickly local friends included them, also with help on coursework. Living was cheap: under 2,000 DKK a month including rent. The hard part came before departure, when the paperwork took a whole semester and two trips to the embassy in Copenhagen.",
+   "summary": "One Spanish Studies student (spring 2024) rated the stay 5 out of 5, mainly for the language practice, the culture and how quickly local friends included them and helped with coursework. Costs were low: under 2,000 DKK a month including rent. The hard part came before departure: the paperwork took a whole semester and two trips to the embassy in Copenhagen.",
    "top_tips": [
-    "Start the visa and other paperwork a full semester ahead, and expect more than one trip to the embassy in Copenhagen.",
-    "Course sign-up happened about two semesters before departure, and courses could be changed after arrival.",
+    "Start the paperwork a full semester ahead, and expect more than one trip to the embassy in Copenhagen.",
+    "Courses could be changed after arrival, and all courses in the department were open to choose from.",
     "Expect to take notes and do coursework by hand rather than on a laptop.",
     "Sports clubs and dance classes in the city are an easy way to meet people.",
-    "The AU scholarship for students going abroad is worth applying for."
+    "The student received AU's scholarship for students going abroad, so check whether you qualify."
    ],
    "top_warnings": [
     "The paperwork before departure is long and complicated.",
@@ -23,8 +23,8 @@ const REPORTS = {
    "courses": [],
    "housing": [
     {
-     "type": "Student residence, own room with shared kitchen",
-     "monthly_cost": "under 1,500 DKK",
+     "type": "Student residence close to the city centre, own room with shared kitchen",
+     "monthly_cost": "Less than 1,500 DKK",
      "tip": "Found online without help from the university, close to the city centre."
     }
    ],
@@ -37,7 +37,7 @@ const REPORTS = {
      "stage": "Before",
      "category": "visa",
      "severity": "costly",
-     "text": "Visa paperwork took a whole semester and needed two trips to the embassy in Copenhagen.",
+     "text": "The paperwork took a whole semester and needed two trips to the embassy in Copenhagen.",
      "semester": "Spring 2024"
     },
     {

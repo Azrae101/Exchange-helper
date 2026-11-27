@@ -456,3 +456,29 @@ input[type=date] { width: 100%; padding: .7rem; font: inherit; color: var(--ink)
   .bubble { max-width: 100%; }
   .chat-log { max-height: 26rem; }
 }
+
+/* ---------- Travel reports layout ---------- */
+.uni summary { list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; align-items: center; }
+.uni summary::-webkit-details-marker { display: none; }
+.uni summary::before { content: "+"; font-weight: 700; color: var(--stamp); width: 1rem; }
+.uni[open] summary::before { content: "–"; }
+.uni-name { flex: 1 1 16rem; }
+.uni-name .hint { margin-left: .35rem; }
+.uni-meta { display: flex; flex-wrap: wrap; gap: .4rem .6rem; align-items: center; font-size: .9rem; }
+.uni-meta .tag { font-size: .8rem; }
+.uni-rec { display: inline-flex; gap: .4rem; align-items: center; color: var(--muted); }
+.meter { display: inline-block; width: 4rem; height: .45rem; background: var(--line); border-radius: 4px; overflow: hidden; }
+.meter span { display: block; height: 100%; background: var(--stamp); }
+.uni-body { padding: .5rem 0 0 1.5rem; }
+.report-summary { font-size: 1.05rem; }
+.tips-grid { display: grid; gap: 0 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+.tips-grid ul { padding-left: 1.2rem; }
+.housing-table td:nth-child(2) { white-space: nowrap; }
+.country-heading { margin: 2rem 0 .5rem; font-size: 1.2rem; }
+.country-heading a { color: var(--ink); }
+.uni-links { margin-top: 1rem; }
+.course-search { margin-top: 2rem; }
+@media (max-width: 40rem) {
+  .uni-body { padding-left: 0; }
+  .housing-table td:nth-child(2) { white-space: normal; }
+}
