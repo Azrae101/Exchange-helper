@@ -377,16 +377,24 @@ function renderGuides() {
     if (!terms.length) {
       const byCountry = [...new Set(shown.map((d) => d.country))];
       status.textContent = `${plural(shown.length, "university", "universities")} in ${plural(byCountry.length, "country", "countries")}`;
-      if (!shown.length) out.innerHTML = `<p class="empty">No universities match these filters.</p>`;
+      
+      // Pinned guides section
+      const sophia = destinations().find((d) => d.guide && d.guide.id === "sophia");
+      let pinnedSection = "";
+      if (sophia) {
+        pinnedSection = `<section class="country-group"><h2>Selected extensive guides</h2><ul class="guide-list">${destinationCard(sophia)}</ul></section>`;
+      }
+      
+      if (!shown.length) out.innerHTML = pinnedSection + `<p class="empty">No universities match these filters.</p>`;
       else if (f.sort === "reports" || f.sort === "recommend") {
         const rate = (d) => d.report && d.report.recommend_total ? d.report.recommend_yes / d.report.recommend_total : -1;
         const count = (d) => d.report ? d.report.report_count : 0;
         const sorted = [...shown].sort(f.sort === "reports"
           ? (a, b) => count(b) - count(a) || a.name.localeCompare(b.name)
           : (a, b) => rate(b) - rate(a) || count(b) - count(a));
-        out.innerHTML = `<ul class="guide-list">${sorted.map(destinationCard).join("")}</ul>`;
+        out.innerHTML = pinnedSection + `<ul class="guide-list">${sorted.map(destinationCard).join("")}</ul>`;
       } else {
-        out.innerHTML = byCountry.map((c) => {
+        out.innerHTML = pinnedSection + byCountry.map((c) => {
           const ds = shown.filter((d) => d.country === c);
           return `<section class="country-group">
             <h2><a href="#country-${slug(c)}">${esc(c)}</a> <span class="hint">${plural(ds.length, "university", "universities")}</span></h2>
@@ -423,6 +431,7 @@ function renderGuides() {
 // ---------- Camps and summer schools: kept apart from semester exchanges ----------
 function renderCamps() {
   const guides = camps();
+  const ustc = destinations().find((d) => d.guide && d.guide.id === "ustc");
   const items = ((typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES.items) || [])
     .filter((it) => /camp|summer school|winter school/i.test(it.type || ""))
     .map((it) => ({ it, why: [], days: daysUntil(it.deadline) }))
@@ -434,6 +443,7 @@ function renderCamps() {
       <p class="lede">Short programmes of a few days to a few weeks, kept apart from semester exchanges.
         They have their own applications and often their own funding, and usually don't give credits at home.</p>
     </div>
+    ${ustc ? `<section class="country-group"><h2>Selected extensive guides</h2><ul class="guide-list">${destinationCard(ustc)}</ul></section>` : ""}
     <section class="country-group"><h2>From students who went</h2>
       ${guides.length ? `<ul class="guide-list">${guides.map(destinationCard).join("")}</ul>`
         : `<p class="empty">No camp guides yet.</p>`}

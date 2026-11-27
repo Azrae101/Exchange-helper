@@ -41,14 +41,9 @@
     .key { display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; color:var(--muted); font-size:.92rem; margin-top:.9rem; }
     .hero .key { color:var(--hero-muted); }
     .key i { display:inline-block; width:.7rem; height:.7rem; border-radius:50%; margin-right:.4rem; }
-    .good { display:flex; flex-wrap:wrap; gap:1.5rem 3.5rem; margin-top:2.25rem; }
+    .good { display:flex; flex-wrap:wrap; gap:1rem 3.5rem; margin-top:2rem; }
     .good .big { font-size:clamp(2.6rem,5.5vw,4.2rem); font-weight:800; color:var(--yes); }
-    .good p { color:var(--hero-muted); max-width:15rem; font-size:.98rem; line-height:1.35; margin-top:.2rem; }
-    .loved { margin-top:2.25rem; padding-bottom:clamp(2.5rem,6vw,4rem); color:var(--hero-muted); max-width:52rem; }
-    .loved ul { display:flex; flex-wrap:wrap; gap:.5rem; list-style:none; padding:0; margin:.7rem 0 0; }
-    .loved li { border:2px solid #3b5176; border-radius:999px; padding:.3rem .9rem; color:var(--hero-text); font-size:.95rem; }
-    .loved li small { color:var(--hero-muted); }
-    .loved a { color:var(--hero-text); font-weight:700; }
+    .good p { color:var(--hero-muted); font-size:1rem; line-height:1.3; margin-top:.2rem; }
 
     /* Things that can spoil it: lighter section with the interactive dots */
     .lede2 { color:var(--muted); margin-top:1rem; max-width:42rem; font-size:1.12rem; }
@@ -79,6 +74,8 @@
     .actions { display:flex; flex-wrap:wrap; gap:1rem; margin-top:2rem; }
     .button { display:inline-block; padding:.9rem 1.5rem; border-radius:6px; text-decoration:none; font-weight:700; border:2px solid currentColor; }
     .button.primary { background:var(--paper); color:var(--ink); border-color:var(--paper); }
+    .hero-actions { margin-top:2rem; padding-bottom:clamp(2.5rem,6vw,4rem); }
+    .hero .button.primary { background:var(--hero-text); color:#14233d; border-color:var(--hero-text); }
     .button:hover { text-decoration:underline; text-underline-offset:4px; }
     footer.method { padding-block:2rem 3rem; color:var(--muted); font-size:.92rem; } footer.method p { max-width:50rem; } footer.method p + p { margin-top:.6rem; }
     .error { padding:2rem 0; color:var(--blk); }
@@ -92,26 +89,23 @@
     <header class="wrap top">
       <a class="brand" href="index.html">Exchange Helper</a>
       <nav aria-label="Main">
-        <a href="home.html#exchanges">Guides</a>
         <a href="destinations.html">Where to go</a>
+        <a href="home.html#exchanges">Reviews</a>
         <a href="home.html#plan">Plan my exchange</a>
         <a href="home.html#matcher">Course matcher</a>
+        <a href="home.html#camps">Camps</a>
         <a class="open" href="home.html">Open the wiki</a>
       </nav>
     </header>
 
     <div class="wrap">
-      <h1 id="headline">9 in 10 students who went on exchange would recommend it.</h1>
-      <p class="lede" id="lede">New friends, new places, and a semester you’ll talk about for years. Here is what students said, and how to make yours go just as well.</p>
-
+      <h1 id="headline">9 in 10 students would recommend going on exchange.</h1>
       <div class="field happy" id="happy" role="img"></div>
-      <div class="key" aria-hidden="true">
-        <span><i style="background:var(--yes)"></i>Would recommend it</span>
-        <span><i style="background:var(--idle)"></i>Would not, or didn’t say</span>
-      </div>
-
       <div class="good" id="good"></div>
-      <div class="loved" id="loved"></div>
+      <div class="actions hero-actions">
+        <a class="button primary" href="home.html#plan">Plan my exchange</a>
+        <a class="button" href="destinations.html">Where to go</a>
+      </div>
     </div>
   </div>
 
@@ -174,7 +168,7 @@
     const P = window.TOP_PROBLEMS;
 
     if (!P) {
-      document.getElementById("lede").insertAdjacentHTML("afterend", `<p class="wrap error">The statistics haven’t been generated yet. Run <code>python tools/top_problems.py</code> to create data/top-problems.js.</p>`);
+      document.getElementById("headline").insertAdjacentHTML("afterend", `<p class="wrap error">The statistics haven’t been generated yet. Run <code>python tools/top_problems.py</code> to create data/top-problems.js.</p>`);
     } else {
       const G = P.positives;
       const pct = (n) => Math.round(100 * n / P.reports);
@@ -182,19 +176,13 @@
       const dotsIn = (el, n) => Array.from({ length: n }, (_, i) => { const d = document.createElement("i"); d.style.setProperty("--i", i); el.appendChild(d); return d; });
 
       // ---- Act 1: why people go
-      document.getElementById("headline").textContent = `${Math.round(G.recommend_pct / 10)} in 10 students who went on exchange would recommend it.`;
+      document.getElementById("headline").textContent = `${Math.round(G.recommend_pct / 10)} in 10 students would recommend going on exchange.`;
       const happy = document.getElementById("happy");
       happy.setAttribute("aria-label", `${G.recommend_total} dots, one per student. ${G.recommend_yes} would recommend their exchange.`);
       const hd = dotsIn(happy, G.recommend_total);
       const fillHappy = () => hd.forEach((d, i) => d.classList.toggle("yes", i < G.recommend_yes));
-      document.getElementById("good").innerHTML = [
-        [G.recommend_pct + "%", `would recommend their exchange to other students`],
-        [G.minor_only_pct + "%", `had nothing worse than minor hiccups`],
-        [G.countries, `countries and ${G.universities} universities to choose from`],
-      ].map(([n, t]) => `<div><div class="big">${n}</div><p>${esc(t)}</p></div>`).join("");
-      document.getElementById("loved").innerHTML = `<p>Every student who went to these places would recommend it:</p>
-        <ul>${G.loved.map((u) => `<li>${esc(u.name)} <small>${esc(u.country)}, ${u.n} students</small></li>`).join("")}</ul>
-        <p style="margin-top:.9rem"><a href="destinations.html">See where to go</a>, ranked by what matters to you.</p>`;
+      document.getElementById("good").innerHTML = [[G.recommend_pct + "%", "would recommend it"], [G.minor_only_pct + "%", "had only minor hiccups"]]
+        .map(([n, t]) => `<div><div class="big">${n}</div><p>${esc(t)}</p></div>`).join("");
 
       // ---- Act 2: what can spoil it
       document.getElementById("spoil-lede").textContent =

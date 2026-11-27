@@ -9,17 +9,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    :root { --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --bar:#2a7f6f; --barbg:#e3eaf2; --focus:#f4d35e; color-scheme: light; }
-    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --bar:#5cc3ad; --barbg:#2a3949; --focus:#8a7420; color-scheme: dark; } }
+    :root { --ink:#1d3557; --paper:#f3f6f9; --surface:#fff; --muted:#5b6b7f; --line:#d4dde8; --hero:#14233d; --hero-text:#eef3f9; --bar:#2a7f6f; --barbg:#e3eaf2; --focus:#f4d35e; color-scheme: light; }
+    @media (prefers-color-scheme: dark) { :root { --ink:#e4ecf5; --paper:#121a24; --surface:#1b2633; --muted:#9fb0c3; --line:#2e3d4f; --hero:#0b121b; --hero-text:#9fb0c3; --bar:#5cc3ad; --barbg:#2a3949; --focus:#8a7420; color-scheme: dark; } }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; } @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { margin:0; background:var(--paper); color:var(--ink); font:1.0625rem/1.55 "Atkinson Hyperlegible", system-ui, sans-serif; }
     h1,h2,.brand,.val { font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; margin:0; line-height:1.1; }
     a { color:inherit; } p { margin:0; }
     a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--focus); outline-offset:3px; border-radius:3px; }
     .wrap { max-width:62rem; margin:0 auto; padding:0 clamp(1.1rem,4vw,3rem); }
+    .hero { background: var(--hero); color: var(--hero-text); }
     .top { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; padding-block:1.25rem; }
     .brand { font-size:1.45rem; font-weight:700; text-decoration:none; }
-    .top nav { display:flex; gap:1.4rem; flex-wrap:wrap; } .top nav a { text-decoration:none; } .top nav a:hover, .top nav a[aria-current] { text-decoration:underline; text-underline-offset:5px; }
+    .top nav { display:flex; gap:1.4rem; flex-wrap:wrap; align-items:center; } .top nav a { text-decoration:none; } .top nav a:hover { text-decoration:underline; text-underline-offset:5px; }
     h1 { font-size:clamp(2.2rem,5vw,3.6rem); font-weight:800; letter-spacing:-.02em; margin-top:clamp(1.5rem,4vw,3rem); }
     .lede { color:var(--muted); max-width:42rem; margin-top:1rem; font-size:1.12rem; }
     .controls { margin-top:2rem; display:grid; gap:1rem; position:sticky; top:0; background:var(--paper); padding-block:.9rem; border-bottom:1px solid var(--line); z-index:2; }
@@ -42,15 +44,18 @@
   </style>
 </head>
 <body>
-  <header class="wrap top">
-    <a class="brand" href="index.html">Exchange Helper</a>
-    <nav aria-label="Main">
-      <a href="home.html#exchanges">Guides</a>
-      <a href="destinations.html" aria-current="page">Where to go</a>
-      <a href="home.html#plan">Plan my exchange</a>
+  <div class="hero">
+    <header class="wrap top">
+      <a class="brand" href="index.html">Exchange Helper</a>
+      <nav aria-label="Main">
+        <a href="destinations.html">Where to go</a>
+        <a href="home.html#exchanges">Reviews</a>
+        <a href="home.html#plan">Plan my exchange</a>
       <a href="home.html#matcher">Course matcher</a>
+      <a href="home.html#camps">Camps</a>
     </nav>
-  </header>
+    </header>
+  </div>
 
   <main class="wrap">
     <h1>Where to go</h1>
@@ -108,6 +113,24 @@
 
     // Each metric returns { score, better } for a row: lower score ranks higher when asc is true.
     const METRICS = {
+      overall: { label: "Overall best", asc: true, why: "Ranked by a weighted combination of all factors: recommendation rate (most important), low paperwork problems, good social life, and affordable rent. Places with few reports are pulled toward the average.",
+        score: (r, g) => {
+          const rec = smooth(r.yes, r.rated, g.rec);
+          const paper = smooth(r.paper, r.n, g.paper);
+          const social = smooth(r.socialReports, r.n, g.soc);
+          const cost = r.cost ? r.cost : null;
+          
+          // Normalize scores (0-1 range where lower is better)
+          const recScore = 1 - rec; // flip: higher rec is better, so lower score is better
+          const paperScore = paper; // already lower is better
+          const socialScore = social; // already lower is better
+          const costScore = cost ? Math.min(cost / 10000, 1) : 0.5; // normalize to 0-1, use 0.5 for missing
+          
+          // Weighted combination: rec is most important (40%), then paper (30%), social (20%), cost (10%)
+          return recScore * 0.4 + paperScore * 0.3 + socialScore * 0.2 + costScore * 0.1;
+        }, 
+        value: (r) => `${r.rated ? Math.round(100 * r.yes / r.rated) : 0}%<small> overall fit</small>`, 
+        fact: "overall" },
       popular: { label: "Most popular", asc: false, why: "Ranked by how many students wrote a travel report about the place.",
         score: (r) => r.n, value: (r) => `${r.n}<small> reports</small>`, fact: "n" },
       rated: { label: "Highest rated", asc: false, why: "Ranked by the share of students who would recommend the place. Places with few reports are pulled toward the average so one happy student doesn’t put a place first.",
@@ -120,7 +143,7 @@
         score: (r) => r.cost, value: (r) => r.capped ? `5,000+<small> DKK rent a month</small>` : `~${fmt(r.cost)}<small> DKK rent a month</small>`, fact: "cost", need: (r) => r.cost != null },
     };
 
-    let metric = "popular", view = "unis", includeSmall = false;
+    let metric = "overall", view = "unis", includeSmall = false;
 
     function render() {
       const rows = view === "unis" ? unis : countries;
