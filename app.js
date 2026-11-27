@@ -31,13 +31,13 @@ function renderGuides() {
     <div class="hero">
       <h1>Exchange and camp guides from students who already went</h1>
       <p class="lede">The application steps, the courses that actually got approved back home,
-      and what nobody tells you — written by students, per university.</p>
+      and what nobody tells you, written by students, per university.</p>
     </div>
     <ul class="guide-list">
       ${GUIDES.map((g) => `
         <li><a href="#guide-${g.id}">
           ${badge(g)}
-          <div><h2>${esc(g.name)}</h2><p>${esc(g.kind || "Exchange")} · ${esc(g.city)}</p></div>
+          <div><h2>${esc(g.name)}</h2><p>${esc(g.kind || "Exchange")}<br>${esc(g.city)}</p></div>
         </a></li>`).join("")}
     </ul>
     <p style="margin-top:2rem">Been on exchange somewhere else? <a href="#share">Write a guide</a>.</p>`;
@@ -93,11 +93,11 @@ function renderGuide(id) {
   const coursesHtml = !g.courses || !g.courses.length ? "" : `
     <section><h2>Courses and how they transfer</h2>
       <div class="table-wrap"><table>
-        <thead><tr><th>Code</th><th>Course</th><th>Credits</th><th>ECTS</th><th>Counts as at home</th><th>Status</th></tr></thead>
+        <thead><tr><th>Code</th><th>Course</th><th>Credits</th><th>ECTS</th><th>Counts as at home</th></tr></thead>
         <tbody>${g.courses.map((c) => `
           <tr><td>${esc(c.code)}</td><td>${esc(c.host)}</td>
           <td>${c.credits ?? "?"}</td><td>${c.credits ? c.credits * 2 : "?"}</td>
-          <td>${esc(c.home)}</td><td class="status-${esc(c.status)}">${esc(c.status)}</td></tr>`).join("")}</tbody>
+          <td>${esc(c.home)}</td></tr>`).join("")}</tbody>
       </table></div>
       ${g.coursesNote ? `<p class="hint">${item(g.coursesNote)}</p>` : ""}
       <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p>
@@ -107,7 +107,7 @@ function renderGuide(id) {
     <article class="guide">
       <div class="guide-head">
         ${badge(g, true)}
-        <div><h1>${esc(g.name)}</h1><p class="lede">${esc(g.kind || "Exchange")} · ${esc(g.city)}</p></div>
+        <div><h1>${esc(g.name)}</h1><p class="lede">${esc(g.kind || "Exchange")}<br>${esc(g.city)}</p></div>
       </div>
       <p class="byline">Written by ${esc(g.author)}</p>
       <p>${esc(g.summary)}</p>
@@ -210,9 +210,9 @@ function renderFinder() {
 
 function oppCard({ it, why, days }) {
   const deadline = it.deadline
-    ? (days < 0 ? `Deadline passed (${esc(it.deadline)})` : `Deadline ${esc(it.deadline)} · ${days} day${days === 1 ? "" : "s"} left`)
+    ? (days < 0 ? `Deadline passed (${esc(it.deadline)})` : `Deadline ${esc(it.deadline)}<br>${days} day${days === 1 ? "" : "s"} left`)
     : "Deadline not stated";
-  const meta = [it.type, it.organiser, it.country].filter(Boolean).map(esc).join(" · ");
+  const meta = [it.type, it.organiser, it.country].filter(Boolean).map(esc).join("<br>");
   return `<li class="opp">
     <h3>${esc(it.name || it.title)}</h3>
     <p class="hint">${meta}</p>
@@ -245,7 +245,7 @@ function renderReports() {
   app.innerHTML = `
     <h1>What ${total} AU student${total === 1 ? "" : "s"} said about their exchange</h1>
     <p class="lede">An AI read the travel reports from AU's exchange database and pulled out
-    courses, recognition, housing and tips. Summaries can be wrong — check the
+    courses, recognition, housing and tips. Summaries can be wrong. Check the
     <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>
 
     <label for="course-search">Which host courses got recognised as what?</label>
@@ -256,11 +256,11 @@ function renderReports() {
     <div class="uni-list">${unis.map((u) => `
       <details class="uni">
         <summary><strong>${esc(u.name)}</strong>
-          <span class="hint">${u.report_count} report${u.report_count === 1 ? "" : "s"}${u.recommend_total ? ` · ${u.recommend_yes} of ${u.recommend_total} would recommend` : ""}</span></summary>
+          <span class="hint">${u.report_count} report${u.report_count === 1 ? "" : "s"}${u.recommend_total ? `<br>${u.recommend_yes} of ${u.recommend_total} would recommend` : ""}</span></summary>
         <p>${esc(u.summary)}</p>
         ${u.top_tips.length ? `<h3>Tips</h3><ul>${u.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
         ${u.top_warnings.length ? `<h3>Watch out</h3><ul>${u.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-        ${u.housing.length ? `<h3>Housing</h3><ul>${u.housing.map((h) => `<li>${esc([h.type, h.monthly_cost, h.tip].filter(Boolean).join(" · "))}</li>`).join("")}</ul>` : ""}
+        ${u.housing.length ? `<h3>Housing</h3><ul>${u.housing.map((h) => `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul>` : ""}
         ${u.courses.length ? `<h3>Courses taken</h3>${courseTable(u.courses)}` : ""}
       </details>`).join("")}
     </div>`;
@@ -291,7 +291,7 @@ function courseTable(courses, showUni) {
 
 // ---------- Course matcher ----------
 // Prototype: keyword overlap, no AI yet. For the pitch, this is the
-// "AI agent will do this" step — v2 can send both lists to an LLM.
+// "AI agent will do this" step, v2 can send both lists to an LLM.
 const STOP = new Set("the and of to in a an for with on at by from is are be this that or as into its it course introduction intro basic advanced i ii iii".split(" "));
 const words = (s) => new Set(s.toLowerCase().match(/[a-zæøåäöü]+/g)?.filter((w) => w.length > 2 && !STOP.has(w)) || []);
 function similarity(a, b) {
@@ -324,7 +324,7 @@ function renderMatcher() {
       return `<div class="match"><strong>${esc(h)}</strong>` + best.map(({ c, s }) => `
         <div class="${s < 0.2 ? "weak" : ""}">${esc(c)}
           <div class="bar"><span style="width:${Math.round(s * 100)}%"></span></div>
-          ${s < 0.2 ? "Weak match — check the syllabus" : Math.round(s * 100) + "% topic overlap"}</div>`).join("") + `</div>`;
+          ${s < 0.2 ? "Weak match, check the syllabus" : Math.round(s * 100) + "% topic overlap"}</div>`).join("") + `</div>`;
     }).join("") + `<p class="hint">This is a keyword guess, not an approval. Your exam board decides.</p>`;
   };
 }
