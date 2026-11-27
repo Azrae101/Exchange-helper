@@ -16,6 +16,7 @@ function route() {
     a.classList.toggle("active", a.getAttribute("href") === "#" + section));
 
   if (hash.startsWith("guide-")) renderGuide(hash.slice(6));
+  else if (hash === "finder") renderFinder();
   else if (hash === "reports") renderReports(new URLSearchParams(query).get("q") || "");
   else if (hash === "matcher") renderMatcher();
   else if (hash === "share") renderShare();
@@ -33,12 +34,12 @@ function renderGuides() {
       <p class="lede">Each guide covers one university: the application steps in order, the documents,
       which courses counted back home, and the practical things the official pages leave out.</p>
       <div class="actions">
-        <button type="button" data-scroll="finder">Find my guide</button>
+        <button type="button" data-scroll="guide-finder">Find my guide</button>
         <button type="button" class="button-secondary" data-scroll="guide-list">Browse all guides</button>
       </div>
     </section>
 
-    <section id="finder" class="home-block finder">
+    <section id="guide-finder" class="home-block finder">
       <h2>Find a guide that fits</h2>
       <p class="hint">Answer three quick questions and we'll point you to the most relevant guides.</p>
       <div class="chat-log" aria-live="polite"></div>
@@ -75,6 +76,11 @@ function renderGuides() {
           <p>Deadlines, forms and checklists from a student who did it. Checklists remember what you've ticked.</p>
         </div>
         <div>
+          <h3>Find opportunities</h3>
+          <p>Summer schools, camps, internships and fellowships, sorted by your interests and deadline.</p>
+          <a href="#finder">Browse opportunities</a>
+        </div>
+        <div>
           <h3>Match courses</h3>
           <p>Paste your electives and the host catalogue to get a first list of candidates for your exam board.</p>
           <a href="#matcher">Open the course matcher</a>
@@ -89,7 +95,7 @@ function renderGuides() {
 
   app.querySelectorAll("[data-scroll]").forEach((b) => b.addEventListener("click", () =>
     document.getElementById(b.dataset.scroll).scrollIntoView({ behavior: "smooth" })));
-  mountFinder(document.getElementById("finder"));
+  mountFinder(document.getElementById("guide-finder"));
 }
 
 // ---------- Most popular places (from reviews) ----------
@@ -256,6 +262,131 @@ function renderGuide(id) {
   app.querySelectorAll(".checklist input").forEach((box) => box.addEventListener("change", () => {
     const v = loadChecks(g.id); v[box.dataset.key] = box.checked; saveChecks(g.id, v);
   }));
+}
+
+// ---------- Opportunity finder (data/opportunities.js) ----------
+const OPPS = (typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES) || { items: [], fields: [] };
+const LEVELS = [["", "Any level"], ["bachelor", "Bachelor's"], ["master", "Master's"], ["phd", "PhD"]];
+const TYPES = ["summer school", "winter school", "camp", "exchange", "internship", "fellowship", "conference", "other"];
+
+function loadProfile() {
+  const blank = { level: "", fields: [], type: "", fundedOnly: false, showPast: false };
+  try { return { ...blank, ...JSON.parse(localStorage.getItem("opp-profile")) }; } catch { return blank; }
+}
+function saveProfile(p) { try { localStorage.setItem("opp-profile", JSON.stringify(p)); } catch {} }
+
+// Whole days from today to an ISO date (negative = passed), or null if unknown.
+function daysUntil(iso) {
+  if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  return Math.round((new Date(iso + "T00:00:00") - today) / 864e5);
+}
+
+// Higher = better fit. Returns -1 if a hard filter rules the item out.
+function scoreItem(it, p) {
+  const days = daysUntil(it.deadline);
+  if (!p.showPast && days !== null && days < 0) return -1;
+  if (p.fundedOnly && it.funding !== "fully funded") return -1;
+  if (p.type && it.type !== p.type) return -1;
+  const levels = it.levels || [];
+  if (p.level && levels.length && !levels.includes(p.level) && !levels.includes("any")) return -1;
+
+  let s = 0;
+  s += 3 * (it.fields || []).filter((f) => p.fields.includes(f)).length;
+  if (it.funding === "fully funded") s += 2;
+  else if (it.funding === "partially funded") s += 1;
+  if (days !== null && days >= 0 && days <= 30) s += 1;   // closing soon, worth seeing now
+  return s;
+}
+
+const fmtDate = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+function deadlineTag(iso) {
+  const d = daysUntil(iso);
+  if (d === null) return `<span class="tag">Deadline not stated</span>`;
+  if (d < 0) return `<span class="tag tag-past">Closed ${fmtDate(iso)}</span>`;
+  const left = d === 0 ? "today" : d === 1 ? "tomorrow" : `in ${d} days`;
+  return `<span class="tag${d <= 14 ? " tag-soon" : ""}">Deadline ${fmtDate(iso)}, ${left}</span>`;
+}
+
+function oppCard(it) {
+  const where = [it.organiser, it.country].filter(Boolean).join(", ");
+  const facts = [
+    it.programme_dates && ["When", it.programme_dates],
+    it.covers && it.covers.length && ["Covers", it.covers.join(", ")],
+    it.eligibility && ["Who can apply", it.eligibility],
+  ].filter(Boolean);
+  return `
+    <article class="opp">
+      <div class="opp-tags">
+        ${it.type ? `<span class="tag">${esc(it.type[0].toUpperCase() + it.type.slice(1))}</span>` : ""}
+        ${it.funding === "fully funded" ? `<span class="tag tag-funded">Fully funded</span>`
+          : it.funding === "partially funded" ? `<span class="tag">Partly funded</span>` : ""}
+        ${deadlineTag(it.deadline)}
+      </div>
+      <h2>${esc(it.name || it.title)}</h2>
+      ${where ? `<p class="hint">${esc(where)}</p>` : ""}
+      ${it.summary ? `<p>${esc(it.summary)}</p>` : ""}
+      ${facts.length ? `<dl class="opp-facts">${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : ""}
+      <p class="opp-links">
+        ${it.official_url ? link(it.official_url, "Official site") : ""}
+        ${it.source_url ? link(it.source_url, "Original listing") : ""}
+      </p>
+    </article>`;
+}
+
+function renderFinder() {
+  if (!OPPS.items.length) {
+    app.innerHTML = `
+      <h1>Find opportunities</h1>
+      <p class="lede">Summer schools, camps, exchanges, internships and fellowships, sorted by what you're interested in.</p>
+      <p class="empty">No opportunities have been collected yet.</p>
+      <p>To collect them, set your API key and run:</p>
+      <pre><code>pip install -r tools/requirements.txt
+python tools/fetch_opportunities.py --pages 1</code></pre>`;
+    return;
+  }
+  const p = loadProfile();
+  const fields = OPPS.fields && OPPS.fields.length ? OPPS.fields : unique(OPPS.items.flatMap((it) => it.fields || []));
+
+  app.innerHTML = `
+    <h1>Find opportunities</h1>
+    <p class="lede">Summer schools, camps, exchanges, internships and fellowships. Pick what you're interested in and the best fits come first.</p>
+    <div class="profile">
+      <p class="profile-label">I'm interested in</p>
+      <div class="chips">${fields.map((f) =>
+        `<button type="button" class="chip" data-field="${esc(f)}" aria-pressed="${p.fields.includes(f)}">${esc(f[0].toUpperCase() + f.slice(1))}</button>`).join("")}</div>
+      <div class="filters">
+        <label>Level <select id="f-level">${LEVELS.map(([v, t]) => `<option value="${v}"${p.level === v ? " selected" : ""}>${t}</option>`).join("")}</select></label>
+        <label>Type <select id="f-type"><option value="">Any type</option>${TYPES.map((t) => `<option value="${t}"${p.type === t ? " selected" : ""}>${t[0].toUpperCase() + t.slice(1)}</option>`).join("")}</select></label>
+        <label class="check"><input type="checkbox" id="f-funded"${p.fundedOnly ? " checked" : ""}> Fully funded only</label>
+        <label class="check"><input type="checkbox" id="f-past"${p.showPast ? " checked" : ""}> Show closed ones</label>
+      </div>
+    </div>
+    <p class="hint" id="o-count" aria-live="polite"></p>
+    <div id="o-list"></div>
+    ${OPPS.updated ? `<p class="hint">List updated ${fmtDate(OPPS.updated)}. Always check the official site for the current details.</p>` : ""}`;
+
+  const draw = () => {
+    saveProfile(p);
+    const shown = OPPS.items.map((it) => ({ it, s: scoreItem(it, p) })).filter((x) => x.s >= 0)
+      .sort((a, b) => b.s - a.s || (daysUntil(a.it.deadline) ?? 1e9) - (daysUntil(b.it.deadline) ?? 1e9));
+    document.getElementById("o-count").textContent = `${shown.length} of ${OPPS.items.length} opportunities`;
+    document.getElementById("o-list").innerHTML = shown.map((x) => oppCard(x.it)).join("")
+      || `<p class="empty">Nothing fits these filters. Try another level or type, or untick "Fully funded only".</p>`;
+  };
+
+  app.querySelectorAll(".chip[data-field]").forEach((b) => b.addEventListener("click", () => {
+    const f = b.dataset.field, on = !p.fields.includes(f);
+    p.fields = on ? [...p.fields, f] : p.fields.filter((x) => x !== f);
+    b.setAttribute("aria-pressed", on);
+    draw();
+  }));
+  document.getElementById("f-level").onchange = (e) => { p.level = e.target.value; draw(); };
+  document.getElementById("f-type").onchange = (e) => { p.type = e.target.value; draw(); };
+  document.getElementById("f-funded").onchange = (e) => { p.fundedOnly = e.target.checked; draw(); };
+  document.getElementById("f-past").onchange = (e) => { p.showPast = e.target.checked; draw(); };
+  draw();
 }
 
 // ---------- Travel reports (summaries from data/reports.js) ----------

@@ -1,5 +1,7 @@
 // All guide content lives here. Edit this file to add or change guides.
-// Section types: "steps" (ordered), "list" (bullets), "checklist" (tickable, saved in the browser).
+// Section types: "timeline" ({ date, text, note? }), "steps" (ordered), "list" (bullets), "checklist" (tickable, saved in the browser).
+// logo: path to the university logo. If the file is missing, the code (e.g. TYO) is shown as a stamp instead.
+// coursesAfter: show the course table after this many sections (default 2).
 // An item is either a string or { text, url }. Items starting with "TODO" are hidden on the site.
 //
 // Fields used by the guide finder and the front page:
@@ -12,6 +14,7 @@ const GUIDES = [
   {
     id: "sophia",
     code: "TYO",
+    logo: "img/logos/sophia.png",
     kind: "Semester exchange",
     name: "Sophia University",
     city: "Tokyo, Japan (Yotsuya campus)",
@@ -22,27 +25,41 @@ const GUIDES = [
     when: "Spring semester 2026",
     summary:
       "I took a semester of electives (tilvalg) at Sophia through its English-taught exchange programme in the Faculty of Liberal Arts. " +
-      "The semester runs April to July, but the paperwork starts more than a year earlier. " +
+      "The semester runs April to July, but the paperwork starts about a year and a half earlier: I applied in November 2024 and landed in Tokyo in April 2026. " +
       "Below is the order I did things in, the documents, how I chose housing, and what to do before you fly home so your credits get recognised.",
     facts: [
       ["Semester", "April to July (status ends 20 September)"],
       ["Credits", "15 Sophia credits = 30 ECTS"],
       ["Language", "English-taught programme"],
       ["Class periods", "6 per day, 9:00 to 20:50"],
+      ["Application to arrival", "17 months"],
     ],
+    coursesAfter: 3,   // show the course table after the first 3 sections
 
     sections: [
       {
-        title: "Timeline at Aarhus University",
-        type: "steps",
-        intro: "Dates are from my year. They change, so check the current ones with AU's international office.",
+        title: "My timeline, from application to Tokyo",
+        type: "timeline",
+        intro: "The months from my own exchange. The whole process took me 17 months, so plan backwards from the semester you want.",
         items: [
-          "The year before: go to the Arts info event about exchange (late January) and read the Green guide for going on exchange.",
-          "Apply for your exchange slot through AU's MoveOn portal (my notes say 2 December). Wait to be nominated. Your international coordinator emails you.",
-          { text: "Secure the elective slot in DANS (opens late February, deadline 15 April). An exchange counts as a 30 ECTS tilvalg. You need 60 ECTS passed. Add more than one priority, including one without admission requirements, to be safe.", url: "https://bachelor.au.dk/tilvalg", label: "About tilvalg at AU" },
-          "Apply for pre-approval of your courses in MoveOn (my deadline: 1 October). Check how ECTS conversion works there before you choose.",
-          "Apply to Sophia online (application window 1 October to 10 November for the spring semester).",
-          "Apply for the Certificate of Eligibility (CoE) through Sophia, then the student visa once it arrives.",
+          { date: "November 2024", text: "Sent my exchange application to Aarhus University, with Japan as the destination." },
+          { date: "January 2025", text: "Got AU's answer: a place at Sophia University and an assigned supervisor." },
+          { date: "September 2025", text: "Prepared the paperwork for the Sophia application: chest X-ray, medical certificate, transcript of grades, my ranking of Sophia's student housing options, and more." },
+          { date: "October 2025", text: "Applied directly to Sophia University." },
+          { date: "November 2025", text: "Got Sophia's answer and started searching for scholarships." },
+          { date: "February 2026", text: "Received my Certificate of Eligibility (CoE) from Sophia, which you need for the visa.",
+            note: "Mine came on 6 February, but another AU student got theirs on 23 February. Don't count on an early date." },
+          { date: "March 2026", text: "Went to the Japanese embassy in Copenhagen for the student visa, with my CoE, passport, a photo and the completed visa form.",
+            note: "Another AU student said it took about two weeks from handing in the documents to collecting the visa. With a late CoE, there's little time to travel before the semester." },
+          { date: "April 2026", text: "Finally in Japan 🥳🌸" },
+        ],
+      },
+      {
+        title: "Also good to know at AU",
+        type: "list",
+        items: [
+          { text: "An exchange can count as a 30 ECTS elective (tilvalg). Apply for the elective slot in DANS (in my year: late February to 15 April). You need 60 ECTS passed, and it's safest to add more than one priority, including one without admission requirements.", url: "https://bachelor.au.dk/tilvalg", label: "About tilvalg at AU" },
+          "Apply for pre-approval of your courses in MoveOn (my deadline was 1 October). Check how ECTS conversion works there before you choose.",
           "Expect long quiet periods. Coordination between universities is slow, and silence usually doesn't mean something went wrong.",
         ],
       },
@@ -61,6 +78,7 @@ const GUIDES = [
           "Letter of academic recommendation (Sophia's form)",
           "Proof of English proficiency (see the warning below)",
           "Academic purpose essay (about 1,000 characters): why Sophia, which courses, how they fit your studies",
+          "Your ranking of Sophia's student housing options",
           "Application for Certificate of Eligibility (CoE)",
         ],
       },
@@ -79,7 +97,7 @@ const GUIDES = [
         items: [
           "Open an account with a travel-friendly card (I used Revolut). Handy for paying people in Japan",
           "Bringing medication? Check Japan's import rules and fill in the online forms in time",
-          "Student visa",
+          "Student visa at the Japanese embassy in Copenhagen: CoE, passport, a photo and the completed visa form. Allow about two weeks",
           "Extend your travel insurance. Mine (IDA) only covered 60 days a year",
           "Tell borgerservice you're moving abroad",
           "Fill in the document for permission to work part-time, if you want a job",
@@ -164,6 +182,7 @@ const GUIDES = [
   {
     id: "ustc",
     code: "HFE",
+    logo: "img/logos/ustc.png",
     kind: "Winter camp",
     name: "University of Science and Technology of China (USTC)",
     city: "Hefei, Anhui, China (East Campus)",
