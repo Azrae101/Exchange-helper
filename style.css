@@ -372,3 +372,60 @@ button.secondary { background: var(--surface); color: var(--ink); border: 1px so
 @media (max-width: 40rem) {
   .label-list div { grid-template-columns: 1fr; gap: .25rem; }
 }
+
+/* ---------- Plan my exchange ---------- */
+.label { display: block; font-weight: 700; margin: 1.25rem 0 .35rem; }
+.plan-start { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.plan-timing p { margin: .35rem 0; }
+.plan-timing .tag { display: inline-block; font-size: .85rem; margin: .15rem 0; }
+.plan-progress { margin-top: 2rem; }
+.plan-progress p { margin: 0; }
+.plan-progress .bar { max-width: none; height: .6rem; }
+.plan-stages { margin-top: 1rem; }
+.plan-stages .stage-link.active { background: color-mix(in srgb, var(--stamp) 10%, var(--surface)); }
+.up-next { margin-top: 2.5rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.up-next h2 { margin-bottom: .25rem; }
+.plan-stage { margin-top: 2.5rem; scroll-margin-top: 1rem; }
+.plan-stage h2 .hint { display: block; font-family: "Atkinson Hyperlegible", sans-serif; font-size: .9rem; margin-bottom: .2rem; }
+.plan-list { list-style: none; padding: 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
+.plan-task { padding: .8rem 0 .8rem .75rem; border-bottom: 1px solid var(--line); border-left: 3px solid transparent; }
+.plan-task.overdue { border-left-color: var(--pending); }
+.plan-task.soon { border-left-color: var(--stamp); }
+.plan-task label { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400; margin: 0; cursor: pointer; }
+.plan-task input { margin-top: .35rem; width: 1.1rem; height: 1.1rem; accent-color: var(--stamp); flex: none; }
+.plan-task input:checked + span { color: var(--muted); text-decoration: line-through; }
+.plan-meta { display: flex; flex-wrap: wrap; gap: .35rem .5rem; align-items: center; margin: .35rem 0 0 1.7rem; }
+.plan-meta .tag { font-size: .8rem; }
+.plan-note, .plan-links { margin: .3rem 0 0 1.7rem; }
+.plan-links { display: flex; flex-wrap: wrap; gap: 1rem; font-size: .95rem; }
+.link-button { margin: 0; padding: 0; background: none; border: 0; color: var(--muted); font: inherit; text-decoration: underline; cursor: pointer; }
+.link-button:hover { color: var(--stamp); }
+.plan-add form { margin-top: 1rem; }
+.plan-reset { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.plan-reset button { margin: 0; }
+input[type=date] { width: 100%; padding: .7rem; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; }
+@media (max-width: 40rem) {
+  .plan-stages { display: flex; overflow-x: auto; gap: .5rem; }
+  .plan-stages .stage-link { flex: none; width: 10.5rem; }
+  .plan-meta, .plan-note, .plan-links { margin-left: 0; }
+  .up-next { padding: 1rem; }
+}
+
+/* ---------- Travel reports first ---------- */
+.guide-list .card-summary { margin-top: .35rem; color: var(--ink); white-space: normal; font-size: .98rem; }
+.hub-links { display: flex; flex-wrap: wrap; gap: .25rem .5rem; }
+.report-insight { margin: 1rem 0 0; padding: .75rem 1rem; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--stamp); border-radius: 4px; }
+.report-insight p { margin: .3rem 0; }
+.insight-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+.insight-list, .insight-housing { margin: .5rem 0 0; padding-left: 1.1rem; }
+.insight-list li, .insight-housing li { margin-bottom: .5rem; }
+.insight-list .tag { font-size: .8rem; margin-left: .25rem; }
+.stage-problems { display: grid; gap: .75rem; }
+.stage-problems div { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: 1rem; align-items: baseline; }
+.stage-problems dt { font-weight: 700; }
+.stage-problems dd { margin: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.stage-problems .tag { font-size: .85rem; cursor: help; }
+@media (max-width: 40rem) {
+  .stage-problems div { grid-template-columns: 1fr; gap: .25rem; }
+}
+.insight-sub { font-weight: 700; margin-top: .75rem !important; color: var(--muted); font-size: .9rem; text-transform: uppercase; letter-spacing: .04em; }

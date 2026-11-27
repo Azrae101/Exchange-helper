@@ -29,7 +29,8 @@ Only short facts in our own words are stored, always with links back to the list
 All guide content is in `data/guides.js`. Lines starting with "TODO" are hidden on the site.
 
 ## Pages and links
-- `#guides`: all destinations (student guides and travel-report universities), grouped by country, with search and filters.
+- `#exchanges` (start page): every university with AU travel reports, grouped by country, with search, a country filter and sorting. Student guides show up as a label on the university they cover.
+- `#camps`: camps and summer schools, kept apart from semester exchanges (a guide counts as a camp when its `kind` says camp or summer school).
 - `#guide-<id>`: one guide. `#guide-<id>/<stage>` shows one stage, and `#guide-<id>/<stage>/sec-<n>` links straight to a section.
 - `#country-<name>` and `#uni-<name>`: a country, and a university page built from its travel reports.
 - `#share/<id>/<stage>`: the contribution form, pre-filled for a guide and stage.
@@ -43,3 +44,7 @@ How it works for students is explained on the site at `#about` ("How this wiki i
 - Flags live in `data/flags.js`. Add a flag while you check it, so students see the warning, then set `status: "resolved"` with a `resolution` note. Keep resolved flags.
 - In `data/guides.js`, set `updated` on a guide when you edit it, `checked` on a section you have checked against its source, and add confirmations to the section's `verifiedBy`.
 - Travel report pages show how many reports and which semesters they cover, and the date `tools/build_research.py` last built them.
+
+## Plan my exchange
+`#plan` is a personal checklist for the eight stages, saved in the browser (localStorage). Tasks live in `data/plan.js`.
+Only give a task a `months` timing when a real, dated exchange backs it up (currently the Sophia guide's timeline), and set its `scope` so students see who sets the real deadline. Each stage shows what the travel reports say (the coded problems from `research/work/`), for the chosen university or for all reports. Camps are left out of the plan.

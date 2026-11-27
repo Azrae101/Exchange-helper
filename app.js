@@ -59,7 +59,7 @@ function scrollToAnchor(id) {
   return true;
 }
 function notFound(what) {
-  app.innerHTML = `<h1>${esc(what)} not found</h1><p><a href="#guides">See all destinations</a></p>`;
+  app.innerHTML = `<h1>${esc(what)} not found</h1><p><a href="#exchanges">See all exchanges</a></p>`;
 }
 
 // ---------- Information quality: dates, verification and flags ----------
@@ -168,36 +168,51 @@ function placeOf(d) {
   return d.city.includes(d.country) ? d.city : `${d.city}, ${d.country}`;
 }
 
+const isCampGuide = (g) => !!g && /camp|summer school/i.test(g.kind || "");
+
+// Every university with travel reports, plus guide-only places. Camps are kept apart from semester exchanges.
 let destinationCache;
 function destinations() {
   if (destinationCache) return destinationCache;
   const reports = reportUnis();
-  const list = GUIDES.map((g) => ({
-    id: g.id, name: g.name, country: guideCountry(g), city: String(g.city || "").split("\n")[0],
-    type: g.kind || "Exchange", guide: g, href: `#guide-${g.id}`,
-    report: reports.find((r) => normName(r.name) === normName(g.name)),
-  }));
-  reports.forEach((r) => {
-    if (list.some((d) => d.report === r)) return;
-    list.push({ id: slug(r.name), name: r.name, country: r.country || "Other", city: "",
-      type: "Travel reports only", report: r, href: reportHref(r) });
+  const list = reports.map((r) => ({ id: slug(r.name), name: r.name, country: r.country || "Other", city: "",
+    type: "Semester exchange", report: r, href: reportHref(r), isCamp: false }));
+  GUIDES.forEach((g) => {
+    const match = !isCampGuide(g) && list.find((d) => normName(d.name) === normName(g.name));
+    if (match) { Object.assign(match, { guide: g, city: String(g.city || "").split("\n")[0] }); return; }
+    list.push({ id: g.id, name: g.name, country: guideCountry(g), city: String(g.city || "").split("\n")[0],
+      type: g.kind || "Semester exchange", guide: g, href: `#guide-${g.id}`, isCamp: isCampGuide(g) });
   });
   list.sort((a, b) => a.country.localeCompare(b.country) || a.name.localeCompare(b.name));
   return (destinationCache = list);
 }
+const exchanges = () => destinations().filter((d) => !d.isCamp);
+const camps = () => destinations().filter((d) => d.isCamp);
+const firstSentence = (s) => {
+  const first = String(s || "").split(/(?<=[.!?])\s/)[0];
+  return first.length > 200 ? first.slice(0, 197).replace(/\s+\S*$/, "") + "…" : first;
+};
+function semesterRange(r) {
+  const s = (r && r.semesters) || [];
+  return !s.length ? "" : s.length === 1 ? s[0] : `${s[0]} – ${s[s.length - 1]}`;
+}
 
+// Card for a university: travel reports first, a student guide is a bonus
 function destinationCard(d) {
   const r = d.report;
+  const flags = destinationFlags(d).length;
   const tags = [
+    r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : `<span class="tag">No travel reports yet</span>`,
+    r && r.recommend_total ? `<span class="tag ${r.recommend_yes / r.recommend_total >= 0.8 ? "tag-strong" : ""}">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
+    r && semesterRange(r) ? `<span class="tag">${esc(semesterRange(r))}</span>` : "",
     d.guide ? `<span class="tag tag-strong">Student guide</span>` : "",
-    r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : "",
-    r && r.recommend_total ? `<span class="tag">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
-    destinationFlags(d).length ? `<span class="tag tag-urgent">${plural(destinationFlags(d).length, "open flag")}</span>` : "",
+    flags ? `<span class="tag tag-urgent">${plural(flags, "open flag")}</span>` : "",
   ].join("");
   return `<li><a href="${d.href}">
     ${d.guide ? badge(d.guide) : `<span class="stamp">${esc(initials(d.name))}</span>`}
     <div><h3>${esc(d.name)}</h3>
-      <p>${esc(d.guide ? d.type : "No student guide yet")}<br>${esc(placeOf(d))}</p>
+      <p>${esc(placeOf(d))}${d.isCamp ? `<br>${esc(d.type)}` : ""}</p>
+      <p class="card-summary">${esc(firstSentence(r ? r.summary : d.guide.summary))}</p>
       <p class="card-tags">${tags}</p></div></a></li>`;
 }
 
@@ -223,7 +238,7 @@ function searchIndex() {
   if (indexCache) return indexCache;
   const out = [];
   destinations().forEach((d) => {
-    const base = { country: d.country, type: d.type };
+    const base = { country: d.country, type: d.type, isCamp: d.isCamp };
     if (d.guide) {
       const g = d.guide;
       g.sections.forEach((sec, i) => {
@@ -275,9 +290,10 @@ function snippet(text, terms) {
 // ---------- Router ----------
 let previousHash = "";
 function route() {
-  const hash = location.hash.slice(1) || "guides";
+  const hash = location.hash.slice(1) || "exchanges";
   const [head, ...rest] = hash.split("/");
-  const section = /^(guide|stage|country|uni)-/.test(head) ? "guides" : head;
+  const section = head.startsWith("guide-") && isCampGuide(GUIDES.find((g) => g.id === head.slice(6))) ? "camps"
+    : /^(guide|stage|country|uni)-/.test(head) || head === "guides" || head === "reports" ? "exchanges" : head;
   document.querySelectorAll(".top nav a").forEach((a) =>
     a.classList.toggle("active", a.getAttribute("href") === "#" + section));
 
@@ -291,52 +307,64 @@ function route() {
   else if (head === "matcher") renderMatcher();
   else if (head === "share") renderShare(rest[0], rest[1]);
   else if (head === "about") renderAbout(rest[0]);
+  else if (head === "plan") renderPlan(rest[0]);
+  else if (head === "camps") renderCamps();
   else renderGuides();
   previousHash = hash;
 }
 window.addEventListener("hashchange", route);
 
-// ---------- Destinations (start page) ----------
+// ---------- Exchanges (start page): travel reports first ----------
 const HUB_KEY = "hub-filters";
+const SORTS = {
+  country: "Country (A–Z)",
+  reports: "Most travel reports",
+  recommend: "Most recommended",
+};
 function renderGuides() {
-  const all = destinations();
+  const all = exchanges();
+  const reports = reportUnis();
+  const totalReports = reports.reduce((n, r) => n + r.report_count, 0);
   const countries = [...new Set(all.map((d) => d.country))].sort((a, b) => a.localeCompare(b));
-  const types = [...new Set(all.map((d) => d.type))];
   let saved = {};
   try { saved = JSON.parse(sessionStorage.getItem(HUB_KEY)) || {}; } catch {}
 
   app.innerHTML = `
     <div class="hero">
-      <h1>Exchange and camp guides from students who already went</h1>
-      <p class="lede">The application steps, the courses that actually got approved back home,
-      and what nobody tells you, written by students, per university. Search by university, country or topic.</p>
+      <h1>What AU students said about their exchange</h1>
+      <p class="lede">${totalReports} travel reports from AU students at ${reports.length} universities, summarised:
+        what went well, what went wrong, housing, costs and which courses got recognised.
+        Search by university, country or topic.</p>
     </div>
     <div class="filter-bar" role="search">
       <div class="filter-search">
-        <label for="hub-q">Search guides and travel reports</label>
+        <label for="hub-q">Search travel reports</label>
         <input type="search" id="hub-q" value="${esc(saved.q || "")}" autocomplete="off"
-          placeholder="Try “visa”, “housing”, “Japan” or “scholarship”">
+          placeholder="Try “visa”, “housing”, “Japan” or “statistics”">
       </div>
       <div><label for="hub-country">Country</label>
         <select id="hub-country"><option value="">All countries</option>
           ${countries.map((c) => `<option ${saved.country === c ? "selected" : ""}>${esc(c)}</option>`).join("")}
         </select></div>
-      <div><label for="hub-type">Kind</label>
-        <select id="hub-type"><option value="">All kinds</option>
-          ${types.map((t) => `<option ${saved.type === t ? "selected" : ""}>${esc(t)}</option>`).join("")}
+      <div><label for="hub-sort">Sort by</label>
+        <select id="hub-sort">
+          ${Object.entries(SORTS).map(([v, t]) => `<option value="${v}" ${saved.sort === v ? "selected" : ""}>${t}</option>`).join("")}
         </select></div>
     </div>
+    <p class="hint hub-links"><a href="#reports">Which host courses got recognised as what?</a> ·
+      <a href="#camps">Looking for camps and summer schools?</a> ·
+      <a href="#about">Where this comes from</a></p>
     <p id="hub-status" class="hint" aria-live="polite"></p>
     <div id="hub-results"></div>
-    <p class="contribute-cta">Been on exchange somewhere else? <a href="#share">Write a guide</a>. It takes about ten minutes.</p>`;
+    <p class="contribute-cta">Back from an exchange? <a href="#share">Share what you learned</a>. It takes about ten minutes.</p>`;
 
   const q = document.getElementById("hub-q");
   const countrySel = document.getElementById("hub-country");
-  const typeSel = document.getElementById("hub-type");
+  const sortSel = document.getElementById("hub-sort");
   const update = () => {
-    const f = { q: q.value, country: countrySel.value, type: typeSel.value };
+    const f = { q: q.value, country: countrySel.value, sort: sortSel.value };
     try { sessionStorage.setItem(HUB_KEY, JSON.stringify(f)); } catch {}
-    const inFilter = (x) => (!f.country || x.country === f.country) && (!f.type || x.type === f.type);
+    const inFilter = (x) => !x.isCamp && (!f.country || x.country === f.country);
     const shown = all.filter(inFilter);
     const terms = searchTerms(f.q);
     const out = document.getElementById("hub-results");
@@ -344,27 +372,37 @@ function renderGuides() {
 
     if (!terms.length) {
       const byCountry = [...new Set(shown.map((d) => d.country))];
-      status.textContent = `${plural(shown.length, "destination")} in ${plural(byCountry.length, "country", "countries")}`;
-      out.innerHTML = shown.length ? byCountry.map((c) => {
-        const ds = shown.filter((d) => d.country === c);
-        return `<section class="country-group">
-          <h2><a href="#country-${slug(c)}">${esc(c)}</a> <span class="hint">${plural(ds.length, "destination")}</span></h2>
-          <ul class="guide-list">${ds.map(destinationCard).join("")}</ul></section>`;
-      }).join("") : `<p class="empty">No destinations match these filters.</p>`;
+      status.textContent = `${plural(shown.length, "university", "universities")} in ${plural(byCountry.length, "country", "countries")}`;
+      if (!shown.length) out.innerHTML = `<p class="empty">No universities match these filters.</p>`;
+      else if (f.sort === "reports" || f.sort === "recommend") {
+        const rate = (d) => d.report && d.report.recommend_total ? d.report.recommend_yes / d.report.recommend_total : -1;
+        const count = (d) => d.report ? d.report.report_count : 0;
+        const sorted = [...shown].sort(f.sort === "reports"
+          ? (a, b) => count(b) - count(a) || a.name.localeCompare(b.name)
+          : (a, b) => rate(b) - rate(a) || count(b) - count(a));
+        out.innerHTML = `<ul class="guide-list">${sorted.map(destinationCard).join("")}</ul>`;
+      } else {
+        out.innerHTML = byCountry.map((c) => {
+          const ds = shown.filter((d) => d.country === c);
+          return `<section class="country-group">
+            <h2><a href="#country-${slug(c)}">${esc(c)}</a> <span class="hint">${plural(ds.length, "university", "universities")}</span></h2>
+            <ul class="guide-list">${ds.map(destinationCard).join("")}</ul></section>`;
+        }).join("");
+      }
       fixMissingLogos();
       return;
     }
 
-    const destHits = shown.filter((d) => terms.every((t) => [d.name, d.country, d.city, d.type].join(" ").toLowerCase().includes(t)));
+    const destHits = shown.filter((d) => terms.every((t) => [d.name, d.country, d.city].join(" ").toLowerCase().includes(t)));
     const hits = searchIndex().filter(inFilter)
       .map((e) => ({ e, score: scoreEntry(e, terms) })).filter((x) => x.score > 0)
       .sort((a, b) => b.score - a.score);
     const total = destHits.length + hits.length;
     status.textContent = total ? `${plural(total, "result")} for “${f.q.trim()}”` : "";
     out.innerHTML = !total
-      ? `<p class="empty">Nothing found for “${esc(f.q.trim())}”. Try a broader word, or clear the country and kind filters.</p>`
-      : (destHits.length ? `<h2 class="results-heading">Destinations</h2><ul class="guide-list">${destHits.map(destinationCard).join("")}</ul>` : "")
-        + (hits.length ? `<h2 class="results-heading">In guides and travel reports</h2>
+      ? `<p class="empty">Nothing found for “${esc(f.q.trim())}”. Try a broader word, or clear the country filter.</p>`
+      : (destHits.length ? `<h2 class="results-heading">Universities</h2><ul class="guide-list">${destHits.map(destinationCard).join("")}</ul>` : "")
+        + (hits.length ? `<h2 class="results-heading">In travel reports and guides</h2>
           <ol class="results">${hits.slice(0, 50).map(({ e }) => `
             <li><a href="${e.href}">${highlight(e.title, terms)}</a>
               <span class="hint">${esc(e.where)}</span>
@@ -374,8 +412,35 @@ function renderGuides() {
   };
   q.addEventListener("input", update);
   countrySel.addEventListener("change", update);
-  typeSel.addEventListener("change", update);
+  sortSel.addEventListener("change", update);
   update();
+}
+
+// ---------- Camps and summer schools: kept apart from semester exchanges ----------
+function renderCamps() {
+  const guides = camps();
+  const items = ((typeof OPPORTUNITIES !== "undefined" && OPPORTUNITIES.items) || [])
+    .filter((it) => /camp|summer school|winter school/i.test(it.type || ""))
+    .map((it) => ({ it, why: [], days: daysUntil(it.deadline) }))
+    .filter((x) => x.days === null || x.days >= 0)
+    .sort((a, b) => (a.days ?? 9999) - (b.days ?? 9999));
+  app.innerHTML = `
+    <div class="hero">
+      <h1>Camps and summer schools</h1>
+      <p class="lede">Short programmes of a few days to a few weeks, kept apart from semester exchanges.
+        They have their own applications and often their own funding, and usually don't give credits at home.</p>
+    </div>
+    <section class="country-group"><h2>From students who went</h2>
+      ${guides.length ? `<ul class="guide-list">${guides.map(destinationCard).join("")}</ul>`
+        : `<p class="empty">No camp guides yet.</p>`}
+    </section>
+    <section class="country-group"><h2>Open camps and summer schools</h2>
+      <p class="hint">From the opportunity finder. Always check the official site before applying.</p>
+      ${items.length ? `<ol class="opps">${items.map(oppCard).join("")}</ol>` : `<p class="empty">No open listings right now.</p>`}
+      <p><a href="#finder">Search all opportunities</a></p>
+    </section>
+    <p class="contribute-cta">Been on a camp or summer school? <a href="#share">Write a guide</a>.</p>`;
+  fixMissingLogos();
 }
 
 // ---------- Country page ----------
@@ -383,18 +448,19 @@ function renderCountry(countrySlug) {
   const ds = destinations().filter((d) => slug(d.country) === countrySlug);
   if (!ds.length) return notFound("Country");
   const country = ds[0].country;
+  const ex = ds.filter((d) => !d.isCamp), cp = ds.filter((d) => d.isCamp);
   const opps = opportunitiesFor(country);
-  const reports = ds.reduce((n, d) => n + (d.report ? d.report.report_count : 0), 0);
+  const reports = ex.reduce((n, d) => n + (d.report ? d.report.report_count : 0), 0);
   app.innerHTML = `
-    ${crumbs([["#guides", "Destinations"]], country)}
+    ${crumbs([["#exchanges", "Exchanges"]], country)}
     <h1>${esc(country)}</h1>
-    <p class="lede">${plural(ds.length, "destination")}: ${plural(ds.filter((d) => d.guide).length, "student guide")}
-      and ${plural(reports, "travel report")} from AU students.</p>
-    <ul class="guide-list">${ds.map(destinationCard).join("")}</ul>
+    <p class="lede">${plural(reports, "travel report")} from AU students at ${plural(ex.length, "university", "universities")}.</p>
+    ${ex.length ? `<section class="country-group"><h2>Semester exchanges</h2><ul class="guide-list">${ex.map(destinationCard).join("")}</ul></section>` : ""}
+    ${cp.length ? `<section class="country-group"><h2>Camps and summer schools</h2><ul class="guide-list">${cp.map(destinationCard).join("")}</ul></section>` : ""}
     ${opps.length ? `<aside class="related"><h2>Opportunities mentioning ${esc(country)}</h2>
       <ul>${opps.slice(0, 6).map(oppLink).join("")}</ul>
       <p class="hint"><a href="#finder">See all opportunities</a></p></aside>` : ""}
-    <p class="contribute-cta">Been on exchange in ${esc(country)}? <a href="#share">Write a guide</a>.</p>`;
+    <p class="contribute-cta">Been on exchange in ${esc(country)}? <a href="#share">Share what you learned</a>.</p>`;
   fixMissingLogos();
 }
 
@@ -410,7 +476,7 @@ function renderUni(uniSlug, anchor) {
   const partFlags = (part) => flagNotes(flags.filter((f) => (f.part || "summary") === part));
 
   app.innerHTML = `
-    ${crumbs([["#guides", "Destinations"], [`#country-${slug(d.country)}`, d.country]], r.name)}
+    ${crumbs([["#exchanges", "Exchanges"], [`#country-${slug(d.country)}`, d.country]], r.name)}
     <article class="guide">
       <div class="guide-head">
         ${d.guide ? badge(d.guide, true) : `<span class="stamp big">${esc(initials(r.name))}</span>`}
@@ -434,12 +500,21 @@ function renderUni(uniSlug, anchor) {
         <li><a href="${reportHref(r)}/summary">What students said</a></li>
         ${r.top_tips.length ? `<li><a href="${reportHref(r)}/tips">Tips</a></li>` : ""}
         ${r.top_warnings.length ? `<li><a href="${reportHref(r)}/warnings">Watch out</a></li>` : ""}
+        ${(r.problems || []).length ? `<li><a href="${reportHref(r)}/stages">What went wrong, by stage</a></li>` : ""}
         ${r.housing.length ? `<li><a href="${reportHref(r)}/housing">Housing</a></li>` : ""}
         ${r.courses.length ? `<li><a href="${reportHref(r)}/courses">Courses</a></li>` : ""}
       </ol></nav>
       <section id="summary"><h2>What students said</h2>${partFlags("summary")}<p>${esc(r.summary)}</p></section>
       ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2>${partFlags("tips")}<ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
       ${r.top_warnings.length ? `<section id="warnings"><h2>Watch out</h2>${partFlags("warnings")}<ul>${r.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
+      ${(r.problems || []).length ? `<section id="stages"><h2>What went wrong, by stage</h2>
+        <p class="hint">Problems students described in their reports, sorted by the stage of an exchange.
+          <a href="#plan/dest-${esc(d.id)}">Plan my exchange to ${esc(r.name)}</a></p>
+        <dl class="stage-problems">${EXCHANGE_STAGES.map((s) => {
+          const cats = stageProblems([r], s);
+          return cats.length ? `<div><dt>${esc(s)}</dt><dd>${cats.map((c) =>
+            `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${r.report_count}</span>`).join(" ")}</dd></div>` : "";
+        }).join("")}</dl></section>` : ""}
       ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}<ul>${r.housing.map((h) =>
         `<li>${[h.type, h.monthly_cost, h.tip].filter(Boolean).map(esc).join("<br>")}</li>`).join("")}</ul></section>` : ""}
       ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${partFlags("courses")}${courseTable(r.courses)}
@@ -451,6 +526,7 @@ function renderUni(uniSlug, anchor) {
         ${others.length ? `<li>Also in ${esc(d.country)}: ${others.map((o) => `<a href="${o.href}">${esc(o.name)}</a>`).join(", ")}</li>` : ""}
         <li><a href="#country-${slug(d.country)}">Everything about ${esc(d.country)}</a></li>
         ${opps.length ? `<li>Opportunities mentioning ${esc(d.country)}: <ul>${opps.slice(0, 3).map(oppLink).join("")}</ul></li>` : ""}
+        <li><a href="#plan/dest-${esc(d.id)}">Plan my exchange to ${esc(r.name)}</a></li>
         <li><a href="#reports">Search courses across all travel reports</a></li>
       </ul></aside>
       <p class="contribute-cta">Studied here? <a href="#share/${esc(d.id)}">${d.guide ? "Add to the guide" : "Write the first guide"}</a>.</p>
@@ -687,11 +763,12 @@ function renderGuide(id, stageSlug, anchor) {
     <li><a href="#country-${slug(d.country)}">Everything about ${esc(d.country)}</a></li>
     ${opps.length ? `<li>Opportunities mentioning ${esc(d.country)}: <ul>${opps.slice(0, 3).map(oppLink).join("")}</ul></li>` : ""}
     ${hasCourses ? `<li><a href="#matcher">Match host courses against your own electives</a></li>` : ""}
+    ${d.isCamp ? `<li><a href="#camps">Other camps and summer schools</a></li>` : `<li><a href="#plan/dest-${esc(d.id)}">Plan my exchange to ${esc(g.name)}</a></li>`}
     <li><a href="#share/${esc(g.id)}">Went here too? Add to this guide</a></li>
   </ul></aside>`;
 
   app.innerHTML = `
-    ${crumbs([["#guides", "Destinations"], [`#country-${slug(d.country)}`, d.country]], g.name)}
+    ${crumbs(d.isCamp ? [["#camps", "Camps"]] : [["#exchanges", "Exchanges"], [`#country-${slug(d.country)}`, d.country]], g.name)}
     <article class="guide">
       <div class="guide-head">
         ${badge(g, true)}
@@ -720,6 +797,283 @@ function renderGuide(id, stageSlug, anchor) {
   if (!scrollToAnchor(anchor) && previousHash.split("/")[0] === "guide-" + g.id) {
     document.getElementById("guide-stages").scrollIntoView({ block: "start" });
   }
+}
+
+// ---------- Plan my exchange ----------
+const PLAN_KEY = "exchange-plan";
+const SCOPE_LABELS = {
+  home: "Set by your home university",
+  host: "Varies by university",
+  destination: "Varies by country",
+};
+const SHORT_MONTHS = MONTHS.map((m) => m.slice(0, 3));
+function loadPlan() {
+  try { return { done: {}, custom: [], ...JSON.parse(localStorage.getItem(PLAN_KEY)) }; } catch { return { done: {}, custom: [] }; }
+}
+function savePlan(p) { try { localStorage.setItem(PLAN_KEY, JSON.stringify(p)); } catch {} }
+
+// ---- What the travel reports say, per stage ----
+// Problem categories from research/codebook.md, placed in the stage of the plan they belong to
+const CATEGORY_INFO = {
+  choosing: ["Choosing a university", "Decide"],
+  application: ["Application process", "Apply at home university"],
+  deadlines: ["Deadlines and timing", "Apply at home university"],
+  documents: ["Documents and paperwork", "Apply to host university"],
+  "host-contact": ["Slow answers from the host", "Apply to host university"],
+  "english-test": ["Language test", "Apply to host university"],
+  preapproval: ["Course pre-approval", "Courses and pre-approval"],
+  registration: ["Course registration", "Courses and pre-approval"],
+  "course-level": ["Course level and workload", "Courses and pre-approval"],
+  teaching: ["Teaching and exam format", "Courses and pre-approval"],
+  funding: ["Grants and funding", "Money"],
+  money: ["Cost of living", "Money"],
+  visa: ["Visa and residence permit", "Visa, insurance and moving"],
+  admin: ["Local admin and bureaucracy", "Visa, insurance and moving"],
+  health: ["Health and insurance", "Visa, insurance and moving"],
+  arrival: ["Arrival and orientation", "Visa, insurance and moving"],
+  language: ["Language barrier", "Visa, insurance and moving"],
+  location: ["Location and transport", "Visa, insurance and moving"],
+  safety: ["Safety", "Visa, insurance and moving"],
+  social: ["Social life", "Visa, insurance and moving"],
+  housing: ["Housing", "Housing"],
+  transcript: ["Transcript", "Coming home"],
+  recognition: ["Credit recognition", "Coming home"],
+  grades: ["Grade conversion", "Coming home"],
+  "exam-timing": ["Exams after the stay", "Coming home"],
+};
+const LIVING_THERE = ["language", "location", "safety", "social"];
+const SEVERITY_RANK = { blocked: 2, costly: 1, minor: 0 };
+// Which problems the reports mention in one stage: how many reports per category, worst cases first
+function stageProblems(unis, stage) {
+  const byCat = {};
+  unis.forEach((r) => (r.problems || []).forEach((p) => {
+    const info = CATEGORY_INFO[p.category];
+    if (!info || info[1] !== stage) return;
+    const c = byCat[p.category] ||= { category: p.category, label: info[0], reports: new Set(), serious: 0, examples: [] };
+    c.reports.add(r.name + "#" + p.report);
+    if (p.severity !== "minor") c.serious++;
+    c.examples.push({ ...p, uni: r.name });
+  }));
+  return Object.values(byCat)
+    .map((c) => ({ ...c, count: c.reports.size, examples: c.examples.sort((a, b) => SEVERITY_RANK[b.severity] - SEVERITY_RANK[a.severity]) }))
+    .sort((a, b) => b.count - a.count || b.serious - a.serious);
+}
+function reportInsight(dest, stage) {
+  const r = dest && dest.report;
+  const unis = r ? [r] : reportUnis();
+  const total = unis.reduce((n, u) => n + u.report_count, 0);
+  if (!total) return "";
+  const all = stageProblems(unis, stage);
+  // The moving stage also holds problems from living there; show those under their own heading
+  const living = (c) => LIVING_THERE.includes(c.category);
+  const cats = stage === "Visa, insurance and moving"
+    ? [...all.filter((c) => !living(c)).slice(0, 3), ...all.filter(living).slice(0, 3)]
+    : all.slice(0, r ? 4 : 3);
+  const groups = stage === "Visa, insurance and moving"
+    ? [["Moving there", cats.filter((c) => !living(c))], ["Once you're there", cats.filter(living)]]
+    : [["", cats]];
+  const pct = (n) => Math.round((n / total) * 100);
+  const extra = !r ? "" :
+    stage === "Decide" ? `<p>${esc(r.summary)}</p>${r.recommend_total ? `<p class="hint">${r.recommend_yes} of ${r.recommend_total} would recommend it.</p>` : ""}`
+    : stage === "Housing" && r.housing.length ? `<ul class="insight-housing">${r.housing.slice(0, 3).map((h) =>
+        `<li>${esc([h.type, h.monthly_cost].filter(Boolean).join(", "))}${h.tip ? `<br><span class="hint">${esc(h.tip)}</span>` : ""}</li>`).join("")}</ul>
+        ${r.housing.length > 3 ? `<p class="hint"><a href="${reportHref(r)}/housing">All ${r.housing.length} housing reports</a></p>` : ""}`
+    : stage === COURSES_STAGE && r.courses.length ? `<p><a href="${reportHref(r)}/courses">${plural(r.courses.length, "course")} students took, and what they counted as</a></p>`
+    : "";
+  return `<div class="report-insight">
+    <p class="insight-head"><strong>${r ? `What ${plural(total, "travel report")} about ${esc(r.name)} say` : `Across all ${total} AU travel reports`}</strong>
+      ${r ? `<a href="${reportHref(r)}">Read the summary</a>` : ""}</p>
+    ${extra}
+    ${!cats.length ? `<p class="hint">No problems reported at this stage${r ? ` in the ${plural(total, "report")}` : ""}.</p>`
+      : groups.map(([heading, list]) => list.length ? `${heading ? `<p class="insight-sub">${heading}</p>` : ""}<ul class="insight-list">${list.map((c) => `<li>
+        <strong>${esc(c.label)}</strong>: ${r ? `${c.count} of ${total} reports` : `${c.count} reports (${pct(c.count)}%)`}
+        ${c.serious ? `<span class="tag tag-urgent">${c.serious} costly or blocking</span>` : ""}
+        <br><span class="hint">“${esc(c.examples[0].text)}”${r ? "" : ` (${esc(c.examples[0].uni)})`}</span></li>`).join("")}</ul>` : "").join("")}
+  </div>`;
+}
+
+// All tasks for this plan: the general list and the student's own tasks
+function planTasks(plan, dest) {
+  const start = plan.year && plan.month !== undefined && plan.month !== "" ? new Date(+plan.year, +plan.month, 1) : null;
+  const dueOf = (months) => start && months !== undefined ? new Date(start.getFullYear(), start.getMonth() - months, 1) : null;
+  const tasks = (typeof PLAN_TASKS !== "undefined" ? PLAN_TASKS : []).map((t) => ({
+    ...t, due: dueOf(t.months), source: "plan",
+    link: t.link === "{guide}" ? (dest ? dest.href : "#exchanges") : t.link,
+  }));
+  (plan.custom || []).forEach((c) => tasks.push({
+    ...c, source: "custom", due: c.due ? new Date(c.due + "T00:00") : null,
+  }));
+  return tasks;
+}
+const fmtMonth = (d) => `${SHORT_MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+function dueState(t, done) {
+  if (done || !t.due) return "";
+  const months = (t.due - new Date(new Date().getFullYear(), new Date().getMonth(), 1)) / (30.44 * 864e5);
+  return months < 0 ? "overdue" : months < 3 ? "soon" : "";
+}
+
+function renderPlan(arg) {
+  const plan = loadPlan();
+  if (arg && arg.startsWith("dest-")) { plan.destination = arg.slice(5); savePlan(plan); }
+  const all = exchanges();   // camps don't follow the semester stages
+  const dest = all.find((d) => d.id === plan.destination) || null;
+  const tasks = planTasks(plan, dest);
+  const countries = [...new Set(all.map((d) => d.country))];
+  const isDone = (t) => !!plan.done[t.id];
+  const doneCount = tasks.filter(isDone).length;
+  const pct = tasks.length ? Math.round((doneCount / tasks.length) * 100) : 0;
+  const hasStart = tasks.some((t) => t.due && t.source === "plan");
+  const thisYear = new Date().getFullYear();
+
+  // Up next: overdue and dated tasks first, then the first open task of each stage without a date
+  const open = tasks.filter((t) => !isDone(t));
+  const dated = open.filter((t) => t.due).sort((a, b) => a.due - b.due);
+  const undated = EXCHANGE_STAGES.map((s) => open.find((t) => t.stage === s && !t.due)).filter(Boolean);
+  const upNext = [...dated, ...undated].slice(0, 5);
+
+  const taskTags = (t) => [
+    t.source === "custom" ? `<span class="tag">Your task</span>` : "",
+    SCOPE_LABELS[t.scope] ? `<span class="tag tag-added">${esc(SCOPE_LABELS[t.scope])}</span>` : "",
+  ].join("");
+  const timing = (t) => {
+    if (t.source === "custom") return t.due ? `Your date: ${esc(fmtDate(t.dueText))}` : "";
+    if (t.months !== undefined) {
+      const rel = t.months >= 0 ? `about ${plural(t.months, "month")} before the semester starts` : `about ${plural(-t.months, "month")} after it starts`;
+      return `${t.due ? `<strong>Around ${fmtMonth(t.due)}</strong> · ` : ""}Example timing: ${rel}`;
+    }
+    return t.when ? `No fixed date: ${esc(t.when.charAt(0).toLowerCase() + t.when.slice(1))}` : "";
+  };
+  const taskItem = (t) => {
+    const state = dueState(t, isDone(t));
+    return `<li class="plan-task ${state}">
+      <label><input type="checkbox" data-task="${esc(t.id)}" ${isDone(t) ? "checked" : ""}>
+        <span>${esc(t.text)}${t.url ? ` ${link(t.url, "Link")}` : ""}</span></label>
+      <div class="plan-meta">
+        ${state === "overdue" ? `<span class="tag tag-urgent">${t.source === "custom" ? "Overdue" : "Past the suggested date"}</span>`
+          : state === "soon" ? `<span class="tag tag-strong">Coming up</span>` : ""}
+        ${taskTags(t)}
+        <span class="hint">${timing(t)}${isDone(t) ? ` · done ${esc(fmtDate(plan.done[t.id]))}` : ""}</span>
+      </div>
+      ${t.note ? `<p class="hint plan-note">${esc(t.note)}</p>` : ""}
+      ${t.link || t.source === "custom" ? `<p class="plan-links">
+        ${t.link ? `<a href="${esc(t.link)}">More on this</a>` : ""}
+        ${t.source === "custom" ? `<button type="button" class="link-button" data-remove="${esc(t.id)}">Remove</button>` : ""}</p>` : ""}
+    </li>`;
+  };
+
+  app.innerHTML = `
+    <h1>Plan my exchange</h1>
+    <p class="lede">A checklist for the eight stages of an exchange. Tick tasks off as you go.
+      Your plan is saved in this browser only, so it stays private and won't follow you to another device.</p>
+
+    <fieldset class="profile plan-setup"><legend>Your exchange</legend>
+      <div class="two-col">
+        <div><label for="plan-dest">University <span class="hint">optional</span></label>
+          <select id="plan-dest"><option value="">Not decided yet</option>
+            ${countries.map((c) => `<optgroup label="${esc(c)}">${all.filter((d) => d.country === c).map((d) =>
+              `<option value="${esc(d.id)}" ${dest === d ? "selected" : ""}>${esc(d.name)}</option>`).join("")}</optgroup>`).join("")}
+          </select></div>
+        <div><span class="label">Semester starts <span class="hint">for suggested dates</span></span>
+          <div class="plan-start">
+            <label class="visually-hidden" for="plan-month">Month</label>
+            <select id="plan-month"><option value="">Month</option>
+              ${MONTHS.map((m, i) => `<option value="${i}" ${String(plan.month) === String(i) ? "selected" : ""}>${m}</option>`).join("")}</select>
+            <label class="visually-hidden" for="plan-year">Year</label>
+            <select id="plan-year"><option value="">Year</option>
+              ${[0, 1, 2, 3].map((n) => thisYear - 1 + n).map((y) => `<option ${String(plan.year) === String(y) ? "selected" : ""}>${y}</option>`).join("")}</select>
+          </div></div>
+      </div>
+      <p class="hint">${dest && dest.report
+        ? `Each stage shows what ${plural(dest.report.report_count, "travel report")} about ${esc(dest.name)} say${semesterRange(dest.report) ? ` (${esc(semesterRange(dest.report))})` : ""}.`
+        : dest ? `There are no travel reports about ${esc(dest.name)} yet, so each stage shows what all AU travel reports say.`
+        : `Each stage shows what AU travel reports say. Choose a university to see its own reports.`}
+        ${dest && dest.guide ? ` A student has also written <a href="#guide-${dest.guide.id}">a guide for ${esc(dest.name)}</a>.` : ""}</p>
+    </fieldset>
+
+    <div class="callout plan-timing">
+      <p><strong>About the dates.</strong> Suggested dates come from a real exchange:
+        <a href="${esc(PLAN_TIMING_SOURCE.href)}">${esc(PLAN_TIMING_SOURCE.label)}</a>. They show the order and rough lead time, not your deadlines.
+        Tasks without a reliable date say “no fixed date”.</p>
+      <p>Labels show who sets the real deadline:
+        <span class="tag tag-added">${SCOPE_LABELS.home}</span> <span class="tag tag-added">${SCOPE_LABELS.host}</span> <span class="tag tag-added">${SCOPE_LABELS.destination}</span>.
+        Always check those with your international office, the host university or the embassy.</p>
+    </div>
+
+    <section class="plan-progress" aria-label="Progress">
+      <p><strong>${doneCount} of ${tasks.length} tasks done</strong> <span class="hint">${pct}%</span></p>
+      <div class="bar"><span style="width:${pct}%"></span></div>
+      <nav class="stage-nav plan-stages" aria-label="Stages">
+        ${EXCHANGE_STAGES.map((s) => {
+          const st = tasks.filter((t) => t.stage === s);
+          const d = st.filter(isDone).length;
+          return `<a class="stage-link ${st.length && d === st.length ? "active" : ""}" href="#plan/${slug(s)}">
+            <span>${esc(s)}</span><span class="count">${d} of ${st.length} done</span></a>`;
+        }).join("")}
+      </nav>
+    </section>
+
+    <section class="up-next"><h2>Up next</h2>
+      ${!hasStart ? `<p class="hint">Choose when your semester starts to see suggested dates.</p>` : ""}
+      ${upNext.length ? `<ol class="plan-list">${upNext.map(taskItem).join("")}</ol>` : `<p class="empty">Everything is done. Have a great exchange!</p>`}
+    </section>
+
+    ${EXCHANGE_STAGES.map((s, i) => {
+      const st = tasks.filter((t) => t.stage === s);
+      st.sort((a, b) => (a.due ? 0 : 1) - (b.due ? 0 : 1) || (a.due && b.due ? a.due - b.due : 0));   // dated first, by date
+      const stageLink = dest && dest.guide ? `<a href="#guide-${dest.guide.id}/${slug(s)}">${esc(s)} in the ${esc(dest.name)} guide</a>` : "";
+      return `<section class="plan-stage" id="${slug(s)}">
+        <h2><span class="hint">Stage ${i + 1}</span> ${esc(s)}</h2>
+        ${reportInsight(dest, s)}
+        <ol class="plan-list">${st.map(taskItem).join("")}</ol>
+        ${stageLink ? `<p class="hint">Also see: ${stageLink}</p>` : ""}
+      </section>`;
+    }).join("")}
+
+    <section class="plan-add"><h2>Add your own task</h2>
+      <form id="plan-add-form" class="profile">
+        <label for="plan-add-text">Task</label><input type="text" id="plan-add-text" placeholder="e.g. Ask my coordinator about the learning agreement">
+        <div class="two-col">
+          <div><label for="plan-add-stage">Stage</label><select id="plan-add-stage">
+            ${EXCHANGE_STAGES.map((s) => `<option>${esc(s)}</option>`).join("")}</select></div>
+          <div><label for="plan-add-due">Deadline <span class="hint">optional</span></label><input type="date" id="plan-add-due"></div>
+        </div>
+        <button type="submit">Add task</button>
+        <p id="plan-add-status" class="hint" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <p class="plan-reset"><button type="button" id="plan-reset" class="secondary">Start over</button>
+      <span class="hint">Clears ticked tasks, your own tasks and your choices.</span></p>`;
+
+  const update = (change) => { const p = loadPlan(); change(p); savePlan(p); renderPlan(); };
+  document.getElementById("plan-dest").addEventListener("change", (e) => update((p) => { p.destination = e.target.value; }));
+  document.getElementById("plan-month").addEventListener("change", (e) => update((p) => { p.month = e.target.value; }));
+  document.getElementById("plan-year").addEventListener("change", (e) => update((p) => { p.year = e.target.value; }));
+  app.querySelectorAll("input[data-task]").forEach((box) => box.addEventListener("change", () => {
+    const y = window.scrollY;
+    update((p) => { if (box.checked) p.done[box.dataset.task] = today(); else delete p.done[box.dataset.task]; });
+    window.scrollTo(0, y);
+  }));
+  app.querySelectorAll("[data-remove]").forEach((btn) => btn.addEventListener("click", () => {
+    const y = window.scrollY;
+    update((p) => { p.custom = p.custom.filter((c) => c.id !== btn.dataset.remove); delete p.done[btn.dataset.remove]; });
+    window.scrollTo(0, y);
+  }));
+  document.getElementById("plan-add-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const text = val("plan-add-text");
+    if (!text) { document.getElementById("plan-add-status").textContent = "Write the task first."; return; }
+    const due = val("plan-add-due");
+    const y = window.scrollY;
+    update((p) => { p.custom = [...(p.custom || []), { id: "c-" + Date.now(), text, stage: val("plan-add-stage"), due, dueText: due }]; });
+    window.scrollTo(0, y);
+  });
+  document.getElementById("plan-reset").addEventListener("click", () => {
+    if (!confirm("Start over? This clears your whole plan in this browser.")) return;
+    try { localStorage.removeItem(PLAN_KEY); } catch {}
+    renderPlan();
+  });
+  if (arg && !arg.startsWith("dest-")) scrollToAnchor(arg);
 }
 
 // ---------- How this wiki is maintained ----------

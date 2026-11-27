@@ -36,12 +36,22 @@ def semesters(u):
     return sorted(found, key=found.get)
 
 
+def site_problems(u):
+    """Coded problems for the site. Reports are numbered 1..n instead of naming the PDF."""
+    numbers = {}
+    for row in u["problems"]:
+        numbers.setdefault(row["report_file"], len(numbers) + 1)
+    return [{"report": numbers[r["report_file"]], "stage": r["stage"], "category": r["category"],
+             "severity": r["severity"], "text": r["paraphrase"], "semester": r.get("semester")}
+            for r in u["problems"]]
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     unis = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(WORK.glob("*.json"))]
     unis.sort(key=lambda u: (u["country"], u["name"]))
 
-    site = [{**{k: u[k] for k in SITE_FIELDS}, "semesters": semesters(u)} for u in unis]
+    site = [{**{k: u[k] for k in SITE_FIELDS}, "semesters": semesters(u), "problems": site_problems(u)} for u in unis]
     data = {"updated": date.today().isoformat(), "universities": site}
     OUT_JS.write_text(
         "// Built by tools/build_research.py from research/work/. Don't edit by hand.\n"

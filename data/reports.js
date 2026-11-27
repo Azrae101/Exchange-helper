@@ -30,6 +30,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Visa paperwork took a whole semester and needed two trips to the embassy in Copenhagen.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase involved a lot of paperwork that was somewhat complicated.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Advises future students to check the safety situation at the destination.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Classes rely on handwriting rather than laptops, unlike in Denmark.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -139,6 +173,280 @@ const REPORTS = {
     "Spring 2024",
     "Spring 2026",
     "Spring 2027"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation felt stressful and disorganised, with worry about forgetting something like the visa.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrived at the weekend with teaching starting Monday and no proper introduction to the Australian health system.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The UniLodge lease could not be broken, so rent was paid for 1.5 months after moving out.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "english-test",
+     "severity": "costly",
+     "text": "Needed an English test with higher scores for medicine, and it was stressful when the first attempt failed.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many administrative tasks before departure, including visa, language test, online courses and course sign-up.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "UniLodge was quite expensive, and shared houses for a large group were hard to find.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "english-test",
+     "severity": "costly",
+     "text": "Failed TOEFL once, and others failed several times, before passing with the Pearson test.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "A lot of preparation was required, including medical examinations and online courses.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "The Adelaide term began only a few days after the Aarhus exams, which caused stress around departure.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "UniLodge was expensive and inflexible, and university-booked options often meant sharing a room.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The visa required a tuberculosis screening at the single approved clinic in Copenhagen, meaning one or two trips.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Hard to keep track of all the approvals sent back and forth between the universities.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host could be slow in processing the steps before course sign-up.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "Students rushed from their last Aarhus exam to fly the same night to make O-week, which was hard on mental health.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Nothing much happened during O-week, so the rush to arrive was unnecessary.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "No hospital uniforms, so they had to buy a new set of presentable clothes.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local medical students form tight cliques, though the exchange students found their own group.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction for exchange students was postponed until two months after arrival.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Host housing information covered only campus housing, which a non-student partner could not use.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many steps to prepare, such as vaccinations, visa and indemnity insurance, with fear of forgetting something.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "No introduction at the university, lectures started straight away and the formal welcome came in April.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Confirmation that there would be no OSCE exam came only at the end of March, and full attendance was expected.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Quite a lot of paperwork had to be started a couple of months in advance.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Small problems arose because the university had just merged and the course had been revised.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Heavy workload with frequent assessment and many sign-offs.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Scape accommodation was very small and very expensive.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation process was very long.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Surprised by the amount of mandatory clinic and school work.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Little housing help from the host.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparing many documents during an exam period was stressful, with few good contacts to check things.",
+     "semester": "Spring 2027"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "Because of exams and a flight delay, arrived only the day before the semester started after a three-day trip.",
+     "semester": "Spring 2027"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Academically demanding with 18 weeks of rotation and little free time.",
+     "semester": "Spring 2027"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "No housing guidance from the host.",
+     "semester": "Spring 2027"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Adelaide is fairly expensive, like Australia in general.",
+     "semester": "Spring 2027"
+    }
    ]
   },
   {
@@ -170,6 +478,56 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "It took a long time to get an overview of the options and decide where to go.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Warns to watch deadlines closely throughout the process.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Changed courses twice in the first month and warns about census dates.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Much teaching was online and recorded rather than live, sometimes in poor quality.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "One college was worth avoiding, and off-campus housing went within weeks.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Very few students were on campus because of fieldwork and online classes.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -318,6 +676,240 @@ const REPORTS = {
     "Spring 2024",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The final confirmation from the host university arrived rather late.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Despite the high ranking, the academic level was no higher than at AU.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Preparation was long and confusing because the host website and AU gave different information.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Email replies from departments about courses took a long time, which was very frustrating.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The housing website left many questions unanswered and check-in did not go well.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa process was slow and added to a stressful preparation phase.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many tasks had to be completed before departure, which was stressful.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Australians were friendly but harder to befriend since exchange students stay only half a year.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Exchange was very expensive, especially when travelling outside studies.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Warns that you cannot be sure your chosen course will be approved, so apply in good time.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "costly",
+     "text": "Spent a lot of time searching for scholarships to be able to afford the exchange.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "There was a lot of waiting for communication between the host, AU and the student.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrival at the dorm was chaotic with little information.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Had to go in person to change courses because emails were not answered.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "On-campus housing was very expensive, even the cheapest option.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "The AU department was strict and only approved courses closely related to the degree.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Some scholarship deadlines depend on the time of departure and are easy to miss.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Describes the exchange as very stressful and very expensive.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa could not be applied for until ANU had officially accepted the student.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Little happened in the introduction week, as most social events came the week after.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Keeping track of all the preparation while still studying felt overwhelming.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Many scholarships close for applications in the autumn, so starting late is a risk.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Was surprised that grades are based on both hand-in papers and final exams.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "ANU's payment options for internationals were outdated, so rent had to be paid by credit card each month.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation took longer than expected, with documents to finish before deadlines.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Campus housing was overpriced and inflexible, with disagreements during the semester and contracts that can run until January.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Received only about a quarter of the scholarship money applied for.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Learned less academically than hoped because the courses did not fully match the field of study.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Met mainly other internationals and hardly any Australians at master's level.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -506,6 +1098,360 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2025",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "On arrival Deakin said some previously approved units could not be taken after all, so new units had to be chosen.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Getting units approved was a hassle, AU staff were on summer holiday, and approval of the new units came two months into the semester.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction for exchange students lasted only two hours.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to get to know local students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is an hour from the city.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Campus housing was no cheaper than an apartment in the city.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Deakin rejected many unit requests and offered only one Sports Science unit because of cohort rules.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was only a one-hour meeting and a campus tour.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Much of the teaching was still online on Zoom.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Met few local students, partly because classes were online.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was poor compared to AU, just a welcome speech and a few unofficial parties.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "No integration with locals, and most contact was with other Danish students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Nothing is near the campus, and the city is an hour away.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Was not housed together with other exchange students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "Lacked clear information in advance about teaching, exams and what the accommodation was like.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "costly",
+     "text": "The stay cost much more than expected because of many unexpected expenses.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Changing units is harder for exchange students because new units also need AU pre-approval.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is further from Melbourne than advertised, which meant a lot of travelling.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was much easier than in Denmark, so not much was learned.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students showed little interest because exchange students leave after a few months.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Students living off campus found housing very difficult because of the housing crisis.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Scholarship applications took much longer than expected.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Spent the first weeks searching intensively for off-campus housing during the housing crisis.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "AU approval did not guarantee Deakin would accept a unit, and timetables could not be seen in advance.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Applied for more than ten scholarships and received only one.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Few Australians lived on campus and many Danish students stuck together.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Many classes were online, making it hard to get to know classmates.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is an hour from the city with poor shopping nearby.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Off-campus housing is hard to find.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Spent the first month searching for housing and moved three times before taking a campus room.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Most courses were of low quality, so classes were often skipped in favour of self-study.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Australian students were much younger, and joining campus late meant groups had already formed.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "After the intro meeting and day trip there were no further activities.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Introduction activities were aimed at new first-year students and were neither fun nor useful.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some requested courses were refused because of prerequisites, so others had to be chosen.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was lower than at AU.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The residence is far from the city centre with little to do nearby.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Residence places are not guaranteed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Adjusting to many assignments with different expectations than Danish exams caused stress and took a lot of time.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "Regrets focusing on the destination rather than researching the universities more thoroughly.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "A large age gap with local students made it a little hard at first.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 12,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Visa and health insurance forms were demanding to fill in, though approval was quick.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is over an hour from the city.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing was tricky to find and residence life was not enjoyable.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -569,6 +1515,48 @@ const REPORTS = {
    "semesters": [
     "Spring 2024",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was a little confusing and information should have come earlier.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "The new trimester structure starts early, possibly before Aarhus exams end, and made planning with AU stressful.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "An extra block course was needed to reach 30 ECTS, and courses with long field trips can clash.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Townsville is not a walkable city, so seeing the area needs a car or a friend with one.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Most trips around the region require a car.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -606,6 +1594,56 @@ const REPORTS = {
    "semesters": [
     "Spring 2022",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrival was confusing because the university was closed when the student got there.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Reaching 30 ECTS required taking a large number of courses.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "transcript",
+     "severity": "costly",
+     "text": "The host was very slow with grades and two were still missing at the time of the report.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Course selection and pre-approval took a lot of time and back-and-forth between the institutions.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Could not get into all chosen courses because of capacity, and many small courses made timetable clashes likely.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Few events in a small town and little mixing with local students.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -872,6 +1910,672 @@ const REPORTS = {
     "Spring 2024",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The process takes time, especially getting courses approved.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course registration deadline was mid October, weeks after classes had started.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses of 3 or 6 ECTS each carried a workload like a 10 ECTS course at AU, so there were many classes.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Introduction activities were about Belgian culture and languages rather than bonding with other international students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university did little to help international students connect, and local students were very young.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "The same information had to be typed into several forms in different systems, and preparation was time-consuming and inefficient.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course registration could not be completed before the semester started.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was poorly planned, with no separate introduction for Erasmus students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The Brussels campus has no sports options, and most activities take place in Leuven.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were old-fashioned: almost all handwritten without aids, even in coding courses.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The Erasmus process was confusing and exhausting.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Affordable housing in Brussels for less than 12 months was nearly impossible to find; housing was found on Facebook days before the start, with no help from the university.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrival was confusing, with nobody to guide new students to the introduction.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses had to be changed on arrival because of timetable overlaps and cancelled courses.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Small courses give only 3 ECTS, so at least five courses are needed for a full semester.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Found Brussels dirty and unpleasant, and lived about 30 minutes from campus.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved a lot of documents and administrative work.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Brussels was more expensive than expected.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was very unorganised.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The exam format and what was expected were often unclear and very different from AU.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Living in central Brussels felt fairly dangerous.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Did not integrate with local students, only with Erasmus students.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction on the Brussels campus was very unorganised and far below what AU offers.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integration organised by the university was very poor, so social life came from the student dorm.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses require prior knowledge that exchange students may not have.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Brussels is not safe at night, and some districts are best avoided.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing was a struggle for most students the student met.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The workload is heavy, so taking more than 20 ECTS is not advised.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was very bureaucratic, with many online meetings that felt unnecessary.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was no introduction for exchange students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Belgian students spent their time with family and friends at home, so contact was mainly with internationals.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Preparation took many hours of pre-approvals, emails, applications and separate deadlines.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "The academic level was very high and required a lot of study time.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Exams were handwritten, closed-book and based on memorisation, and every exchange student the student spoke to had failed at least one course.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students go home at weekends and the student bars close, so the city empties out.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Prices were similar to Denmark and supermarkets were expensive with short opening hours.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was difficult and unnecessarily time-consuming.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was badly planned and chaotic, with almost no social activities.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was only possible three weeks after the first day.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave no help in finding housing.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was almost no integration with other students unless you took the initiative yourself.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "A lot of time went into applying for grants alongside insurance, subletting and registration.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "University-listed housing in Leuven nearly all required a one-year lease and cost at least 800 euros, so housing had to be found via Facebook.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The academic culture is strict and old-school, for example professors must be addressed formally.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses give fewer credits for the same or more work than at AU, which means more exams.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 12,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "Acceptance from the host came so late that the AU semester had already started, causing stress about a possible rejection.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "University dorms were full and the university could not help, even advising not to come without housing; a room was found two days before departure.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course list was only final a couple of weeks after the semester began, after several rounds of changes.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were memorisation-based and on paper, including writing code by hand, and exam rooms were noisy.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses were poorly structured, and stated prerequisites did not match what was actually needed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 13,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Should have discussed course choices much more with the AU supervisor before choosing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The 3-credit courses are quite heavy, and many courses mean many exams in the last two weeks of January.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was harder to get to know local students than internationals.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 14,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "A lot of paperwork and confirmations were needed before departure.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams are mainly written and closed-book, requiring a lot of memorisation.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "There are too few student residence places, and the university only recommended a website.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Overlaps between courses forced course changes.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "University residences fill up quickly, so housing had to be found in Facebook groups.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students kept to themselves in lectures and events.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The exam period is known among students as very hard, which matched the student's experience.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 16,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Preparation was long, and the AU international coordinator was often slow to respond.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 16,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "University exchange websites were hard to navigate and gave little practical information about arriving.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was so much information that some activities and deadlines were only heard of by word of mouth.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Lectures covered only a small part of what the exams demanded.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Was scammed on the rental market and lost money.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses had to be changed because of scheduling problems.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was difficult to socialise with Belgian students through classes.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 18,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was tedious, with many documents to fill in.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "After paying a deposit for a private apartment, the student was offered a residence room but could no longer accept it.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "The workload was so heavy that the student advises taking at most 25 ECTS there for the sake of mental health.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Internationals and locals rarely mixed, and course groups were split by Dutch or English track.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 19,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing must be applied for well in advance.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 19,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The study load left no time for social life.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 20,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Getting the learning agreement approved took time.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Registering with the city office required printing a lot of documents.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing in Leuven is hard to find, and outside university residences students are referred to a third-party site.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some courses were poorly planned or explained, teaching assistants do not review exercises, and exams contain unexpected questions.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 21,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "KU Leuven was slow and the acceptance letter came so late that housing deposit and first rent were paid before the place was confirmed.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Many 3 ECTS courses felt like double the workload, ending in seven January exams, six in a row, one finishing at 19:00 and the next starting at 08:00.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were handwritten and memorisation-based, oral exams were written exams with a short defence, the grading scale differs, and failing is common.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Timetable overlaps found after arrival forced changes into courses without full prerequisites, with little help from the KU Leuven coordinator, so exam dates had to be arranged with professors directly.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing in Leuven is scarce, many landlords do not answer or want one-year contracts, and scammers are common.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Belgian students were reserved and already had their own circles, so close friendships with them were hard.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -922,6 +2626,112 @@ const REPORTS = {
     "Autumn 2021",
     "Autumn 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Forgot to hand in the merit documentation to AU, which is an important step.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Because of Covid the introduction was only online meetings.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Warns to be careful with belongings and to choose the right area in the huge city.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The study visa could only be applied for with the original acceptance letter, which arrived close to departure, creating time pressure.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week had no social events in the afternoons, so students had to organise everything themselves.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "The area around Insper is one of the most expensive in São Paulo, and campus food costs more than eating out.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Insper's international office was very slow to respond and usually could not help much.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "minor",
+     "text": "Insper's course descriptions only give hours and ECTS, so students had to work out the right credit amount with BSS themselves after seeing the workload.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The visa required waiting for a late acceptance letter and sending the passport and documents to the embassy in Copenhagen.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Traffic in São Paulo is heavy and unpredictable, so living within walking distance is advised.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Students need to be cautious and look after their belongings in the city.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Grades are built from many tests, presentations and group work spread over the semester.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The school was closed because of Covid on arrival, though it opened soon after.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -966,6 +2776,72 @@ const REPORTS = {
    "semesters": [
     "Spring 2023",
     "Autumn 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Many of the online introduction meetings were aimed at international degree students and were irrelevant for exchange students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "The host forgot to send the acceptance letter until the student followed up by email.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "The student could not choose courses, it took over two months to fix, and two courses were dropped a week into the semester.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "A system error blocked access to the housing portal, and campus housing cost over 5,000 DKK a month.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Neither AU nor the host always gave information about deadlines in time.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week was university wide, with no mentors or follow-up help for exchange students after the first day.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Little integration with locals, mostly socialising with other exchange students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Warns to make sure AU will accept the chosen courses.",
+     "semester": "Autumn 2023"
+    }
    ]
   },
   {
@@ -997,6 +2873,32 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Workload was high, with many graded assignments during the semester and less independent learning than at AU.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arriving for the January semester meant very little introduction.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Campus housing with the full meal plan was quite expensive.",
+     "semester": "Spring 2023"
+    }
    ]
   },
   {
@@ -1041,6 +2943,80 @@ const REPORTS = {
     "Spring 2021",
     "Autumn 2021",
     "Autumn 2022"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Covid added paperwork, including a study permit even for a stay under six months, and preparation took a very long time.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "Did not know that free Quebec health insurance for Danes must be applied for months ahead, so had to pay for insurance.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrived during lockdown with only a Zoom event as introduction and the first month of classes online.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Not all courses in the department were open, and some had specific prerequisites.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were no real introduction activities; the student just showed up on the first day of class.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The two campuses are far apart, and the Loyola campus where psychology is taught has little social life.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Needed a TOEFL test, a student visa and biometrics because of the pandemic.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Living near Loyola campus meant a long commute downtown, where the student spent most time.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "With classes online there was no proper introduction, and the student paid for a Frosh event that turned out to be unnecessary.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -1107,6 +3083,208 @@ const REPORTS = {
     "Spring 2022",
     "Spring 2023",
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Had to move twice because the first Airbnb had no heating and the second had mice, and the final one was very expensive.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Canadian students were shy and hard to befriend since people rarely talk in class.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The start of the semester was online because of covid.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Exchange students were only allowed to register for courses in late autumn, long after others, so none of the wanted courses were still available.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information from Dalhousie was poor and contacting the coordinator did not help with earlier course access.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was almost no introduction apart from a few Zoom meetings, and the first month was online.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The university gave no help with housing; it was hard to find a place and the student moved after ten days.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university did little to bring the exchange group together, so the student had to take the initiative.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "The spring semester starts in early January, which clashes with late exams at home.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Getting into courses required personal contact with each professor, who often did not reply, and there was little help from either university.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The only introduction was a one-hour Zoom meeting because of covid.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Covid restrictions meant no chance to meet Canadian students, and social life was mostly with other internationals.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "It was a bit difficult to find courses that would be approved, fit the programme and be interesting.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Friends were mostly other European internationals, and covid restrictions limited meeting people early on.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Some professors did not answer emails, so the last course was only secured a few weeks before departure.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were few activities for exchange students, which was disappointing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses differed a lot in teaching quality and expectations, and some psychology courses were heavily focused on neuroscience.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Met few Canadian students, who were young and had no breaks during class.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Little communication between AU and Dalhousie left the student with a lot of preparation work.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Dalhousie held few introduction activities and prioritised degree-seeking international students over exchange students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integrating with young local students was hard and the international centre did little to help.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Got little help from AU, and it was hard to figure out the many steps of applying, which came at different times.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Most courses needed overrides, which delayed sign-up until some interesting courses were full.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing outside the dorms is hard to find in Halifax, and the dorms are for first-year students with an expensive meal plan.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Grading is based on many smaller assignments through the semester rather than one final exam, which differs from the Danish system.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -1152,6 +3330,112 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was hard to find, with many scammers and rising prices, and the student ended up paying over 5,000 DKK a month for an Airbnb.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "As a master's student at the Burlington campus, there was confusion, missing emails and little introduction compared with the main campus.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport to the Burlington campus is poor and distances in the area are long.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Many courses require prerequisites, which made it very hard to choose courses until the university opened some of them on request.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Business students study at the Burlington campus, 45 minutes from Hamilton, and living in Burlington was quiet with no other exchange students nearby.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Hamilton has notable problems with homelessness and drugs, so the student advises against living there.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Did not get all first-choice courses.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local MBA students were friendly but busy and not inclined to socialise, so social life was mostly with other internationals.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "University housing was almost impossible to get as an autumn exchange student, and the recommended Facebook groups were full of scammers.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Downtown Hamilton has many homeless people and drug users, so the student advises living elsewhere.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course list includes spring-only courses, so students must check that requested courses run in the autumn.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Many smaller exams instead of one final exam made some periods heavy, and active participation in class is expected.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was one introduction day before classes, and after that students were on their own.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -1197,6 +3481,96 @@ const REPORTS = {
     "Spring 2021",
     "Spring 2023",
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Finding suitable courses and getting them approved was complicated and stressful, partly because the host website was hard to understand.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was a confusing, badly organised multi-step process.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The university demands more than AU, and many classes are needed to reach the required ECTS.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Chile was found to be about as expensive as Denmark, sometimes more.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "The host did not respond for months and admitted students only in November, without saying its international coordinator had left, so housing and flights were booked at the last minute.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Phone and computer theft happens weekly, including on campus, and the air in Santiago is very polluted.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "There are many online apartment scams, and the housing company used was not recommended.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to connect with local students, who have heavier workloads, and there were few events to meet them.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The expected workload varied a lot between courses and was not stated in advance.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "There were more exams than the student was used to, with some very stressful weeks.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "The student caught COVID-19 and quarantine meant everything moved online, limiting campus and social life.",
+     "semester": "Spring 2021"
+    }
    ]
   },
   {
@@ -1320,6 +3694,144 @@ const REPORTS = {
     "Autumn 2024",
     "Autumn 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Getting approved took a lot of work, including a health check from a doctor and a visa form.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were few or no introduction activities; apart from the host buddy, the university gave little help.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Some professors' English was hard to understand.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Students share a bedroom, must buy their own bedding, and the shared toilets are not clean.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There were hardly any social events, so it was difficult to meet people at first.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The student visa had to be obtained in person at a Chinese visa centre in Copenhagen.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "The required medical certificate with ECG and other tests cost about 12,000 DKK at the student's own doctor.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The single-entry student visa meant the student could not leave mainland China, including to Hong Kong, during the stay.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university planned no social activities and the exchange group was small, so students had to organise everything themselves.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses were rather superficial and not academically challenging.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Very few people outside the university speak English, making daily life hard to navigate at first.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation required several health examinations.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Did not find the courses academically challenging compared with AU.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa required a trip to the embassy in Copenhagen, along with vaccinations and a medical check costing about 1,800 DKK.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was very low, with no homework and few expectations.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The thin mattress sold at the campus supermarket gave students back pain, so many had to order another online.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Some professors were very hard to understand.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -1344,6 +3856,48 @@ const REPORTS = {
    "housing": [],
    "semesters": [
     "Autumn 2021"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "blocked",
+     "text": "Because of COVID-19 there was no physical teaching, and the whole semester was followed online from Denmark.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was entirely online.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university arranged no online social events.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course books were hard to get hold of outside China.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "There is no Christmas break; the semester ends in mid January and some exams are in February.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -1474,6 +4028,96 @@ const REPORTS = {
     "Spring 2024",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was confusing at first and took time to figure out.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Registrations and documents before departure were hard to figure out.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many emails about documents to fill in made it hard to keep track.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Being placed at the wrong faculty meant at least half the courses had to be taken there.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Courses were harder than expected, with many assignments and heavy exam preparation at the end.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All courses ended with handwritten exams.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students kept to their own friend groups, and internationals clustered by nationality.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The amount of information before departure was confusing and hard to get an overview of.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Information about the differences between the dorms was very limited.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses are deliberately very tough, which is hard to know in advance.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was almost no interaction with local students.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -1503,6 +4147,24 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The first apartment fell through, so new housing had to be found a week before arrival.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Unfamiliar teaching and exam methods, and teachers who showed little trust in students, made the work much harder.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -1635,6 +4297,152 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was stressful at first with many things to figure out.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The private housing website used was not recommended, and a flat away from the dorms meant missing social life.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Most Czech students kept to themselves, so integration with locals did not happen.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "blocked",
+     "text": "Courses were hard to get approved because of their lower level, so only 20 ECTS were taken instead of 30.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "The grant only counts from the official start date, so arriving early is not compensated.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Prague turned out more expensive than expected while the Erasmus grant was lower than for other countries.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some courses enforce attendance strictly, and missing more than three classes means failing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses demanded much more work than the course catalogue showed.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little contact with local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "costly",
+     "text": "Housing and food cost about the same as in Denmark, so the Erasmus grant did not cover expenses.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some classes require a lot of preparation work.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "Would have liked to talk to a former exchange student from the host before leaving.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Landlords often try to overcharge foreigners.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The apartment hotel used for the stay scammed the students, and housing in general was expensive.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Many courses were on offer, but getting them approved by AU was the tough part.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was not demanding for those wanting a challenge.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was held online because of Covid.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Covid lockdowns and early closing of bars and restaurants limited the stay.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -1674,6 +4482,72 @@ const REPORTS = {
    "semesters": [
     "Autumn 2022",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "The paperwork was awful and the student had no help, having to make sure the documents were sent to the host on time.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university's airport pickup was a mess, with staff who did not speak English.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The university promised residence places to everyone, but fewer than 10% got one.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level of undergraduate courses was very low, comparable to Danish secondary school.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus in New Cairo is one to two hours' drive from Cairo.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "The admission answer came at the end of July, after the deadline for university housing, so the student had to find an apartment before arriving.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa fee had to be paid in euros, even though kroner were said to be accepted.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "New Cairo is car-based and half-empty, while central areas mean long commutes in heavy traffic.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -1879,6 +4753,248 @@ const REPORTS = {
     "Autumn 2024",
     "Spring 2025",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Courses had to be chosen from the previous year's list, so the learning agreement had to be revised when the second period started, causing delay and stress.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Warns that missing the HOAS opening leaves expensive private rentals and a risk of scams.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Sign-up is only open the week before each period and you may not get every course, so register backup courses.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Finland is expensive.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Darkness and winter weather can be hard on wellbeing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Information on second-period courses was hard to find, which made pre-approval time consuming.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Lived in an Airbnb costing about 6,000 DKK a month each, far more than student housing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Had no housing offer until two weeks before arrival and only just found a private apartment.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Danish MobilePay does not work in Finland, so cash was needed for some club items.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Some exchange students stuck to groups of their own nationality.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "The learning agreement was stressful because the host catalogue was not final in time and the AU office was then on summer holiday.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Got no offer for exchange student housing because of too many applicants and had to rent privately.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Lots of group work and continuous hand-ins instead of final exams require good time management.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Pre-approval at AU took a long time, leaving no room to change it before host registration.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "By registration time some planned courses were unavailable or overlapped, which SISU did not make clear.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Not everyone got HOAS housing and many were placed far from campus.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Short semesters are very time intensive, leaving little room for work or much travel.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Many classes have mandatory attendance and a lot of group work.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Was targeted by a housing scam and had to find poor last-minute housing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Did not know about the two teaching periods and ended up with an uneven course load, though courses could be changed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Found the courses fairly easy.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "costly",
+     "text": "Securing grants was the most time-consuming part of the preparation.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Could not get HOAS housing near campus, AYY rooms are unfurnished with low priority for exchange students, and other options are expensive.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "The HOAS building in Kennelmäki can feel a little unsafe, though no one was harmed.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Making friends with local students was hard.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The autumn teaching runs from September to mid-December, so it can be intense.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing through the university is not guaranteed, so had to rent from a private landlord.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction days were poorly organised.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams are handwritten, so you need to bring a calculator.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "One structural design course had weekly handwritten hand-ins that took a very large amount of time in the first period.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -1935,6 +5051,128 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2024",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were many tasks before departure and a lot of information to take in.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Did not know language courses could count towards the ECTS and would have taken one.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Poor communication meant the student arrived without the expected tutor group and had to join another.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses listed in the catalogue were not available because they ran in another semester.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Few courses with local students and reserved locals made integration with Finns hard.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Made more international than local friends, and the friendship programme started too late in the semester.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was somewhat confusing with many things to be done.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Only learned after pre-approval that courses at other universities could be taken, and did not want to redo the process.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Had to be at the host on 2 January, and would have liked more social activities at the start.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integrating with local students was almost impossible because they were very reserved.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Some information on the host websites, especially about housing, was outdated.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Some courses are taught in Swedish.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The Finnish semester started early, so the exchange overlapped with the bachelor thesis deadline and learning agreement changes.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Because of COVID-19, all but one course was remote and there was little contact with locals.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 5,
+     "stage": "After",
+     "category": "grades",
+     "severity": "minor",
+     "text": "Grades are not transferred to AU, although top grades seemed easier to get.",
+     "semester": "Spring 2021"
+    }
    ]
   },
   {
@@ -1966,6 +5204,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2022"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The single introduction day was shared with another programme, mostly irrelevant, and partly held in French.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Many courses are at a high level and the semester was very intense.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The residence recommended by the university cost over 5,000 DKK a month although cheaper options exist.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There were only a handful of Erasmus students and almost no contact with local students.",
+     "semester": "Autumn 2022"
+    }
    ]
   },
   {
@@ -2134,6 +5406,144 @@ const REPORTS = {
     "Autumn 2021",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host school was very slow to reply to emails, sometimes taking three weeks.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The school arranged few activities, and the two-hour introduction day repeated information from earlier Zoom calls.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Paid about 8,000 DKK a month for a one-bedroom apartment to avoid spending time searching for a cheaper one.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Warns against living in the Guillotière area.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The host's course list came out late, so preparation required patience.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was harder to integrate with local students than with internationals.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus area was not a nice place to live, so the student lived elsewhere.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Keeping up with all the administrative tasks emlyon required was stressful.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Finding accommodation was very hard, and the platform the university linked to did not help.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is mandatory, and courses could not be changed after arrival.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Course selection only opened in July, which delayed getting course approvals.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding accommodation was a jungle and needed an early start.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Online courses are mainly reserved for full-time students, who get priority, and courses could not be changed on arrival.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Event tickets are bought through the Lydia app, which ideally needs a French phone number and bank account.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Some students still had no long-term housing after arriving, and some agencies charge hefty administration fees.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Tickets for popular student events sold out quickly on a first-come basis.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "French students contributed little to group work, leaving it to the international students.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -2353,6 +5763,240 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2024",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "A lot of bureaucratic work before departure, some of which did not make sense.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The course catalogue came out only weeks before the semester, so pre-approval and the learning agreement were first done with courses that could not be taken.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction came later than the student would have liked.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Found it somewhat hard to interact with local students.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Caught COVID-19 and had to isolate for several days.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "The semester ends late, leaving little time to write papers, so warns against choosing many paper exams.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Information on course selection came only days before classes, was confusing and stressful, and language courses were fully booked quickly.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Poor information from the host on practical matters. The student only learned of the key meeting by contacting a professor.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "No housing guarantee from the host, so the student had to find and sign up on the housing portal alone.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Erasmus and language courses have an early sign-up at the end of March and fill up quickly, which is easy to miss.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Schedules from the host university arrived very late.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Surprised by the large amount of paperwork, most of which had to be done in person.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Information about the semester start date and semester plans came late and was vague.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university itself offered few or no introduction activities.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Lots of waiting before departure, with information arriving quite late.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university offers few introduction activities for meeting people, and the student had to join the intro lectures online.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "A long preparation phase with many deadlines.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The course list was out of date, so the learning agreement had to be changed.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university arranged no introduction activities, only ESN did.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It can be hard to become friends with locals.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "It took a long time to learn whether a dorm room had been assigned.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some chosen courses were not held, so new ones had to be found and the ECTS puzzle redone at semester start.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The Freiburg university websites were hard to navigate.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The online welcome event was too general and the physics department gave Erasmus students no introduction.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Getting to know German students was harder than meeting internationals.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "After",
+     "category": "transcript",
+     "severity": "costly",
+     "text": "A course without a final exam took a lot of emailing after returning home before it was registered correctly in Freiburg.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 10,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "costly",
+     "text": "The German semester is shifted a month from AU's, which caused much admin work and uncertainty about whether the stay was possible.",
+     "semester": "Autumn 2025 and Spring 2026"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Erasmus students may take only one SL course, but all courses start as SL in HiSinOne, which caused admin problems that were later solved.",
+     "semester": "Autumn 2025 and Spring 2026"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Some effort is needed to get talking with local students.",
+     "semester": "Autumn 2025 and Spring 2026"
+    }
    ]
   },
   {
@@ -2417,6 +6061,32 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was unpleasant, with too many things to do and keep track of.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was late, forms were sometimes inaccessible, and course descriptions came out late and could change after the start.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Did not get a dorm room and the university gave little help, so a shared flat had to be found on Facebook.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -2476,6 +6146,208 @@ const REPORTS = {
    "semesters": [
     "Autumn 2021",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was stressful and confusing.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Courses accepted in the learning agreement turned out not to be possible, some listed courses did not exist, and it took over a month to reach all the professors.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The approved learning agreement had to be changed after arrival, which took a lot of time.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved a lot of bureaucracy, documents and deadlines to keep track of.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Scholarships were hard to find, especially for humanities students.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "The courses actually offered were released only in late October, and not all pre-approved courses could be taken.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "costly",
+     "text": "All courses were taught in Greek, so students had to email each professor and pass through self-study and written assignments.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "costly",
+     "text": "Missing pre-approved courses will limit the student's choice of master's programme.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The paperwork was confusing to navigate.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "There was almost no teaching, which the student wished they had known beforehand.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Arrival was difficult because most information was in Greek.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Course sign-up happened only in October or November, very late in the semester.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "minor",
+     "text": "Warns that courses missed at AU may matter for master's admission requirements.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Each of six professors had to confirm participation by email, so courses only started a month after arrival.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Students had to figure out everything on their own, including finding the right courses.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Six courses were needed for 30 ECTS, giving a big workload.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Because of COVID-19 everything was online and campus was empty, so it hardly felt like studying abroad.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Other exchange students kept to their large national groups, making integration difficult.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was minimal and the university information office was hard to find, with no address given.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses chosen before arrival had to be changed on arrival.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Not all courses are offered in English.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Could not attend classes and had to rely on a huge amount of self-study.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Workload varied greatly, with some low-ECTS courses heavier than larger ones.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integration was hard because of self-study and a student group dominated by one nationality.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The university and professors were very slow to respond.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -2650,6 +6522,288 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was confusing because of the many different deadlines and messages.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Did not realise how important grants were, as the stay cost far more than expected.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Found housing late and paid about twice the typical Athens rent.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was very low, and classrooms were noisy with no air conditioning.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Police warned about robberies around Victoria, and anarchists threw tear gas inside the school canteen during a demonstration.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Barely spoke to any Greeks, and graffiti on campus told Erasmus students to go home.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Received little information before departure, apart from contact from a buddy.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Did not dare change courses after arrival because getting new courses approved takes so long.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Greek students were not welcoming towards Erasmus students, and no courses were shared with them.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Athens felt unsafe in parts, with demonstrations at the university and a bomb threat in the first week.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "The Athens semester starts and ends late, which can interfere with studies back in Denmark.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little integration with local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university was slow to send information about courses.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The learning agreement and other documents were confusing to navigate.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Formal course sign-up happened during the semester, as the host was relaxed about times and deadlines.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Lectures were compulsory, with only four absences allowed per course.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Courses were only with other international students, so there was little contact with local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance was mandatory with only four absences before failing, and all exams were on paper.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Erasmus students do not usually share courses with Greek students.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course list was updated late, and the timetable only appeared after sign-up, with overlapping classes not allowed.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The student card, needed for free meals, could take up to a month.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing found through Facebook groups carries a risk of scams.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Meeting local students took real effort because classes were not mixed and schedules differed.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course work was much less demanding, partly because many exams were multiple choice.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were many documents and registrations, and the host sometimes asked for things at short notice.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses can be changed in the first three weeks, but new courses cannot be pre-approved within that window.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The housing platform charged high fees, and the flat was further from the school than ideal.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Greek society is less digital and organised, with more bureaucracy.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic standard was well below Danish level.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "The semester runs until mid February and overlaps with the next AU semester, which was stressful.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The university was disorganised and information sharing was sometimes very poor.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is compulsory for Erasmus students, and exams are on paper and mostly multiple choice.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "All classmates were other Erasmus students; the only locals met were the buddies.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Preparation was slow, with a lot of waiting.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "The area around the university can be shady at night.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -2747,6 +6901,120 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Guest students were not introduced to local students and the university held no events, so integrating with locals was hard.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "Fell ill with COVID the day before departure and had to take a later flight.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was long, with several forms asking for the same information or facts not yet known.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Not all exchange students got a cheap KAF room, and those who did not had to pay much more.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university offers little in the way of social gatherings, so students must seek social life themselves.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Answers from professors could be slow to arrive.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved many applications and deadlines for housing, insurance, grants and course approval.",
+     "semester": "Autumn 2023 and Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The courses offered were not very relevant for an educational science student.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "The wished-for courses were not offered, so other courses had to be found, settled only by mid-September.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course selection is limited because the university is small.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "The spoken language at the university is mainly Danish.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was somewhat difficult to make local friends.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses may change after pre-approval, so the approved list is not final.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Exchange students mostly stayed in their own bubble, and mixing with locals took effort.",
+     "semester": "Autumn 2023"
+    }
    ]
   },
   {
@@ -2851,6 +7119,144 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university was not always good at answering questions before departure.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "The university changed from public to private, many subjects changed, and the pre-approved courses no longer matched, causing a lot of trouble switching.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Only met international students, not locals.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation meant many official documents and more work than expected.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Registering two days after opening was too late: most wanted courses were full, and Erasmus students were not told it was first come, first served.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university had no official activities for Erasmus students and did not point them to ESN.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "All pre-approved courses were already full by the time of sign-up, and choosing courses was a tedious, bureaucratic process.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was much lower than in Denmark, so little was learned academically.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had little contact with local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "AU would not approve many courses because their level did not match a master's degree.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host could not help with housing, and Facebook housing groups have many scammers.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Classes were almost all exchange students, so few Hungarian students were met.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses were cancelled on arrival and new ones had to be chosen quickly before they filled up.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host was slower and less clear in its replies than AU.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course places are only confirmed in late August or September, which can mean taking another course and redoing the learning agreement.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing was the most stressful part, and the apartment provider used was not recommended.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Missed some introduction activities because of a summer course at AU.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -2942,6 +7348,88 @@ const REPORTS = {
     "Autumn 2021",
     "Spring 2023",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Felt alone in the preparation, with very little help from the university.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The host's five-year law degree does not divide courses into bachelor and master level as AU does.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up only went through in early March after a lot of trouble.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university offered no help with housing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was hectic, and the student advises keeping a close eye on deadlines.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Advises against renting through a particular apartment agency.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "The Erasmus+ grant involved a lot of paperwork, and the deadlines for its documents were not clear.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses vary in level, so they count as either bachelor or master subjects in Denmark.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to integrate with the large Spanish and French groups, who kept to themselves.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Masks were required and the last two weeks were taught online because of COVID-19.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -3155,6 +7643,384 @@ const REPORTS = {
     "Autumn 2024",
     "Spring 2025",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The early January start made it hectic to finish the bachelor thesis and leave right after New Year.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Covid rules meant most teaching was online or recorded for the first half of the semester.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little contact between exchange students and local students.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The amount of preparation before departure was at times stressful.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Many of the biology courses that were the reason for choosing the university were cancelled on arrival.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was only confirmed about three weeks before departure, and the rent of 6,500 DKK was high.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Iceland is expensive, even a beer at the cheap student bar.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "You need a car to get anywhere outside Reykjavik.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Icelandic students were only met through a few courses.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many things had to be arranged before departure, which was stressful at times.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Only about ten hours of teaching a week, so most of the work was self-study.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing in Reykjavik is very expensive.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "costly",
+     "text": "Writing applications to many funds took a lot of time.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had almost no contact with local students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Housing was chosen next to the education faculty, which moved to the main campus three weeks before arrival.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "One course was poorly structured and too loosely run.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Warns that Iceland is extremely expensive.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Found Icelanders not very social or open towards other cultures.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "A communication problem between AU and the host university created extra admin work.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "A mix-up with the course sign-up meant changing courses, though this was easy.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Few events mixed international and local students, so exchange students stayed in a bubble.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The nearest good grocery store is more than 2 km from campus.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Getting WiFi to work in the dorm was a hassle.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "A timetable clash on arrival forced a course change, and the course list changes a lot.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The preparation was long and it was unclear for a while whether the exchange place was guaranteed.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The student housing office was unhelpful and did little about months of break-ins in one building.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Starting grant applications late meant only two small grants.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Surprised at how few Icelandic students they met.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The larger, cheaper grocery stores are a long walk from campus.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many different documents had to be submitted, which was confusing.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "One chosen course was cancelled on arrival, but a replacement was easy to find.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The welcome was online because of Covid, so new students could not meet in person.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Leaving right after Christmas and New Year for the early semester start was stressful.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Covid restrictions meant some classes were online at the start.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Was scammed when renting through Facebook and arrived with nowhere to live.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Had to redo almost every course choice on arrival because the course list keeps changing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 12,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many documents and formalities had to be filled in.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 13,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The process was long, with many papers and long waits for answers.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Getting to know local students required more effort than meeting internationals.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "A poorly kept guesthouse room with difficult housemates, and a four-month contract made it impossible to move out.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Almost all teaching was online because of Covid, which was overwhelming.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Making friends with local students was difficult.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Had to spend the first days, over New Year, in Covid quarantine on arrival.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Many classes were online, which made group work less effective.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Finding a home was extremely hard and expensive, and the university's housing information was of little use.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "The cost of living is extremely high.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "An Icelandic ID number is needed before you can register at the university and see your timetable.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -3232,6 +8098,88 @@ const REPORTS = {
    "semesters": [
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information before departure could have arrived sooner.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The college has no law courses, which matters for commercial law students.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Gurgaon is not walkable, so Uber is needed to get anywhere off campus.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Air pollution gets very bad in winter, so an air purifier for the room is advised.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The course list was not updated to match what was actually offered.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance in classes is enforced.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was lower than in Denmark.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses chosen early had to be changed after arrival.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Hostel standards were low and the bed was very bad.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Safety off campus requires care, such as always using registered Uber rides rather than unregistered taxis.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -3401,6 +8349,128 @@ const REPORTS = {
     "Spring 2024",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The preparation phase brought a lot of pressure and anxiety.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Many courses clashed and tutorial sign-up was confusing, leaving few options and not the wanted classes.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was mostly information about the city, with no activities to socialise.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Most Irish students go home at weekends, so integration requires joining clubs.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "The workload was much higher than at AU, with 6 ECTS modules feeling like 10 ECTS and essays bunched in the same week.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to befriend Irish students; most socialised with other internationals.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Timetables and exam dates changed frequently.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was chaotic and the student was confused about what documentation was needed.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Was not told beforehand that the accommodation was with a family.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Did not integrate well and made few friends.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot of practical paperwork to handle, which was unsettling.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Hard to get the needed information because the student went abroad in the 4th rather than the usual 6th semester.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The semester before departure was filled with preparations.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses overlapped in time, which could only be seen once at the host university.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Only integrated with other international students; the college did not help students get to know locals.",
+     "semester": "Spring 2023"
+    }
    ]
   },
   {
@@ -3500,6 +8570,72 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2023",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Accommodation was very difficult to find despite guidance from the university.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was only a welcome speech and no introduction activities.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was only four weeks after the start, and the student did not know a language course could be chosen.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The on-campus residence was very old and had mould problems.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Some students found it very hard to find a place to live.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses the students had been told they could take turned out to be unavailable.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little integration between international and local students apart from group work.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Host information was unclear about when to register for courses and how the university profile worked.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -3593,6 +8729,64 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2024",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Rent was far higher than expected because of Ireland's housing crisis, and the student advised against the Nido housing company.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The application was confusing and needed many emails, as AU mostly sent deadlines and vague instructions.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Student housing cost more than 5,000 DKK a month and the university gave little help beyond a contact.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Each department wanted its own citation style, which was frustrating.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Many deadlines before departure made preparation stressful.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was very hard to find, took a lot of work and luck, and cost more than 5,000 DKK a month.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was easy to meet international students but harder to get to know locals.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -3643,6 +8837,136 @@ const REPORTS = {
     "Spring 2022",
     "Spring 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "minor",
+     "text": "AU and the host university had different views on how credit transfer works.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Choosing and getting courses approved before departure was confusing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "english-test",
+     "severity": "minor",
+     "text": "A TOEFL test was required, adding to a stressful preparation.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa required a visit to the embassy.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "After signing up in January the student had to change courses several times in March.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Student housing was full, so a private apartment had to be found through Facebook.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "costly",
+     "text": "AU Arts converts host credits differently, so the student needed up to eight courses and sixteen exams.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved a lot of stressful paperwork.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "english-test",
+     "severity": "minor",
+     "text": "Language tests were part of a stressful preparation phase.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa required an application and an interview.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "It was hard to find out when courses started and how to access the digital course platforms.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "costly",
+     "text": "AU required more credits than the host advisers thought necessary, forcing a heavy load of courses taken only for credits.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Getting the visa took a lot of work.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Several pre-approved courses were cancelled or rescheduled, so new ones had to be approved by both universities and the schedule was only fixed a week before term.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "safety",
+     "severity": "costly",
+     "text": "Because of the war it was long unclear whether the stay could go ahead, and studying there was tense and stressful.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "English-taught courses meant little contact with local students.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -3681,6 +9005,112 @@ const REPORTS = {
    "semesters": [
     "Spring 2022",
     "Spring 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "The host barely responded during a hectic application, so a week before the semester the student still did not know whether the exchange could start.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "COVID-19 rules closed entry to Israel a month before departure, and there was a long security process.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Repeated IT problems with VPN addresses and course catalogue changes complicated preparation.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "The spring catalogue appeared two weeks before the semester and two relevant seminars were cancelled, leaving only limited master's courses.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "costly",
+     "text": "Ended up with only 20 ECTS and had to earn the remaining 10 ECTS at Aarhus Summer University.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Moved between short-term rentals and hostels before finding a private room via Facebook, as university housing was shared.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "costly",
+     "text": "Tel Aviv was extremely expensive, with prices 1.5-3 times higher than in Denmark.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "costly",
+     "text": "The grant that made the stay possible required six applications of about 50 pages each.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Many courses had only exchange students, so there was little interaction with Israelis.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot to prepare, although the guidelines were clear.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Information about courses could have been given further in advance.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university only helped students staying in its dorms.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Tel Aviv is an extremely expensive city.",
+     "semester": "Spring 2023"
+    }
    ]
   },
   {
@@ -3845,6 +9275,344 @@ const REPORTS = {
     "Autumn 2024",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "The host university and the embassy were slow to answer emails, so preparation dragged on for months.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave no help with housing and the student dorms went to Italian students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Was not told beforehand that only 10 ECTS could be taken outside the home department, so could not take the planned course mix.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Exams were chaotic, with a different format for each teacher, and the student regretted not choosing more oral exams.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Low English levels among Italian students meant information got lost in group work and made locals hard to befriend.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was hard to find and many students were scammed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "costly",
+     "text": "The host semester ended late, so exams overlapped with writing the master's thesis.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were mostly on paper with very short time to answer.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Did not get a buddy and mostly socialised with other exchange students rather than locals.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses and priorities changed on arrival, so courses had to be approved by AU again.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host university gave no housing help beyond recommending housing portals.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "One course had not been updated, so a course had to be changed just before the semester.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Choosing courses was hectic because of the large number of engineering courses to go through.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Course descriptions did not match the courses, which expected prior knowledge not listed as prerequisites.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Got little help from the university with finding housing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Milan is very expensive and university housing places are taken immediately.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Project work is placed in the exam period, so the workload piles up at the end.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus for mechanical engineering is about 30 minutes from the city.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host university gave no help with finding housing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were less interested in getting to know exchange students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation felt overwhelming, with many practical tasks and many emails to both universities.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Got no housing help before arrival and found halls of residence very hard to get into.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "An exam was cut from 3.5 to 2 hours just before it started, covered untaught material and only one student passed; a complaint went unanswered.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Teaching was old-fashioned and focused on memorising proofs, and the workload left no time for anything but studying.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local Italians were reserved and hard to get to know.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Course schedules were unknown at pre-approval time, so many courses had to be pre-approved, which AU disliked.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Registration on arrival involved signing paper forms rather than doing it online.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "University student housing was full.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Frequent public transport strikes are a nuisance if you live far from campus.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 13,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The final acceptance letter came only 1.5 months before departure, delaying the housing search.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "blocked",
+     "text": "Exams were so hard and heavy that taking them all in one session was not feasible, and the student ended up with only 25 ECTS.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Written exams were on paper with no aids except a calculator, and everything had to be memorised.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students in class showed little interest in exchange students.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Rent listings often leave out extra fees for heating, electricity and other utilities.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Information about exams was lacking in some courses.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "All student housing was booked and the university did not help.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Buses and trams are unreliable and the metro closes around midnight.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 15,
+     "stage": "Before",
+     "category": "application",
+     "severity": "costly",
+     "text": "Covid made it uncertain whether the exchange could go ahead, and the student was first placed at a different university.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The university gave no help with housing, so the student moved between two short Airbnb rentals.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were very few introduction activities and almost all were online.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "social",
+     "severity": "costly",
+     "text": "With nearly all teaching online, it was very hard to get to know local or other exchange students.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "A rental booked through a third-party site was cancelled, the student had to pay double rent, and the university did not help.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -4406,6 +10174,864 @@ const REPORTS = {
     "Spring 2025",
     "Autumn 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "It was sometimes unclear what the next step in the preparation was.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Apartments in Rome are extremely hard to find if you wait too long.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Gyms and fitness in Rome were expensive.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The quality of teaching did not match Danish standards.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Italian students did not really interact with the international students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host university gave housing guidance only a few weeks after applications opened, so the student had to act early alone.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses fill up, so it pays to register as soon as possible.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Some Italian students were not very good at speaking English.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing in Rome was hard to find; after a long search a place was only secured in July, and CasaLUISS could not help everyone.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Courses are graded continuously through tests, presentations and assignments, and attendance is formally mandatory.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Changing courses after arrival means updating both the pre-approval and the learning agreement.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Getting around Rome by public transport is challenging, so living near campus matters.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Did not find housing before arriving and spent three weeks in hostels and Airbnbs before finding an apartment.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was little academic introduction; the welcome weeks were mostly social.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Courses were unstructured, with grades split between several group presentations and an exam.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses were easy and the student learned little academically.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local Italian students did not take part in the exchange students' social activities.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was stressful with many tasks: Erasmus paperwork, housing, grants and applications.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course times are scattered with no fixed slots, making it hard to fit all courses into the timetable.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was much lower than in Denmark.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week organised with the Erasmus network had to be paid for.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "LUISS's system of course channels and groups was confusing.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Many grant funds close for applications in mid-March, earlier than expected.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "location",
+     "severity": "costly",
+     "text": "Unreliable buses made the commute to campus take 45-70 minutes.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Finding a room in Rome was extremely hard, with many scams and overpriced offers; university housing was very expensive and often shared rooms.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses were fully booked right after registration opened.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport is very unreliable, so trips around the city take much longer than expected.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Many local students seemed hesitant to speak English, making contact harder.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "An apartment booked through Uniplaces in February was cancelled in May, after most good places were taken.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up has a short window and many courses have caps, so you must register on the first day.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The data science courses, especially machine learning, were quite demanding.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport is not reliable; a bike was the easiest way to get around.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were surprisingly many things to do before departure.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The arrival process was somewhat confusing and getting the needed information took own effort.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Only four courses were available to choose from.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Little information was received before departure.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The orientation was online because of Covid, with no campus tour, so students had to find classrooms themselves.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All courses relied on group projects, sometimes with assigned Italian groups who wanted to meet at weekends.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "University accommodation was expensive and so limited that none of the student's friends got a place.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integrating with Italian students was hard; many live with their parents and are less comfortable in English.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Buses were very unreliable and often did not show up.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 13,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Not all LUISS courses get approved by AU.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Communication of deadlines and assignments was chaotic, with lots of group work, presentations and tests during the semester.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Student housing was so limited that none of the student's peers got a place.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport in Rome is unreliable, so living within walking distance helps.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Getting courses approved was hectic and took a lot of work.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Introduction events were far away and students had to arrange their own transport.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses carry fewer ECTS, so more courses are needed, each with projects, presentations and midterms.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 15,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Preparation was stressful, with little help from the home university and slow replies from the host.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction activities run by the Erasmus organisation lacked information and planning.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Some professors were not proficient enough in English to teach at university level.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Professors often seemed unprepared and syllabi were outdated.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was no integration with local students, partly because the assigned buddy was away for the first six weeks.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 16,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information from the host university was somewhat confusing.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses are allocated on a first-come, first-served basis.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 17,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation took a lot of work while also balancing study and a job at home.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing can be quite challenging, so you need to be quick.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social life faded over time as people grouped by nationality.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 19,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university could not help find accommodation; a private contact was needed.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The Airbnb apartment was expensive.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Lectures were weaker than at AU and many law courses focused on political and philosophical aspects.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is mandatory and grades include presentations and class participation.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 20,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Not all local students are fluent in English, which made socialising and group work harder.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved a lot of documentation.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing near campus is very expensive and hard to find, while cheaper areas are far from campus.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 21,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exam forms and teaching methods vary a lot from course to course.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 22,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The welcome week run by the student association was expensive and poor, likely due to Covid.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 22,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "With many courses needed, timetable clashes were hard to avoid.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 23,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The course catalogue was not published when 30 ECTS had to be planned for the application.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 23,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course descriptions and class times can change after arrival, causing overlaps.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 23,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Introduction events were held far from the centre, causing transport problems, and the paid welcome pack was poor value.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 24,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The course catalogue was published late.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 24,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was generally low.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 24,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students mostly kept to themselves.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 25,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "Preparation was chaotic, with endless tasks and an AU system described as hopeless.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 25,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Pre-approval worked badly: a course chosen at LUISS could be rejected by AU a month later, when it was too late to change.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 25,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course registration was messy, with many last-minute changes.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 25,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport is almost non-existent, so the commute to campus can be long.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 25,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was low compared to AU.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 26,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was only found around 1 September, less than a week before classes began, which was very stressful.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 26,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course quality varied widely between the master's programmes they belong to.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 26,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Ended up spending time mostly with other Danes.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 27,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was found through a rental agent only after a long and difficult search.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 27,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport is poor and cycling is dangerous, so living within walking distance is best.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 28,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Political science courses fill quickly, overlaps are hard to avoid, and fewer courses are offered in spring.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 28,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The level is lower than at AU, but there are many midterms and assignments.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 29,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Course registration happened very late because the university released the courses late.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 29,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot to do before departure.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 30,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "LUISS published information closer to deadlines than students are used to at AU.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 30,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "There is strong competition for housing in Rome.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 30,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Transport in Rome makes it important to live within reasonable distance of campus.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 31,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "LUISS published the course list late, so information on course choice came close to the deadline.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 31,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "There is strong competition for housing in Rome.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 32,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were many documents and application deadlines to keep track of.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 32,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Accommodation in Rome can be difficult to find.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 32,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The academic system was quite different from Denmark and felt overwhelming at first.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 33,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses differed a lot from their descriptions, and the exam form was changed in two courses.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 33,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The attendance policy is strict and classes run from 8 am to 8 pm.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 33,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Public transport is very bad, so the trip to campus can easily take an hour.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 34,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some courses had several exams, which made the exam period pressured.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 34,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The housing-portal discounts offered via LUISS had little worth taking, and late searchers risk living far from campus.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 35,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The number of required documents felt like a lot of work.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 35,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Mandatory attendance, many classes and midterm exams take a lot of time.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 35,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to get close to Italian students, who take their studies very seriously.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 36,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Infrastructure in Rome is poor, so housing should be near transport to campus or within walking distance.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 36,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses have a heavy load of presentations during the semester.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 36,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Local students were friendly but sometimes struggled with English.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -4449,6 +11075,72 @@ const REPORTS = {
    "semesters": [
     "Autumn 2022",
     "Autumn 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Getting the study visa required two separate trips from Aarhus to the embassy in Copenhagen.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Lost one wanted course in the course lottery and had to pick another.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Young Japanese people often struggled with English, so communication relied on translation apps and gestures.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Waiting for the Certificate of Eligibility for the visa can be stressful, so apply early.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Few business courses could be approved since most overlapped with what had already been covered at AU.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Had to take several master's-level economics courses, which were quite challenging.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was highly bureaucratic, with many documents to complete and sign and close attention to deadlines.",
+     "semester": "Autumn 2025 and Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses are lottery courses where a place is not guaranteed.",
+     "semester": "Autumn 2025 and Spring 2026"
+    }
    ]
   },
   {
@@ -4504,6 +11196,32 @@ const REPORTS = {
    "semesters": [
     "Spring 2023",
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Visa information came very late and the Certificate of Eligibility only arrived about two weeks before departure, causing worry and stress.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "No social introduction activities, only one practical information meeting.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hard to get to know local students, who take few English classes and are busy.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -4559,6 +11277,216 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2023",
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Covid restrictions made it unclear whether the visa would be granted, and it arrived late, causing a lot of stress.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Course levels were hard to match because the Japanese year system does not translate easily to ECTS.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was very thin, with almost nothing for students not living in dorms.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave little help with private housing, and the dorms nearest campus went to students with the highest grades.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "costly",
+     "text": "Opening the Japanese bank account needed for the JASSO scholarship took six weeks because of a Danish letter in the student's name.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Grades depend heavily on attendance, and professors may fail students who skip class.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social activities were mostly Japanese language practice, with no information for students outside the dorms.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Getting courses pre-approved was very stressful because the credit systems do not match and advisers gave conflicting answers.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Exchange students got barely any introduction and were largely on their own.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Many courses were in Japanese or full, making it very hard to sign up for enough courses to keep the visa.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Many student activities were held in Japanese, so a non-language student could not take part.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Living in a share house and with few university events, it was hard to socialise with other students.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Physical attendance was required for credits, even though students with a fever were barred from campus.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Found the academic level in social science well below the Danish standard.",
+     "semester": "Autumn and Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university arranged few events for new students; only the dorm gave an introduction.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Spent a lot of time on public transport getting to the university.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Unsure how credits would translate and had to consult several different advisers to get an answer.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Popular courses are allocated by lottery, so students can miss courses they wanted.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses were not very hard, but the combined workload of many courses could be overwhelming.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Rules and deadlines are applied strictly with little flexibility.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Few Japanese students were in the English-taught courses, so contact with locals had to be sought out.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "Keio required time-consuming documents such as a tuberculosis test and many academic records, with many deadlines.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses changed after the lottery, so pre-approval had to be redone.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course selection is a lottery, so extra backup courses are needed.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The dorm check-in window was only two days, more than two weeks before courses started.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Little interaction with local students.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -4634,6 +11562,232 @@ const REPORTS = {
     "Spring 2023",
     "Autumn 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "COVID-19 entry procedures before settling in Japan were sometimes very trying.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The orientation meeting did little to welcome international students.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Very little was done to help international students into campus social life, compared with other universities.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "School life was busier than the student was used to.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was stressful.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "There were few courses in English, and courses in Japanese are not aimed at exchange students and may be too advanced.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were harder to befriend than international students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "Preparation was hectic, with many deadlines and official documents and sometimes little time to prepare them.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses changed during and after the application, despite the pre-approval.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The embassy said the visa would take a week, but it was ready the next day, so the second trip to Copenhagen was unnecessary.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Dorm rooms were not guaranteed and the answer came only in mid March, shortly before arrival.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Dorm check-in was limited to three days, no one at the dorm spoke English, and the introduction week's English level was low.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses run in quarters, so some must be signed up for twice, and each faculty has its own deadlines and process.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level and the English level of the courses were lower than hoped.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Pre-registering courses felt like a waste of time, as availability was only known after arrival.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "There is a hard divide between faculties, and courses from other faculties cannot be added on arrival without early permission.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Housing guidance was mainly in Japanese, and talking with local students was hard without fluent Japanese.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The university is on a mountain, far from the city centre.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "A small shared dorm unit gave few chances to meet new people.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "minor",
+     "text": "Fourth-year Japan Studies students cannot get ECTS for the Japanese language classes.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "It was hard to get information on courses before arrival, which made pre-approval stressful.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Many forms on arrival had to be written in Japanese, which needed the tutor's help.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was difficult to meet local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The window for AU pre-approval did not line up with course registration at Kobe.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course availability changed at the last minute.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The commute to the university can be long.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Few courses were available, and the detailed course descriptions AU requires were hard to obtain.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "The language barrier with local people was very present.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -4693,6 +11847,152 @@ const REPORTS = {
     "Spring 2023",
     "Autumn 2023",
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Applying for grants was the hardest part of preparing and took a long time.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Most master's courses on the website used for pre-approval were not actually offered, so the student had to hunt for other relevant engineering courses.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Dorm arrival was chaotic with complicated paperwork in Japanese, and the introductions mostly repeated documents already sent.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Registration required tracking down professors' email addresses to ask permission and handing in a signed paper list weeks after classes started.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "COVID-19 rules in the dorm banned eating together, visitors and using the common room.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "An hour-long attempt to buy a SIM card in a store failed, while signing up online was easy.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Very few people in Nagoya speak English.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The amount of paperwork on arrival was enormous, though the university helped.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The list of courses was only published at the start of the semester, and sign-up happened during the first month of teaching.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were many practical tasks to handle alone before departure.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The AU adviser knew little about the partner university.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The courses shown before the stay were not the ones available, as the real list was uploaded only a week before the semester.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The semester starts later than in Denmark, which made the waiting period stressful.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "It was hard to find which courses were offered before arrival, and many had changed or were not open to undergraduates.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Many English-taught courses were in the same time slots, and changes were hardly possible once the final choice was made.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Students had to find their own way to the dorms and the exchange office on arrival.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The course load was much higher than at AU, with midterms and exams held alongside classes and no study breaks.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Without Japanese, the language barrier makes it hard to become friends with Japanese students.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -4725,6 +12025,48 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "Leaving the EU required many hours of preparation for visa, finances, insurance, accommodation and pre-approval.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa fee was not fully disclosed at the time of applying.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Course certificates had to be requested from the host in the right format for AU pre-approval.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course registration is not automatic, overlapping courses are not allowed, and backup plans are needed.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Medical documents such as a chest X-ray had to be obtained after arrival, though the buddy group helped.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -4847,6 +12189,104 @@ const REPORTS = {
    "semesters": [
     "Spring 2023",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses were published last minute, making pre-approval before the semester difficult.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "As the only exchange students they were somewhat forgotten in the introduction, and arrival involved many forms and a medical check.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Needed two trips to Copenhagen to apply for and collect the Korean visa.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The Korean language and culture course could not be approved for credit.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up only happened after arrival, at the end of January.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Many places have no English signs, so knowing the Korean alphabet helps.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many documents were needed for the host application and the visa.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "admin",
+     "severity": "costly",
+     "text": "The residence card required depositing about 7 million KRW in a Korean bank account.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Mandatory courses for regular students can make it hard to get into specific classes.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was stressful because many things could only be done at the last minute.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "With 3.75 ECTS courses, a 5-course cap and trimesters, reaching 30 ECTS means staying into the summer trimester.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The school is in Sejong rather than Seoul, a quieter city that is very different.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -5037,6 +12477,272 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2023",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many documents were needed for the Korean government, housing and health insurance.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The visa took far longer than the stated two weeks and the embassy kept the passport meanwhile.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Preferred courses filled within seconds, and the last ones had to be begged from professors during add/drop.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Many introduction events were cancelled or moved online because of COVID-19.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hard to get to know Korean students with all classes online and locals being shy.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The dorm offered only a tiny, fairly expensive shared room, so the student turned it down.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Many business courses run for a full year and are not approved at AU, making it hard to find approvable courses.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Only a single-entry visa was available, which made trips to nearby countries difficult.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Registration is first come, first served, so a fast connection is needed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Advises booking the alien registration card appointment as early as possible.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Got to know few Koreans apart from the assigned buddy.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The acceptance letter came only in late June, leaving little time for flights, housing and visa.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Courses were very hard to get and many exchange students struggled to collect enough credits.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Missing the student ID paperwork at orientation means waiting for the ARC, which can take months.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hard to socialise with grade-focused local students, and nationalities tend to stick together.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Campus dorms are competitive and the good off-campus rooms fill up right after dorm allocation.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was stressful, mainly because of COVID-19 requirements.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "First-come, first-served course selection was stressful and depends on a fast connection.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The ARC is needed to leave the country and takes a long time, so a multiple-entry visa helps for travel.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Exams were not easy and many projects during the semester limited free time.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Missing the dorm registration window can mean paying around 5,000 DKK a month for a nice room.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "It can be hard to secure all required courses, so backups or AU summer school are advised.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "costly",
+     "text": "Preparation was long and hard because of all the grants and funds that had to be applied for.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "As a Biology student only biology-related courses could be chosen.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Registration was in the middle of the night from Denmark, courses filled in minutes and few were in English.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "No exam break and a detail-focused style meant studying steadily all semester.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Harder to befriend locals, as not everyone wants to speak English and groups form early.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The Korean embassy's website was outdated, so the visa document list had to be checked directly.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "Shortly before departure, insurers would not cover COVID-19.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Immigration on arrival took 4-5 hours and staff did not speak English.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Professors may switch a course to Korean if few international students attend.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Registration was extremely competitive, so a plan B was needed.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Professors did not answer emails, so contacting the teaching assistant was necessary.",
+     "semester": "Spring 2021"
+    }
    ]
   },
   {
@@ -5076,6 +12782,104 @@ const REPORTS = {
    "semesters": [
     "Autumn 2022",
     "Autumn 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university made contact late, around May, so the student had to find information independently.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Registration was very competitive with only a few seats per course, and only one course was secured in the first round.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were hardly any introduction activities, and the buddies were slow and not very engaged.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were difficult to approach, partly because many did not speak English well.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was low compared with AU.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some teachers chose online or pre-recorded classes, giving less interaction with classmates.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Nothing happened for a long time after nomination, and then everything came late and fast.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Korean health insurance is mandatory, but the student advises using the Danish one instead to save money.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university offers few campus gatherings compared with Denmark.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Courses labelled bilingual are mostly taught in Korean.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was low, with little to use in further studies at AU.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Dorm roommates are paired by nationality, and master's students may face a large age gap.",
+     "semester": "Autumn 2023"
+    }
    ]
   },
   {
@@ -5144,6 +12948,176 @@ const REPORTS = {
     "Autumn 2023",
     "Spring 2024",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was long and required being well organised.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "University staff spoke surprisingly little English, and few courses were taught in English.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Getting the Foreigner Registration Card took longer than expected.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Students with their own insurance must apply for an exemption from the Korean National Health Insurance.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up is very competitive because Korean students register very quickly.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university offered no help finding private housing, and the Airbnb was relatively expensive.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is far from the popular student areas and needs a bus from the nearest station.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was intense, with a lot to figure out and many deadlines.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Getting a dorm room was complicated and required a chest X-ray.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Teaching and grading were very different from Denmark, which caused worry about failing.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students rarely approach exchange students, so integration with them was limited.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "It was not possible to check the courses before choosing the university.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "The acceptance letter came late, the process was needlessly complicated, and SNU's information was lacking and in poor English.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The visa required travelling to Copenhagen to apply and again to collect the passport.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "First-come-first-served course registration opened at 1 AM Danish time.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The dorm application was very confusing, with the deposit paid through a dubious-looking Korean website only during Korean office hours.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Closed-book exams rewarded memorising rather than understanding.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus lies outside the city, so trips into Seoul take time.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was stressful with a lot of paperwork, made harder by COVID-19.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "A planned course was cancelled and another was no longer taught in English.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All classes were online for the whole semester because of COVID-19.",
+     "semester": "Autumn 2020"
+    }
    ]
   },
   {
@@ -5240,6 +13214,48 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The documentation process before departure was tough.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "A grant from IDA had been awarded but not yet paid out at the time of the report.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses can be cancelled if too few students sign up, and the student's courses overlapped at first.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some teachers preferred conservative, old-fashioned teaching that did not always work well.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to integrate with Latvian students, many of whom are not comfortable speaking English.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -5270,6 +13286,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Preparation took extra time because the university did not yet have an agreement with AU; this was later fixed.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "One course was cancelled over the summer for lack of applicants, though it was easy to switch.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses come from four different programmes, so two courses can be scheduled at the same time.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Interaction with local students was limited because they studied in Lithuanian.",
+     "semester": "Autumn 2023"
+    }
    ]
   },
   {
@@ -5381,6 +13431,136 @@ const REPORTS = {
     "Spring 2023",
     "Autumn 2024",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was a bit stressful because of the many documents and practical things to arrange.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university dormitories were old and moldy.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Getting the international and Lithuanian student cards was a long process.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Contact with locals was limited and they could seem reserved.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social life was somewhat hard at first, though all exchange students were in the same situation.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The amount of information and browsing the many universities in MoveOn felt overwhelming at first.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Regretted relying only on the Erasmus grant and not applying for more scholarships.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "University dorms only offered shared rooms, so the student chose a pricier co-living and needed a deposit and basic appliances.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Being the only Dane meant having to push to make friends, and few local friendships formed.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "There were more lectures requiring physical attendance than at AU.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The courses were not academically challenging.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Dorms mean sharing with 2 to 3 people and poor kitchens, and the chosen private housing was not the best fit.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses were a fair bit easier than at AU's BSS departments.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The university is split between the old town, Saulėtekis about 7 km away and Kaunas about an hour away.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is 20 to 30 minutes by bus from the city centre.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was lower than at AU, leaving more free time than expected.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -5410,6 +13590,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Immigration rules meant the student could not travel after the semester and had to fly home.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was little arrival programme or introduction.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is in the middle of nowhere, about 2 hours from central Kuala Lumpur.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All exams are handwritten and closed book.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -5459,6 +13673,112 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved a lot of paperwork and waiting.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Advises choosing courses likely to be approved by BSS to avoid having to change them.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "There were no master's courses available to select that semester.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave little help with housing and the recommended residence was fairly expensive.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Everything takes time, and things often get done only by showing up in person.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was easy and classes felt like Danish upper secondary school.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Getting courses approved as a master's student was quite difficult.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Classes fill quickly, so sign-up must happen as soon as the portal opens.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing was tricky because many landlords did not reply.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Academically the university was far behind AU and little was learned.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was no introduction from the host university because of Covid.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Online classes made it hard to get to know fellow students.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Courses rely heavily on group work and a lot of homework during the semester.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -5559,6 +13879,152 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2024",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The application phase took a lot of work.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university offered no help finding housing.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "costly",
+     "text": "Acceptance took a long time and required many forms, a doctor's statement and many emails between AU and the host.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "The late acceptance made it harder to apply for scholarships that ask for proof of admission.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Found the academic level very low and not suited to advancing one's studies.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Group work is judged collectively, so the whole group is punished if one member makes an error or plagiarises.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Few in-person classes are taught in English, and many local students were too shy to speak English.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "With mostly online classes and few exchange students in the in-person ones, there was little contact with other international students.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Living in the centre meant an hour's trip to the university.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses chosen two months ahead had to be changed several times.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Because of COVID-19, classes were online and the campus was visited only once.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "After nomination, the student waited a long time for the host to explain its application, and acceptance came only in late November for a January start.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Pre-approval was hard to plan because the actual timetable is only built on arrival, depending on availability.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "The university made its partner insurance mandatory, so the student cancelled travel insurance already paid for.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Most chosen courses were not granted, and building a non-overlapping timetable with enough ECTS through the coordinator was chaotic and time-consuming during classes.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "The recommended semester bus pass (about 1,800 DKK) was poor value, with over 100 tickets left unused, and the bus does not run for evening classes.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Few courses are in English and the English ones are not always taught fully in English.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It is easy to end up in an international bubble because many Mexican students speak little English.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -5769,6 +14235,392 @@ const REPORTS = {
     "Spring 2024",
     "Autumn 2024",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Finding an apartment was very hard, took a lot of time and ended up costing about 10,000 DKK a month, with almost no help from the university.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The course list was not updated and the course overview came late, which made preparation stressful.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Missing Eurekaweek made it hard to meet people, as groups had already formed by the faculty introduction day.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The workload is fine at 20 ECTS but becomes challenging if you take more.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Campus housing places are very limited, and friends without one had to move from hotel to hotel.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was almost impossible to find, so the student lived temporarily in an Airbnb outside Rotterdam.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The agreement was with the Erasmus School of Economics, so no business courses were available and most were not relevant to the student's field.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The application dragged on because of gathering documents and waiting for answers from both universities.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "blocked",
+     "text": "The courses chosen abroad did not meet the entry requirements of the planned master's, which the student now cannot take.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was only found very late in August, as university places filled fast.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses overlapped, so they could not both be taken.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "After 3 months of searching, housing was found only 20 days before arrival and was overpriced, with no real help from the university.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course information was from previous years and some course structures had changed.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The first two months were somewhat lonely.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing for two was very hard to find and the city centre apartment was expensive.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "The preparation process was long and exhausting.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses are allocated from a priority list, and the student only got the second choice elective.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Rejected for student housing, the student found an expensive private flat, and a friend lived in hostels for half the stay.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "One course was not approved by AU, so courses had to be changed during the semester.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integration was much better with other exchange students than with local students.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week was mainly for first year students, so exchange students were grouped with much younger people.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Accommodation is hard to find and the university sent its housing guide quite late.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up happened quite late.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Dutch people are friendly but hard to integrate with.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing was stressful, as the university can house only about a quarter of incoming students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "No Information Studies courses were offered to exchange students, only media studies courses unrelated to the field.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local Dutch students rarely mixed with internationals.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 12,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was very long, with what felt like endless deadlines.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "The student did not get the courses applied for and had to apply again, ending up with courses not of their choosing.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The university housing application was declined, so an expensive private room was found on Facebook.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Finding housing was stressful because of the housing crisis, though the student got a student room.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was only two short days, which made it harder to meet people.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses designed for exchange students tended to have a lower academic level.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Grading criteria were confusing and creative thinking was less encouraged than at AU.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "The area south of the bridge felt uncomfortable to walk in at night as a woman.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses, especially cinema subjects, fill quickly, and second-term courses must be applied for while abroad.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "One or two courses felt understimulating.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Many exams are closed-book multiple choice in an exam centre, and class culture was noisier than in Denmark.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The campus room was expensive, had no pans or oven, and the university gave no housing guidance.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 15,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host was not as prompt as AU students were asked to be, and introduction information arrived late.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The workload and study methods demand real effort.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Little on-campus teaching meant weak integration with local students.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 16,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation was somewhat chaotic with many things to get in order.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 16,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Second-block courses were not visible at the start of the semester, which caused confusion until both universities sorted it out.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "No student housing spot was available, so the student paid about 1,000 EUR a month for a studio.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Exchange students mostly kept to themselves rather than mixing with regular students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "health",
+     "severity": "blocked",
+     "text": "Because of the pandemic the student never travelled and took the whole exchange online from Aarhus.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 18,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social contact was difficult when studying online from another country.",
+     "semester": "Autumn 2020"
+    }
    ]
   },
   {
@@ -5801,6 +14653,64 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Preparation was very stressful because communication between the host, AU and contact persons was poor and documents had to be chased repeatedly.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Some courses may not be approved, so extra courses should be found in advance.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university's student accommodation was too expensive for what it offered.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction day taught little and did nothing for the social side.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little socialising unless students created it themselves.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The courses were not academically challenging.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Buses between campus and the city were frequent but inconsistent.",
+     "semester": "Autumn 2023"
+    }
    ]
   },
   {
@@ -5886,6 +14796,64 @@ const REPORTS = {
     "Autumn 2023",
     "Spring 2024",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Flats are very old and living standards in North Dunedin are below Aarhus, with a heavy party culture and litter.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The airport is far from the city, and a car is very useful for travelling around.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The MANT252 course was quite extensive.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation became stressful and hectic towards the end, with deadlines to keep track of.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social life and integration were only okay, not great.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Applying for grants and scholarships was the most time-consuming part of a long preparation phase.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Had to adjust to internal assessment and assignments throughout the semester instead of only a final exam.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -5942,6 +14910,88 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2023",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was easier to get to know exchange students than locals, who already knew each other.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Covid forced the student to go home a week earlier than planned.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "AU had problems with most chosen courses, and some were still turned down after the fifth pre-approval application.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "The Erasmus grant for Norway did not even cover the student accommodation.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Preparation was long and frustrating because approvals did not come in time.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses are shorter and therefore more intense than at AU.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Did not get some chosen courses and had to apply again during the intro days.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It can be hard to make local friends as an exchange student.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "BI publishes its class schedule just before sign-up, long after AU pre-approval has opened, making pre-approval a struggle.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week was shortened because of Covid and most information was given online.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -6040,6 +15090,96 @@ const REPORTS = {
     "Spring 2021",
     "Spring 2022",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation involved many tasks and it was often unclear what needed doing.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Without a car it was hard to get around, and the good ski centre was 1.5 hours away.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week was held online while students were in COVID quarantine.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Many social activities did not happen because of COVID gathering limits.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Alcohol is expensive and grocery shops close on Sundays.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot of paperwork, all the student's own responsibility.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "costly",
+     "text": "Had to spend 10 days in hotel quarantine in Bergen on arrival, with only online introductions.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Many planned social events were cancelled due to COVID, so meeting people took more effort.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Much of the practical information from the host arrived only in the last months before departure.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Spent a lot of effort applying for scholarships and got only Nordplus and one other.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level was lower than at AU, which felt a bit demotivating.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -6096,6 +15236,80 @@ const REPORTS = {
    "semesters": [
     "Autumn 2022",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "It was unclear that housing had to be found via Saman, and the university gave little help.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The international class had no relations to other classes, and contact with locals had to be sought out.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "Bought new outdoor equipment at home that could have been obtained in Norway.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Hard to navigate the websites and Erasmus documents, and some information was missed.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Getting housing through Saman was a bit problematic at first.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Norwegian students were difficult to get in contact with.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot of paperwork before departure.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was short and could have been more social.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Getting to know locals was harder than meeting international students.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -6126,6 +15340,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Communication from the host sometimes came later than expected, though answers to questions were quick.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Confirmation from the host came late, when plane tickets had become much more expensive.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Choosing courses was so problematic that it took 2 to 3 hours a day at the international office for a week.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus area is not very interesting, and the recommended district is 40 to 50 minutes away by bus.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -6151,7 +15399,8 @@ const REPORTS = {
      "tip": "Arranged with help from the host university."
     }
    ],
-   "semesters": []
+   "semesters": [],
+   "problems": []
   },
   {
    "name": "Universidade Católica Portuguesa",
@@ -6202,6 +15451,96 @@ const REPORTS = {
     "Autumn 2022",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information from the university seemed scarce because things are planned close to the start of the semester.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Wished housing planning had started earlier.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Had to organise accommodation alone and recommends starting as early as possible.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is outside the city centre, so the metro or bus is needed for venues and activities.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "Getting a NIF, needed for free public transport for those 23 or under, involves a long wait for an appointment.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Buses are unreliable, so living near the metro and inside Lisbon rather than near campus is advised.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses are first come, first served, and it is hard to change once full; overlaps must be avoided since attendance is mandatory.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Lisbon is popular with students, so good housing is booked very quickly.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is about 45 minutes from the city centre in an area with little to do.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Covid meant half the teaching was online at first, making it hard to get to know classmates and professors.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Made no Portuguese friends, as locals already had their own groups.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -6285,6 +15624,104 @@ const REPORTS = {
     "Autumn 2023",
     "Spring 2025",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "There was no direct help to find housing and accommodation was very limited.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction day lasted only an hour.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The faculty's student association held very few social events, making it hard to get to know people.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Two courses from the learning agreement were changed during the stay after the student disliked them.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Choosing the university and courses and uploading documents felt slow and difficult.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Acceptance came late, so housing had to be found before knowing for sure the stay would happen.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host had almost no rooms available and told students to find housing themselves.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was busy, combining grant applications, house hunting, finishing the semester and planning overland travel.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integration between international and local students was poor.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Interacted little with local students, who already had their own social groups.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The transport card officially requires a hard-to-get NIF number, which can be avoided by ordering it at a metro ticket office.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university had very few dorm rooms, so housing was found through a recommended private company.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -6436,6 +15873,152 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Exams were much harder than the classes, and around a quarter of Erasmus students failed Economic Growth and Financial Markets; the student nearly failed both.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Erasmus students mostly kept to themselves rather than mixing with locals.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave no help with housing, and renting an apartment may require a NIF.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Several courses ran at the same time, so the schedule had to be adjusted.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Most houses lack central heating, so homes are cold and humid in winter.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is mostly mandatory and all exams are closed-book, unlike in Denmark.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Many sports and student activities were cancelled or moved online because of Covid-19.",
+     "semester": "Autumn 2020"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Responses from the host university took a long time, so extra time is needed.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Would have liked to know earlier how to correctly register the move abroad in the Danish CPR system.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Courses assumed prior knowledge that the student had to teach themselves after arriving.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university gave limited housing help and most rental websites were not transparent.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Contact with local students is limited unless you join the buddy programme.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is far from the city centre, though well served by metro and bus.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Getting enrolled in courses took a lot of emails back and forth with the host.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All exams were on paper and attendance was mandatory, which the student wished they had known.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had no interaction with local students because all classes were only for Erasmus students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "AU took a very long time to decide on course approvals and judged courses mainly on listed literature, not other teaching methods.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Course descriptions were published rather late.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -6485,6 +16068,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Applying to the host university was long and confusing, and its final answer came late.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The housing answer came only in mid-December, shortly before most students fly out in early January.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is about 1.5 hours from the city centre by public transport.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is taken in every class and grades depend on midterms, participation and group projects, unlike in Denmark.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -6681,6 +16298,216 @@ const REPORTS = {
     "Autumn 2024",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was stressful, with many deadlines that start early.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Most classes are mandatory, with about 25 hours a week of physical attendance.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Application information was chaotic and not accurate enough about the steps and the school's systems.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Little was organised for arrival, and introduction activities came before most students had arrived.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Lots of administration for courses, visa and housing, with worry about missing a deadline.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "On-campus housing is only a 50/50 chance, and living off campus costs about four times as much.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The university organised little beyond a couple of campus tours and one party.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot of paperwork for the university and grant applications.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Finding courses, getting them approved and waiting for both NUS and AU was a lot of stressful work.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Housing was not guaranteed and the place was confirmed less than a month before the semester.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course difficulty depended on the professor, and one course was extremely hard.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Missed several grant deadlines by starting the search too late.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Preparation had many tedious steps that competed with assignments and work.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Requests to change, add or drop courses are not always approved without a good reason.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was much easier to befriend international students than locals.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "costly",
+     "text": "After acceptance there were many forms and deadlines to track, with nobody from the faculty to ask.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "The agreement requires five courses, about 50 hours a week, with bell-curve grading against other students.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Did not get all courses in the first round, so new courses had to be pre-approved at AU and applied for again.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Missed the first seven-day housing window and only got campus housing close to departure.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is some way from the main districts of the city.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Expected to choose a dorm but was offered only one option in the portal.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Without detailed descriptions of prerequisite courses, students may not get all five courses in the first round.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Did not secure the three courses needed for a place in the first round, which caused anxiety.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The semester starts much earlier than in Denmark and may overlap with the winter exams.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "As a graduate student, was left out of some exchange activities until writing to the administration.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Got only one of ten requested courses in the first round, which delayed both course registration and housing.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -6723,6 +16550,64 @@ const REPORTS = {
    "semesters": [
     "Autumn 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "Finding housing was stressful and expensive, and SMU offered no campus housing or help.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course bidding system is easy to underestimate.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The bidding system with virtual dollars was confusing, and courses were only settled 2-3 weeks into the semester.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "money",
+     "severity": "costly",
+     "text": "Singapore is very expensive, with rent of nearly 30,000 DKK a month for a small flat shared by five.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "After a brief introduction, students were largely left to manage on their own.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "SMU has no student housing and gives no help beyond suggestions.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Bidding for courses with virtual dollars was stressful the first time.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -6891,6 +16776,304 @@ const REPORTS = {
     "Autumn 2024",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "AU's information about exchange and the course selection procedure could have been clearer.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up opens on one specific day and is first come, first served.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were very different from Danish ones: usually 45 minutes, closed-book and handwritten.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Level and workload varied greatly between courses, from weekly multi-hour assignments to almost nothing, with little reading.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Booking housing alone online meant paying more than many other students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a lot of paperwork back and forth between the host and home university.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "It was somewhat difficult to find a place to stay, and the host gave very little guidance.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Some courses applied for no longer existed, so new ones had to be chosen after arrival.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host university offered little help with housing.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Lectures were mandatory.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "application",
+     "severity": "costly",
+     "text": "The AU coordinator was on sick leave with no replacement, so the paperwork was delayed from March to the end of June.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Confirmation from the host only arrived at the end of November, two and a half months before arrival.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "A changed schedule meant the extra clinical practice needed for enough ECTS required staying until mid July, with six weeks without courses during the semester.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing is in high demand with scams around, and the university dorms are too few to rely on even when applying early.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Clinical practice was much less hands-on than at home, especially on the gynaecology and obstetrics wards.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exam dates in the schedule were not always accurate and could extend beyond the stated weeks.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The administration was somewhat chaotic and required patience.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local and international students in the courses stayed somewhat divided.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The organisation was somewhat chaotic, so it helped to keep your own overview.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There were few social activities with local students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Information arrived very late, which made some things confusing at first.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The student felt they would have learned more academically by staying at home.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had little contact with local students.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Applying for grants took longer than expected.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Communication from the university to Erasmus students was lacking, so a lot spread by word of mouth.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Was given a shared student room and moved to a private room within three weeks.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integration with locals was harder than with Erasmus students.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course places are first come, first served, although this is not stated.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Information was sometimes lacking, so students had to email the course secretary or international office.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Because of COVID-19 the introduction week was almost non-existent, which made the start at university hard.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university did not help with housing.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses carried different ECTS but seemed to require the same amount of work.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hardly interacted with Slovenians apart from a few classmates.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Teacher quality and course demands varied a lot and ECTS made little sense, for example a 4 ECTS course needed a 15-page paper, a presentation, a defence and an exam.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had little contact with local students, and being far from home could feel lonely.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Listed ECTS had no link to workload, and professors often did not know how many ECTS their course was worth.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Did not become close with Slovenian classmates.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -6924,6 +17107,48 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Communication between AU and the host university was poor and the process hard to figure out, making preparation stressful.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Had to stay in an Airbnb for two weeks before the residence flat was available, and the residence was expensive.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses from later years were clearly harder to pass.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The university is old-fashioned, with pen-and-paper exams and limited use of technology.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were not very open in class, so contact had to be initiated by the student.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -7116,6 +17341,480 @@ const REPORTS = {
     "Autumn 2023",
     "Autumn 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was the day before departure, leaving doubt about getting the pre-approved courses.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing was expensive and the university gave no guidance beyond a web page.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information from the host university was sparse until late in the process.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "As a master student placed in undergraduate courses, the academic level felt very low.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance was mandatory.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The welcome event gave no useful new information.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The public transport card takes time to get and should be arranged before arrival.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university gave little information and little help with housing before departure.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrival was poorly organised, held at another campus with little guidance on choosing courses.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "costly",
+     "text": "Courses had few spots that were not announced, so the student was stuck with unwanted courses for a month.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were not very welcoming and it was hard to integrate.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "As a master student limited to fourth-year bachelor courses, working out which courses were allowed and getting them pre-approved was very stressful.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The registration site crashed and was very slow, and courses are first come first served.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing was found only shortly before arrival, scams are common and some agencies charge a month's rent as a fee.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Living in central Madrid meant a 50 to 60 minute commute each way to the Getafe campus.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Continuous assessment meant many hand-ins, and how grades were calculated differed by course and was unclear.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "It was hard to integrate with local students.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was very close to the start of classes and courses could fill up.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university sent no information until the end of May, long after the AU placement.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The orientation day was held at another campus, poorly planned and full of useless information.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Registration three days before the semester in an old system gave only 3 of 5 courses, so new ones had to be pre-approved.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Economics courses used harder maths than a business administration student had the background for.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance was compulsory and checked, and speaking in class was graded.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The Getafe campus is outside Madrid and the trip there is a pain.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Master students can only take fourth-year bachelor courses, and there is more work during the semester than at AU.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Not knowing Spanish was sometimes a challenge in daily life.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Stories of housing scams meant a lot of checking with the landlord before signing.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Mandatory attendance, ongoing assessments and required presentations in every course.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Local students were less eager to meet new people than the internationals.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information about the stay arrived late, which caused stress.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is far from the city centre, so expect daily travel time.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "The preparation phase was difficult and confusing.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses were more time-consuming than expected despite a lower academic level.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "It can be hard to get a spot on the courses you want.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "There are no night buses or trains to Getafe, making it hard to get home after going out.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host university was slow and its processes were hard to understand.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The welcome day was held at a different campus and gave little of use.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Advises arguing well for courses in case AU rejects them the first time.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 11,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Little contact with local students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Some students were scammed, and booking required a deposit plus a service fee of a full month's rent.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Sign-up was about a week before classes and English-taught courses filled very quickly.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 12,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Almost no contact with local students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 13,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Courses pre-approved in summer had to be re-approved twice when schedules came out and classes filled, with only a week to do it.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Many classes were already full by registration in early September.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 13,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Arrival was handled entirely alone and the introduction was very limited.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 14,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Getting courses approved by AU as a master student was a nightmare, with many rejections pushing registration to the deadline.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Popular courses are first come first served and fill the minute registration opens.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Agencies often charge a month's rent as a fee, and fraud and windowless rooms are common.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 14,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The academic level and organisation were very low compared to AU.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 15,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "It was hard to reach the host university, which delayed course sign-up until days before leaving.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was no introduction at the faculty.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university's housing help was too little and came too late.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 15,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There were no other Erasmus students in class, so friends came from ESN and the flat.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 16,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information came late (end of August), master students heard later than bachelor students, and online information was dated.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were almost no introduction activities for the master programme.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The Master in Social Sciences offered only a handful of courses to choose from.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "The master courses were very demanding and the workload left less time to enjoy the stay, so 20 ECTS is advised instead of 30.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Being the only exchange student in the class was disappointing.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 17,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Testing positive for COVID-19 at Christmas prevented a planned return to Madrid for New Year, and masks were required in class.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -7155,6 +17854,96 @@ const REPORTS = {
    "semesters": [
     "Autumn 2023",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Acceptance, practical information and the application process all came very late.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were almost no introduction activities, just two short meetings.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Courses were signed up for in the first week, so classes started before AU had pre-approved them.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Electives carry few credits, so many courses and exams run at once, ending with six exams in three weeks.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "IBEI only sent a list of housing websites and did not help directly.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Did not get to know any local students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "The course structure across four master's programmes and the credit size of courses were not clear in advance.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Courses are small in credits, so seven or eight courses are needed to reach 30 ECTS.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction was 20 minutes on the first day of classes, with little useful information for the seven exchange students.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Could not change a course a week into the semester unless AU confirmed the change was needed for credit transfer.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little contact with local students, as most students at IBEI are international.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -7208,6 +17997,56 @@ const REPORTS = {
    "semesters": [
     "Spring 2022",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There were many documents and approvals to handle before departure.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The first month of teaching was online because of COVID-19.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The housing could have been better, and students may have to buy their own bedding.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The student felt they did not really learn anything academically.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The city was a 20-minute bus ride from campus, so students rarely went there.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was little integration with local students.",
+     "semester": "Spring 2025"
+    }
    ]
   },
   {
@@ -7356,6 +18195,256 @@ const REPORTS = {
     "Spring 2025",
     "Autumn 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Full attendance is required in all teaching.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "High academic level; studies took more time than in Aarhus.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Everything in the courses is mandatory, including placements and seminars, unlike at AU.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Exchange students could not choose their elective course themselves.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Shared kitchens in the residence were not always hygienic.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Swedish turned out to be quite different from Danish.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "No place on the chosen elective, so a similar course with another semester's students was offered instead.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course sign-up was pushed to November because approval of the stay was delayed.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Was not prepared for all teaching being mandatory.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The workload was surprisingly heavy at the start.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The intro day was practical rather than social and felt unnecessary for a Scandinavian student.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The study environment felt closed, with little social life or class community at KI.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Warns about the early deadlines for a spring semester abroad.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "KI Housing is not on the metro, so a bike is needed and the bus is slow.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Full attendance in rotations and seminars makes it hard to do anything else, even to be ill.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 6,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Preparation felt stressful and hectic; advises applying for funding well ahead.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Swedes do not understand Danish.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Few introduction activities for a student not on the international semester.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hard to build close relationships with local students.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 6,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "High academic level with a lot of mandatory teaching.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "All teaching and contact with patients and staff is in Swedish.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Nearly everything is mandatory, like a full-time job, and an OSCE exam was added on top of the written exam.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 7,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Had little contact with local classmates and mostly spent time with other exchange students.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 8,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Was not told beforehand that the research project period could be shorter or longer than the semester.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 8,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The course is intensive and needs a lot of independent work.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 9,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Little information was given beforehand about the course and what was expected.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "No in-person introduction because of Covid-19, and no activities planned for the few exchange students.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Hard to socialise with local students and no fellow course mates, partly due to Covid-19.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 9,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The course required a lot of independent work.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 10,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Working out which courses could be taken and getting them pre-approved was the main source of stress.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 10,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The courses demand a lot of work, so it is not a relaxed semester.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -7446,6 +18535,168 @@ const REPORTS = {
     "Autumn 2023",
     "Spring 2024",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The study material was tough and needed a month of exam preparation.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Meeting people was hard at the beginning.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Entering Switzerland required quite a lot of paperwork, though ETH's guides helped.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "One chosen course was cancelled and another was too difficult, so both had to be replaced after arrival.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Integrating with local students was difficult because of sharing few classes with anyone.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "Session exams are in August, so many exchange students move them earlier or take them as distance exams.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "Preparation was stressful because it overlapped with the exam period.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There were no physics-specific introduction events.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "The dorm had one kitchen for 160 people and was in an unsafe area where residents had run-ins with a street gang, leading to security guards.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Classes left little time for interaction, making it hard to connect with fellow students.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Master courses presumed advanced maths that AU students have not necessarily met.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The whole semester was taught online during the Covid lockdown, with no social arrangements on arrival.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Courses were very hard because ETH students have stronger maths, and five courses gave the biggest workload the student had ever had.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 4,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "Spring exams take place in August/early September, cutting into the summer and possibly overlapping with the next AU semester.",
+     "semester": "Spring 2021"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "deadlines",
+     "severity": "minor",
+     "text": "The application process was long, with confirmation from ETH arriving months after AU's nomination.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Course requirements in the catalogue were not always accurate, and re-taking a failed exam is unlikely to be possible.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Found the lecturers not very good compared with Aarhus.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "Caught Covid and could not go to campus for more than a week.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Socialised almost only within the dorm and got to know very few fellow students.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 5,
+     "stage": "After",
+     "category": "exam-timing",
+     "severity": "minor",
+     "text": "Exams overlapping with the next Aarhus semester had to be moved earlier or taken as distance exams, which must be arranged early.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -7476,6 +18727,32 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2022"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Preparation was a bit stressful because the host university's systems were hard to navigate.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was some introduction, but not much.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The host university offered housing guidance, but it was not very helpful.",
+     "semester": "Autumn 2022"
+    }
    ]
   },
   {
@@ -7507,6 +18784,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2022"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course registration did not open until around 20 January, which was quite late.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introduction week was limited, partly online, and the assigned buddy was not active.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Had some problems with the management of the student residence.",
+     "semester": "Spring 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Getting to know Swiss students was harder than meeting other internationals.",
+     "semester": "Spring 2022"
+    }
    ]
   },
   {
@@ -7578,6 +18889,40 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2023"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Preparation was chaotic because the host does things differently and the time difference made correspondence hard.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "AU's pre-approval did not make clear which course levels and subjects the student was allowed to take.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing guidance came very close to the semester start, causing uncertainty before travelling.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is outside downtown Taipei, so the metro is needed to get into town.",
+     "semester": "Spring 2023"
+    }
    ]
   },
   {
@@ -7647,6 +18992,96 @@ const REPORTS = {
     "Autumn 2023",
     "Spring 2024",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Some courses are very hard and take a lot of reading and homework.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "There is a good chance of not getting courses, so many must be listed in the first round.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Preparation was very stressful because the host's system differs from AU's and some information was confusing.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Nobody explained that you must show up at the first class and ask the professor to get into a course.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The introductory campus tour was not very good.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "choosing",
+     "severity": "minor",
+     "text": "All research on universities, courses and grants had to be done by the student, which was a lot of work.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "The engineering faculty introduction was entirely in Chinese, even the part meant for exchange students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses are allocated in a lottery-like system over several rounds, very different from AU.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were handwritten and closed book, testing memory rather than understanding.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Graded homework for every class took so much time that there was little free time.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "The university did nothing to help students socialise, and the student was the only exchange student in class with locals reluctant to speak English.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -7716,6 +19151,96 @@ const REPORTS = {
    "semesters": [
     "Autumn 2023",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "Pre-approval took a very long time, needed detailed course information that was hard to find and lecturers' signatures, and a rejection took three months.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "After",
+     "category": "recognition",
+     "severity": "blocked",
+     "text": "Many courses, including one already taken, were not approved, so the student could not reach 20 ECTS within their own faculty.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "costly",
+     "text": "Received no information before departure and was not invited to the introduction meeting, unlike other exchange students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "costly",
+     "text": "Missing the introduction activities left the student behind on course information and making friends.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "The course system was very complex, and access to other faculties' courses differed between AU students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Social life was hard after missing the introduction, and there were few European students in classes.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "application",
+     "severity": "costly",
+     "text": "Confirmation of acceptance arrived only a month before the semester started.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "The late acceptance meant the student visa also came late.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "On-campus accommodation never replied, so a hotel had to be arranged days before arrival, and the university gave no help.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Apart from one introduction day there were barely any events for international students.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Buses are unreliable and the heat makes walking more than 15 minutes hard.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -7828,6 +19353,80 @@ const REPORTS = {
    "semesters": [
     "Autumn 2023",
     "Autumn 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Many documents had to be handed in, so email had to be checked often.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course deadlines are strict with no flexibility, and courses could not be changed on arrival.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Intermediate Accounting was very difficult and took far more time than the other, easy courses.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Weekly group assignments in one course made travelling difficult.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "A very different way of working in Thailand caused some problems with choosing courses.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "Information was not centralised, so both the AU and the private email had to be checked.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Many courses were first-year courses and academically too easy.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Attendance is mandatory in business courses, with only four absences allowed per course.",
+     "semester": "Autumn 2024"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "There was limited contact with local students.",
+     "semester": "Autumn 2024"
+    }
    ]
   },
   {
@@ -7955,6 +19554,64 @@ const REPORTS = {
    "semesters": [
     "Spring 2025",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The university had few student residence places after earlier earthquakes, so housing had to be found privately.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Students had to send each professor a short motivation request to be allowed into a course.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "admin",
+     "severity": "costly",
+     "text": "The residence permit was a long process needing health insurance, an address document, a fee paid in person and an online form that often failed.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "blocked",
+     "text": "Had to request access from every professor, and the wanted master's research courses were not available.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "The workload was big, so courses need to be chosen carefully.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Exams were handwritten in class in an old-fashioned style.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Commuting from popular areas to campus took one to one and a half hours.",
+     "semester": "Autumn 2025"
+    }
    ]
   },
   {
@@ -8049,6 +19706,120 @@ const REPORTS = {
     "Autumn 2021",
     "Autumn 2022",
     "Autumn 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "AU rejected many of the chosen courses and had no list of accepted courses, causing a lot of stress during the stay.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "Participation grades, midterms, finals and projects were a big change from Denmark and made the semester much harder.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Professors were strict about enrolment, and some would not let students withdraw from a course.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The campus dorms only accepted COVID-vaccinated students, so other housing had to be found.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The university is far from the city, so travel there takes time.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "The host course list came out too late for courses to be pre-approved before the add-drop period ended.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "minor",
+     "text": "Warns that visa requirements can cause issues, especially for non-Danish citizens living in Denmark.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Many economics courses require prerequisites, so students must write to professors before enrolment.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The university was slow to process things and the residence permit was complicated and needed an early start.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "language",
+     "severity": "minor",
+     "text": "Most local people and many Turkish students speak little English.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "The campus is on a hill far from the centre, and friends living in Taksim commuted about an hour each way.",
+     "semester": "Autumn 2025"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "admin",
+     "severity": "minor",
+     "text": "The visa process after arrival was a big mess.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "The Turkish education system is very different from the Danish one.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Course places were limited, so students had to be quick to get the courses they wanted.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -8085,6 +19856,48 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2022"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "Few courses were on AU's pre-approved list and it was confusing which courses would give credit.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "Most local students did not mix with exchange students and there was little social life on the strict campus.",
+     "semester": "Autumn 2022"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "The on-campus housing offered by the university was not worth taking.",
+     "semester": null
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "There is no city life around the campus.",
+     "semester": null
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "costly",
+     "text": "Academically it was the hardest semester the student had ever had.",
+     "semester": null
+    }
    ]
   },
   {
@@ -8189,6 +20002,160 @@ const REPORTS = {
     "Spring 2023",
     "Spring 2025",
     "Spring 2026"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Started grant applications late and was unsure whether the Erasmus grant applied to Wales.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There was only one introduction day, with less introduction to the university and courses than expected.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "costly",
+     "text": "All lectures were pre-recorded with very few in-person classes, which strongly affected the exchange experience.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Teaching strikes in the UK affected the semester.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "After a long wait came two months of intense preparation with little guidance, as AU did not know the process well.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "health",
+     "severity": "minor",
+     "text": "Caught a bad flu on arrival and missed most introduction activities, though staff helped register with a GP.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host may not send news until October, and students do not know where they will live until January.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "application",
+     "severity": "costly",
+     "text": "Did not know whether they were accepted until one month before departure, which was very stressful.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Courses had changed, so registration had to be redone manually on arrival in a slow session in a computer room.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Only two introduction events were held, and the university made no effort to connect the exchange students.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Housing was allocated first come, first served, which the students had not been told.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Few scholarships are open to arts students, and only one small grant was received.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "Some classes were online, which was unfortunate.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Was only told on arrival that one module in the learning agreement was unavailable and had to choose a new one.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "There could have been more events just for exchange students beyond the introduction and a pub quiz.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 5,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "Email communication about getting the learning agreement signed by the host was difficult, though it was solved by phone.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "A Danish doctor's note was not enough to get prescription medicine, and a two-to-three-week wait for a local GP meant running out of medication.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "teaching",
+     "severity": "minor",
+     "text": "All lectures were pre-recorded and online, leaving only about six hours a week in person.",
+     "semester": "Spring 2026"
+    },
+    {
+     "report": 5,
+     "stage": "During",
+     "category": "money",
+     "severity": "minor",
+     "text": "University accommodation cannot be paid monthly; the whole stay had to be paid in one payment in February.",
+     "semester": "Spring 2026"
+    }
    ]
   },
   {
@@ -8220,6 +20187,32 @@ const REPORTS = {
    ],
    "semesters": [
     "Autumn 2021"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "costly",
+     "text": "The modules pre-approved in advance were not offered that term, so new ones had to be chosen and pre-approved again after arrival.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "documents",
+     "severity": "minor",
+     "text": "There was a surprising amount of Erasmus paperwork, including confirmations, the learning agreement, changes and the grant.",
+     "semester": "Autumn 2021"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "social",
+     "severity": "minor",
+     "text": "With teaching mainly online because of Covid and living off campus, it was hard to get to know local classmates.",
+     "semester": "Autumn 2021"
+    }
    ]
   },
   {
@@ -8252,6 +20245,56 @@ const REPORTS = {
    ],
    "semesters": [
     "Spring 2024"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "Getting a US visa was complicated and expensive.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Finalising courses after arrival meant writing to individual professors to ask to join their classes.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "course-level",
+     "severity": "minor",
+     "text": "Four courses may be needed for enough ECTS, which gets hectic if several are demanding.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "location",
+     "severity": "minor",
+     "text": "Good public transport is rare, so getting around depends on friends with cars.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Exchange students were advised early on not to leave campus on their own.",
+     "semester": "Spring 2024"
+    },
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The administration was lacking, with no budget for exchange students and no representative after the previous one left.",
+     "semester": "Spring 2024"
+    }
    ]
   },
   {
@@ -8327,6 +20370,120 @@ const REPORTS = {
     "Spring 2023",
     "Autumn 2023",
     "Spring 2025"
+   ],
+   "problems": [
+    {
+     "report": 1,
+     "stage": "During",
+     "category": "money",
+     "severity": "costly",
+     "text": "Transferring rent from a Danish bank account to the US leasing firm was a complicated process that took a stressful week.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 1,
+     "stage": "Before",
+     "category": "funding",
+     "severity": "minor",
+     "text": "Scholarships were hard to get despite many applications, and one only came through after returning home.",
+     "semester": "Spring 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "visa",
+     "severity": "costly",
+     "text": "The visa arrived only two weeks before the flight, in a confusing preparation process.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "Before",
+     "category": "preapproval",
+     "severity": "minor",
+     "text": "GSU has no accessible syllabi, so the student had to contact professors for pre-approval material and about irrelevant prerequisites.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "housing",
+     "severity": "costly",
+     "text": "A housing lead fell through on arrival, so the student stayed about ten days in a hotel; the university housing office was unreliable.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "Never received information about the orientation events and had to contact the school to get it.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 2,
+     "stage": "During",
+     "category": "safety",
+     "severity": "minor",
+     "text": "Night classes downtown are not pleasant for everyone, since people tend not to be out there late.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "Before",
+     "category": "application",
+     "severity": "minor",
+     "text": "Preparation was very confusing, with students having to do everything themselves and find out whom to contact.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "registration",
+     "severity": "minor",
+     "text": "Many courses were already full because American students had chosen first.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Was on the university housing waitlist for a long time until contacting a staff member.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 3,
+     "stage": "During",
+     "category": "arrival",
+     "severity": "minor",
+     "text": "The College of Law held no introduction activities for exchange students.",
+     "semester": "Autumn 2023"
+    },
+    {
+     "report": 4,
+     "stage": "Before",
+     "category": "host-contact",
+     "severity": "minor",
+     "text": "The host gave no clear outline of the steps after acceptance, which made preparation confusing and stressful.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "health",
+     "severity": "costly",
+     "text": "Was required to use the host university's insurance despite first being told they could choose their own.",
+     "semester": "Spring 2025"
+    },
+    {
+     "report": 4,
+     "stage": "During",
+     "category": "housing",
+     "severity": "minor",
+     "text": "Most off-campus leases require an American guarantor, which is hard for international students, and having an own lease brought some issues.",
+     "semester": "Spring 2025"
+    }
    ]
   }
  ]
