@@ -48,6 +48,29 @@ const reportHref = (r) => `#uni-${slug(r.name)}`;
 const externalFor = (name) => (typeof EXTERNAL !== "undefined" && EXTERNAL.universities && EXTERNAL.universities[name]) || null;
 const erasmusFor = (name) => (typeof ERASMUS !== "undefined" && ERASMUS.universities && ERASMUS.universities[name]) || null;
 const erasmusCountry = (c) => (typeof ERASMUS !== "undefined" && ERASMUS.countries && ERASMUS.countries[c]) || null;
+
+// ---------- Travel reports: AU students + other universities, merged ----------
+// Other universities' reports count for host-side problems only. HOME_SIDE categories (application,
+// pre-approval, credit recognition ...) and "would recommend" stay AU-only: see rankings.js.
+const HOME_SIDE = (typeof RANKINGS !== "undefined" && RANKINGS.HOME_SIDE) || new Set();
+const extCount = (r) => { const x = externalFor(r.name); return x ? x.report_count : 0; };
+const allCount = (r) => r.report_count + extCount(r);
+const allReports = (unis) => unis.reduce((n, u) => n + allCount(u), 0);
+const auReports = (unis) => unis.reduce((n, u) => n + u.report_count, 0);
+// AU problems plus other universities' host-side problems. Report keys get an "x" so they never clash.
+function mergedProblems(r) {
+  const x = externalFor(r.name);
+  const ext = x ? x.problems.filter((p) => !HOME_SIDE.has(p.category)).map((p) => ({ ...p, report: "x" + p.report })) : [];
+  return (r.problems || []).concat(ext);
+}
+// How many reports a category's count is out of: AU reports only for home-side problems, all reports otherwise
+const categoryBase = (unis, cat) => HOME_SIDE.has(cat) ? auReports(unis) : allReports(unis);
+// "14 travel reports (9 from AU students, 5 from other universities)"
+function reportsLabel(r) {
+  const e = extCount(r);
+  return e ? `${plural(allCount(r), "travel report")} (${r.report_count} from AU students, ${e} from other universities)`
+    : `${plural(r.report_count, "travel report")} from AU students`;
+}
 const normName = (s) => String(s || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
 function crumbs(trail, current) {
@@ -211,7 +234,7 @@ function destinationCard(d, opts) {
   const flags = destinationFlags(d).length;
   const tags = [
     value || "",
-    r ? `<span class="tag">${plural(r.report_count, "travel report")}</span>` : `<span class="tag">No travel reports yet</span>`,
+    r ? `<span class="tag" title="${esc(reportsLabel(r))}">${plural(allCount(r), "travel report")}</span>` : `<span class="tag">No travel reports yet</span>`,
     r && r.recommend_total ? `<span class="tag ${r.recommend_yes / r.recommend_total >= 0.8 ? "tag-strong" : ""}">${r.recommend_yes} of ${r.recommend_total} recommend</span>` : "",
     r && semesterRange(r) ? `<span class="tag">${esc(semesterRange(r))}</span>` : "",
     d.guide ? `<span class="tag tag-strong">Student guide</span>` : "",
@@ -261,7 +284,7 @@ function searchIndex() {
     }
     if (d.report) {
       const r = d.report, href = reportHref(r);
-      out.push({ ...base, title: `What students said about ${r.name}`, where: `${plural(r.report_count, "travel report")} · ${d.country}`,
+      out.push({ ...base, title: `What students said about ${r.name}`, where: `${plural(allCount(r), "travel report")} · ${d.country}`,
         text: flatten([r.summary, r.top_tips, r.top_warnings]), href });
       if (r.housing.length) out.push({ ...base, title: `Housing at ${r.name}`, where: `Travel reports · ${d.country}`,
         text: flatten(r.housing), href: href + "/housing" });
@@ -606,11 +629,12 @@ function renderCountry(countrySlug) {
   const country = ds[0].country;
   const ex = ds.filter((d) => !d.isCamp), cp = ds.filter((d) => d.isCamp);
   const opps = opportunitiesFor(country);
-  const reports = ex.reduce((n, d) => n + (d.report ? d.report.report_count : 0), 0);
+  const reports = ex.reduce((n, d) => n + (d.report ? allCount(d.report) : 0), 0);
+  const extN = ex.reduce((n, d) => n + (d.report ? extCount(d.report) : 0), 0);
   app.innerHTML = `
     ${crumbs([["#exchanges", "Exchanges"]], country)}
     <h1>${esc(country)}</h1>
-    <p class="lede">${plural(reports, "travel report")} from AU students at ${plural(ex.length, "university", "universities")}.</p>
+    <p class="lede">${plural(reports, "travel report")} about ${plural(ex.length, "university", "universities")}${extN ? `: ${reports - extN} from AU students, ${extN} from students at other universities` : " from AU students"}.</p>
     ${ex.length ? `<section class="country-group"><h2>Semester exchanges</h2><ul class="guide-list">${ex.map(destinationCard).join("")}</ul></section>` : ""}
     ${cp.length ? `<section class="country-group"><h2>Camps and summer schools</h2><ul class="guide-list">${cp.map(destinationCard).join("")}</ul></section>` : ""}
     ${erasmusCountryBlock(country)}
@@ -653,7 +677,7 @@ function renderUni(uniSlug, anchor) {
     <article class="guide">
       <div class="guide-head">
         ${d.guide ? badge(d.guide, true) : `<span class="stamp big">${esc(initials(r.name))}</span>`}
-        <div><h1>${esc(r.name)}</h1><p class="lede">${esc(d.country)}<br>${plural(r.report_count, "travel report")} from AU students</p></div>
+        <div><h1>${esc(r.name)}</h1><p class="lede">${esc(d.country)}<br>${esc(reportsLabel(r))}</p></div>
       </div>
       <div class="callout source-box">
         <p><strong>Source:</strong> an AI summary of ${plural(r.report_count, "travel report")} AU students filed in
@@ -669,7 +693,7 @@ function renderUni(uniSlug, anchor) {
         <li><a href="${reportHref(r)}/summary">What students said</a></li>
         ${r.top_tips.length ? `<li><a href="${reportHref(r)}/tips">Tips</a></li>` : ""}
         ${r.top_warnings.length ? `<li><a href="${reportHref(r)}/warnings">Watch out</a></li>` : ""}
-        ${(r.problems || []).length ? `<li><a href="${reportHref(r)}/stages">What went wrong, by stage</a></li>` : ""}
+        ${mergedProblems(r).length ? `<li><a href="${reportHref(r)}/stages">What went wrong, by stage</a></li>` : ""}
         ${r.housing.length ? `<li><a href="${reportHref(r)}/housing">Housing</a></li>` : ""}
         ${r.courses.length ? `<li><a href="${reportHref(r)}/courses">Courses</a></li>` : ""}
         ${ext ? `<li><a href="${reportHref(r)}/others">Students from other universities</a></li>` : ""}
@@ -678,14 +702,16 @@ function renderUni(uniSlug, anchor) {
       <section id="summary"><h2>What students said</h2>${partFlags("summary")}<p>${esc(r.summary)}</p></section>
       ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2>${partFlags("tips")}<ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
       ${r.top_warnings.length ? `<section id="warnings"><h2>Watch out</h2>${partFlags("warnings")}<ul>${r.top_warnings.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
-      ${(r.problems || []).length ? `<section id="stages"><h2>What went wrong, by stage</h2>
+      ${mergedProblems(r).length ? `<section id="stages"><h2>What went wrong, by stage</h2>
         <p class="hint">Problems students described in their reports, sorted by the stage of an exchange.
           <a href="#plan/dest-${esc(d.id)}">Plan my exchange to ${esc(r.name)}</a></p>
         <dl class="stage-problems">${EXCHANGE_STAGES.map((s) => {
           const cats = stageProblems([r], s);
           return cats.length ? `<div><dt>${esc(s)}</dt><dd>${cats.map((c) =>
-            `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${r.report_count}</span>`).join(" ")}</dd></div>` : "";
-        }).join("")}</dl></section>` : ""}
+            `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${c.base}${c.auOnly && ext ? "*" : ""}</span>`).join(" ")}</dd></div>` : "";
+        }).join("")}</dl>
+        ${ext ? `<p class="hint">Counts include the ${plural(ext.report_count, "report")} by students from other universities.
+          <sup>*</sup> Out of AU reports only: other universities' reports weren't coded for problems at the student's home university.</p>` : ""}</section>` : ""}
       ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}${housingTable(r.housing)}</section>` : ""}
       ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${partFlags("courses")}${courseTable(r.courses)}
         <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p></section>` : ""}
@@ -710,22 +736,16 @@ function renderUni(uniSlug, anchor) {
 // Reports by outgoing students of other universities, coded with AU's problem categories.
 // Only our own paraphrases and links are shown; the reports themselves stay on the source sites.
 function othersSection(name, x) {
-  const coded = { name: "ext:" + name, problems: x.problems };
   const sources = Object.entries(x.sources).map(([s, n]) => {
     const meta = (EXTERNAL.sources || {})[s] || {};
     return `${meta.url ? link(meta.url, s) : esc(s)} (${n})`;
   }).join(", ");
   const years = x.years.length ? (x.years[0] === x.years[1] ? `${x.years[0]}` : `${x.years[0]} to ${x.years[1]}`) : "";
-  const stages = EXCHANGE_STAGES.map((s) => {
-    const cats = stageProblems([coded], s);
-    return cats.length ? `<div><dt>${esc(s)}</dt><dd>${cats.map((c) =>
-      `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${x.report_count}</span>`).join(" ")}</dd></div>` : "";
-  }).join("");
   return `<section id="others"><h2>Students from other universities</h2>
     <p>${plural(x.report_count, "report")} by students from other universities who went here on exchange: ${sources}${years ? `, ${esc(years)}` : ""}.
-      We sorted the problems they describe into the same categories as AU's reports and wrote them in our own words.</p>
+      We sorted the problems they describe into the same categories as AU's reports, in our own words, and they're counted in
+      <a href="${reportHref({ name })}/stages">What went wrong, by stage</a> above.</p>
     <p class="hint"><span class="tag tag-added">Not checked by a student</span> Their situation differs from yours (other home rules, credits and grants), so read the originals before you rely on it.</p>
-    ${stages ? `<dl class="stage-problems">${stages}</dl>` : `<p class="hint">These reports describe no problems.</p>`}
     ${x.tips.length ? `<h3>Their tips</h3><ul>${x.tips.map((t) => `<li>${esc(t.text)} <span class="hint">(${esc(t.source)})</span></li>`).join("")}</ul>` : ""}
     <details><summary>Read the original reports (${x.reports.length})</summary>
       <ul>${x.reports.map((rep) => `<li>${link(rep.url, `${rep.source}${rep.semester ? `, ${rep.semester}` : ""}`)}${rep.language && rep.language !== "en" && rep.language !== "unknown" ? ` <span class="hint">(${esc(rep.language)})</span>` : ""}</li>`).join("")}</ul>
@@ -1058,7 +1078,7 @@ const SEVERITY_RANK = { blocked: 2, costly: 1, minor: 0 };
 // Which problems the reports mention in one stage: how many reports per category, worst cases first
 function stageProblems(unis, stage) {
   const byCat = {};
-  unis.forEach((r) => (r.problems || []).forEach((p) => {
+  unis.forEach((r) => mergedProblems(r).forEach((p) => {
     const info = CATEGORY_INFO[p.category];
     if (!info || info[1] !== stage) return;
     const c = byCat[p.category] ||= { category: p.category, label: info[0], reports: new Set(), serious: 0, examples: [] };
@@ -1067,13 +1087,14 @@ function stageProblems(unis, stage) {
     c.examples.push({ ...p, uni: r.name });
   }));
   return Object.values(byCat)
-    .map((c) => ({ ...c, count: c.reports.size, examples: c.examples.sort((a, b) => SEVERITY_RANK[b.severity] - SEVERITY_RANK[a.severity]) }))
+    .map((c) => ({ ...c, count: c.reports.size, base: categoryBase(unis, c.category), auOnly: HOME_SIDE.has(c.category),
+      examples: c.examples.sort((a, b) => SEVERITY_RANK[b.severity] - SEVERITY_RANK[a.severity]) }))
     .sort((a, b) => b.count - a.count || b.serious - a.serious);
 }
 function reportInsight(dest, stage) {
   const r = dest && dest.report;
   const unis = r ? [r] : reportUnis();
-  const total = unis.reduce((n, u) => n + u.report_count, 0);
+  const total = allReports(unis);
   if (!total) return "";
   const all = stageProblems(unis, stage);
   // The moving stage also holds problems from living there; show those under their own heading
@@ -1084,7 +1105,6 @@ function reportInsight(dest, stage) {
   const groups = stage === "Visa, insurance and moving"
     ? [["Moving there", cats.filter((c) => !living(c))], ["Once you're there", cats.filter(living)]]
     : [["", cats]];
-  const pct = (n) => Math.round((n / total) * 100);
   const extra = !r ? "" :
     stage === "Decide" ? `<p>${esc(r.summary)}</p>${r.recommend_total ? `<p class="hint">${r.recommend_yes} of ${r.recommend_total} would recommend it.</p>` : ""}`
     : stage === "Housing" && r.housing.length ? `<ul class="insight-housing">${r.housing.slice(0, 3).map((h) =>
@@ -1093,12 +1113,12 @@ function reportInsight(dest, stage) {
     : stage === COURSES_STAGE && r.courses.length ? `<p><a href="${reportHref(r)}/courses">${plural(r.courses.length, "course")} students took, and what they counted as</a></p>`
     : "";
   return `<div class="report-insight">
-    <p class="insight-head"><strong>${r ? `What ${plural(total, "travel report")} about ${esc(r.name)} say` : `Across all ${total} AU travel reports`}</strong>
+    <p class="insight-head"><strong>${r ? `What ${plural(total, "travel report")} about ${esc(r.name)} say` : `Across all ${total} travel reports`}</strong>
       ${r ? `<a href="${reportHref(r)}">Read the summary</a>` : ""}</p>
     ${extra}
     ${!cats.length ? `<p class="hint">No problems reported at this stage${r ? ` in the ${plural(total, "report")}` : ""}.</p>`
       : groups.map(([heading, list]) => list.length ? `${heading ? `<p class="insight-sub">${heading}</p>` : ""}<ul class="insight-list">${list.map((c) => `<li>
-        <strong>${esc(c.label)}</strong>: ${r ? `${c.count} of ${total} reports` : `${c.count} reports (${pct(c.count)}%)`}
+        <strong>${esc(c.label)}</strong>: ${r ? `${c.count} of ${c.base} reports` : `${c.count} of ${c.base} reports (${Math.round((c.count / c.base) * 100)}%)`}${c.auOnly && c.base !== total ? " <span class=\"hint\">(AU reports)</span>" : ""}
         ${c.serious ? `<span class="tag tag-urgent">${c.serious} costly or blocking</span>` : ""}
         <br><span class="hint">“${esc(c.examples[0].text)}”${r ? "" : ` (${esc(c.examples[0].uni)})`}</span></li>`).join("")}</ul>` : "").join("")}
   </div>`;
@@ -1196,7 +1216,7 @@ function renderPlan(arg) {
           </div></div>
       </div>
       <p class="hint">${dest && dest.report
-        ? `Each stage shows what ${plural(dest.report.report_count, "travel report")} about ${esc(dest.name)} say${semesterRange(dest.report) ? ` (${esc(semesterRange(dest.report))})` : ""}.`
+        ? `Each stage shows what ${plural(allCount(dest.report), "travel report")} about ${esc(dest.name)} say${semesterRange(dest.report) ? ` (${esc(semesterRange(dest.report))})` : ""}.`
         : dest ? `There are no travel reports about ${esc(dest.name)} yet, so each stage shows what all AU travel reports say.`
         : `Each stage shows what AU travel reports say. Choose a university to see its own reports.`}
         ${dest && dest.guide ? ` A student has also written <a href="#guide-${dest.guide.id}">a guide for ${esc(dest.name)}</a>.` : ""}</p>
@@ -1292,19 +1312,21 @@ function renderPlan(arg) {
 // How many reports mention each problem category, across all universities
 function categoryCounts() {
   const counts = {};
-  reportUnis().forEach((r) => (r.problems || []).forEach((p) => {
+  const unis = reportUnis();
+  unis.forEach((r) => mergedProblems(r).forEach((p) => {
     (counts[p.category] ||= new Set()).add(r.name + "#" + p.report);
   }));
-  return Object.entries(counts).map(([category, s]) => ({ category, label: (CATEGORY_INFO[category] || [category])[0], count: s.size }))
+  return Object.entries(counts).map(([category, s]) => ({ category, label: (CATEGORY_INFO[category] || [category])[0], count: s.size,
+    base: categoryBase(unis, category) }))
     .sort((a, b) => b.count - a.count);
 }
 
 // The demo chat: every answer is written here in advance, filled in with numbers from data/reports.js
 function chatAnswers() {
   const unis = reportUnis();
-  const total = unis.reduce((n, u) => n + u.report_count, 0);
-  const pct = (n) => Math.round((n / total) * 100);
-  const cat = (c) => categoryCounts().find((x) => x.category === c) || { count: 0 };
+  const total = allReports(unis);
+  const pct = (c) => Math.round((c.count / (c.base || total)) * 100);
+  const cat = (c) => categoryCounts().find((x) => x.category === c) || { count: 0, base: total };
   const top = categoryCounts().slice(0, 3);
   const loved = unis.filter((u) => u.report_count >= 5 && u.recommend_total)
     .sort((a, b) => b.recommend_yes / b.recommend_total - a.recommend_yes / a.recommend_total || b.report_count - a.report_count).slice(0, 5);
@@ -1320,8 +1342,8 @@ function chatAnswers() {
     },
     problems: {
       q: "What goes wrong most often?",
-      a: `<p>Across all ${total} AU travel reports, the problems students mention most are:</p>
-          <ul>${top.map((c) => `<li><strong>${esc(c.label)}</strong>: ${c.count} reports (${pct(c.count)}%)</li>`).join("")}</ul>
+      a: `<p>Across all ${total} travel reports (AU students and students from other universities), the problems mentioned most are:</p>
+          <ul>${top.map((c) => `<li><strong>${esc(c.label)}</strong>: ${c.count} of ${c.base} reports (${pct(c)}%)</li>`).join("")}</ul>
           <p>Each university page shows what went wrong there, stage by stage.</p>`,
       next: ["housing", "visa", "recommend"],
     },
@@ -1334,7 +1356,7 @@ function chatAnswers() {
     },
     housing: {
       q: "How do I find housing?",
-      a: `<p>Housing problems come up in <strong>${cat("housing").count} of ${total} reports (${pct(cat("housing").count)}%)</strong>,
+      a: `<p>Housing problems come up in <strong>${cat("housing").count} of ${cat("housing").base} reports (${pct(cat("housing"))}%)</strong>,
           ${top[0] && top[0].category === "housing" ? "more than any other problem" : "one of the most common problems"}:
           for example high rent, living far from campus, or leases that couldn't be ended early.</p>
           <p>Every university page lists where students lived and what they paid. Search “housing” on the
@@ -1420,7 +1442,7 @@ function renderSoon() {
       </div>
       <div class="chat-log" id="chat-log" aria-live="polite">
         <div class="bubble bot"><p>Hi! I'm a demo of Ask Exchange Helper. Pick a question below.
-          The numbers in my answers come from the ${reportUnis().reduce((n, u) => n + u.report_count, 0)} AU travel reports on this site.</p></div>
+          The numbers in my answers come from the ${allReports(reportUnis())} travel reports on this site, by AU students and students from other universities.</p></div>
       </div>
       <div class="chat-options" id="chat-options" role="group" aria-label="Questions you can ask"></div>
     </section>`;
@@ -1659,7 +1681,7 @@ function recommendMeter(r) {
 }
 function reportFacts(r) {
   return `<dl class="facts">
-    <div><dt>Travel reports</dt><dd>${r.report_count}</dd></div>
+    <div><dt>Travel reports</dt><dd>${allCount(r)}${extCount(r) ? `<small class="hint"> (${r.report_count} AU, ${extCount(r)} other)</small>` : ""}</dd></div>
     <div><dt>Semesters</dt><dd>${esc(semesterRange(r) || "Not stated")}</dd></div>
     <div><dt>Would recommend</dt><dd>${r.recommend_total ? `${r.recommend_yes} of ${r.recommend_total}` : "No ratings"}</dd></div>
     <div><dt>Courses named</dt><dd>${r.courses.length}</dd></div>
@@ -1698,7 +1720,7 @@ function reportBody(u, h = "h3") {
 const REPORTS_KEY = "reports-filters";
 function renderReports() {
   const unis = reportUnis();
-  const total = unis.reduce((n, u) => n + u.report_count, 0);
+  const total = allReports(unis), auTotal = auReports(unis);
 
   if (!unis.length) {
     app.innerHTML = `
@@ -1713,9 +1735,9 @@ function renderReports() {
 
   app.innerHTML = `
     ${crumbs([["#exchanges", "Exchanges"]], "All travel reports")}
-    <h1>What ${total} AU student${total === 1 ? "" : "s"} said about their exchange</h1>
-    <p class="lede">An AI read the travel reports from AU's exchange database and pulled out
-    courses, recognition, housing and tips. Students stay anonymous: no names or contact details are kept.
+    <h1>What ${total} student${total === 1 ? "" : "s"} said about their exchange</h1>
+    <p class="lede">An AI read the ${auTotal} travel reports from AU's exchange database and pulled out
+    courses, recognition, housing and tips${total > auTotal ? `. Problem counts also include ${total - auTotal} reports by students from other universities who went to the same places` : ""}. Students stay anonymous: no names or contact details are kept.
     Summaries can be wrong, so check the <a href="${MOVEON_URL}" target="_blank" rel="noopener">original reports</a> before you decide.</p>
     <p class="hint"><sup>*</sup> Some reports cover earlier exchanges, so temporary conditions and arrangements in those years may skew results.</p>
 
@@ -1743,7 +1765,7 @@ function renderReports() {
       <summary>
         <span class="uni-name"><strong>${esc(u.name)}</strong> <span class="hint">${esc(u.country)}</span></span>
         <span class="uni-meta">
-          <span class="tag">${plural(u.report_count, "report")}</span>
+          <span class="tag" title="${esc(reportsLabel(u))}">${plural(allCount(u), "report")}</span>
           ${semesterRange(u) ? `<span class="tag">${esc(semesterRange(u))}</span>` : ""}
           <span class="uni-rec">${recommendMeter(u)}</span>
         </span>
@@ -1761,13 +1783,13 @@ function renderReports() {
     const shown = unis.filter((u) => (!f.country || u.country === f.country) && (!q || `${u.name} ${u.country} ${u.summary}`.toLowerCase().includes(q)));
     const rate = (u) => u.recommend_total ? u.recommend_yes / u.recommend_total : -1;
     document.getElementById("rep-status").textContent =
-      `${plural(shown.length, "university", "universities")}, ${plural(shown.reduce((n, u) => n + u.report_count, 0), "report")}`;
+      `${plural(shown.length, "university", "universities")}, ${plural(allReports(shown), "report")}`;
     const list = document.getElementById("rep-list");
     if (!shown.length) { list.innerHTML = `<p class="empty">No universities match. Try another name or country.</p>`; return; }
     if (f.sort === "reports" || f.sort === "recommend") {
       const sorted = [...shown].sort(f.sort === "reports"
-        ? (a, b) => b.report_count - a.report_count || a.name.localeCompare(b.name)
-        : (a, b) => rate(b) - rate(a) || b.report_count - a.report_count);
+        ? (a, b) => allCount(b) - allCount(a) || a.name.localeCompare(b.name)
+        : (a, b) => rate(b) - rate(a) || allCount(b) - allCount(a));
       list.innerHTML = `<div class="uni-list">${sorted.map(card).join("")}</div>`;
     } else {
       list.innerHTML = [...new Set(shown.map((u) => u.country))].map((c) => `
