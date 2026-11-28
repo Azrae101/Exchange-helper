@@ -744,7 +744,7 @@ function erasmusSection(e) {
     </dl>
     ${e.top_fields.length ? `<p>AU students who went here mostly studied ${esc(e.top_fields.join(", ").toLowerCase())}.</p>` : ""}
     <p class="hint">Source: ${link(ERASMUS.source.url, "open Erasmus+ mobility data")} (European Commission, via the Mobi-Twin project), ${esc(ERASMUS.source.licence)}.
-      Erasmus+ study exchanges only. ${esc(ERASMUS.note)}</p></section>`;
+      ${esc(ERASMUS.note)}</p></section>`;
 }
 
 // ---------- Stage wiki: one stage across all guides ----------

@@ -26,7 +26,7 @@ from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
-from .base import UNKNOWN, new_record
+from .base import UNKNOWN, detect_language, new_record
 
 SOURCE = "uib"
 SOURCE_NAME = "University of Bergen"
@@ -115,6 +115,8 @@ def parse(item, body):
             year=int(y.group(1)) if y else UNKNOWN,
             study_field=programme or UNKNOWN,
             report_format="html",
+            # Stop-word detection mistakes Norwegian for Danish; the source is Norwegian unless clearly English.
+            language="en" if detect_language(text) == "en" else "no",
             raw_text=text,
             extraction_status="complete" if len(text) > 400 else ("partial" if text else "failed"),
             notes=f"agreement: {item['agreement']}" + (f"; stay about {months} months" if months != UNKNOWN else ""),

@@ -3,3 +3,5 @@ pypdf
 playwright
 requests
 beautifulsoup4
+pandas
+pyarrow

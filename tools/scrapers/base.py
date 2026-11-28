@@ -154,8 +154,14 @@ def docx_text(data):
 
 
 _EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
-_PHONE = re.compile(r"(?<!\w)(?:\+\d{1,3}[\s-]?)?(?:\(?\d{2,4}\)?[\s-]?){2,4}\d{3,4}(?!\w)")
+_PHONE = re.compile(r"\+\d{1,3}[\s-]?\(?\d{1,4}\)?(?:[\s-]?\d{2,4}){2,4}(?!\w)")  # international numbers only: years, prices and times stay
+_PHONE_PAIRS = re.compile(r"(?<![\w.,/+-])\d{2} \d{2} \d{2} \d{2}(?![\w,/-]|[.,]\d)")  # Nordic style: 24 21 65 37 (spaces only)
+# "Firstname Lastname, <email>" or "Firstname Lastname (<email>)": the name goes too
+_NAME_BEFORE_EMAIL = re.compile(r"[A-ZÆØÅÄÖÜ][a-zæøåäöüé'’-]+(?:\s+[A-ZÆØÅÄÖÜ][a-zæøåäöüé'’-]+){1,2}(\s*[,:(–-]?\s*\(?)(?=\[email removed\])")
 _URL_HANDLE = re.compile(r"(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com)/[\w.\-/]+", re.I)
+# @handles: personal ones can't be told apart from club accounts, so all are removed.
+# "Dwell@Selegie" (a housing name, no space before @) is left alone.
+_AT_HANDLE = re.compile(r"(?<![\w@])@[A-Za-z0-9_.]{3,}")
 # Whole lines that only identify the writer
 _ID_LINE = re.compile(
     r"^\s*(?:by\s+[A-Z][\w'’-]+(?:\s+[A-Z][\w'’-]+){0,2}\s*$"
@@ -171,8 +177,11 @@ def scrub(text):
     reliably, so raw text is never published; only coded facts are."""
     text = _EMAIL.sub("[email removed]", text)
     text = _URL_HANDLE.sub("[profile removed]", text)
+    text = _AT_HANDLE.sub("[handle removed]", text)
     text = _ID_LINE.sub("", text)
     text = _PHONE.sub(lambda m: m.group(0) if len(re.sub(r"\D", "", m.group(0))) < 8 else "[phone removed]", text)
+    text = _PHONE_PAIRS.sub("[phone removed]", text)
+    text = _NAME_BEFORE_EMAIL.sub(lambda m: "[name removed]" + m.group(1), text)
     return re.sub(r"[ \t]+\n", "\n", re.sub(r"\n{3,}", "\n\n", text)).strip()
 
 

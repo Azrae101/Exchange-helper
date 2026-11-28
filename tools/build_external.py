@@ -34,6 +34,11 @@ CODES = {"choosing", "application", "documents", "deadlines", "preapproval", "en
 SEVERITY = {"minor", "costly", "blocked"}
 MAX_TIPS = 6
 
+# Reports that are in a source's archive but aren't student exchange reports
+EXCLUDE = {
+    "fuberlin-1c8f2d80e8": "staff visit report by an FU employee, not a student exchange",
+}
+
 # Shown on the site next to every number from that source
 SOURCES = {
     "University of Bergen": {"key": "uib", "home_country": "Norway",
@@ -62,6 +67,8 @@ def main():
             if not line.strip():
                 continue
             c = json.loads(line)
+            if c["report_id"] in EXCLUDE:
+                continue
             if c["report_id"] not in reports:
                 bad.append(f"{f.name}:{n} unknown report_id {c['report_id']}")
                 continue

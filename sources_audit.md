@@ -18,6 +18,55 @@ This is a technical and terms-of-use reading, not legal advice. Three of these s
 
 **Bottom line:** no source allows us to republish its content without asking. WU is the only source that clearly earns the effort: structured scores, costs and recent reports on many AU partner universities. Flinders is a distant second.
 
+## Round 2: wider search (2026-11-28)
+
+None of the original eight could be scraped, so we searched further: Nordic, German, Austrian, Swiss, Dutch and Belgian universities, English-speaking universities, and open datasets. A source qualifies only if all of these hold:
+- robots.txt allows the report pages for any bot. The scraper checks this itself on every request.
+- The pages need no login and set no bot challenge.
+- The site's terms don't forbid automated access or reuse.
+
+On the site we publish only coded facts in our own words, plus a link to each report. Report text, names and photos are never published.
+
+### Scraped
+
+| Source | What | Why it qualifies | Reports kept |
+|---|---|---|---|
+| **Erasmus+ mobility data** (European Commission, via the Mobi-Twin project on Zenodo) | Every Erasmus+ stay, 2014–2023, by sending and receiving institution | Open licence: CC BY 4.0 | 3,680 AU study exchanges (AU appears in the data up to 2022) |
+| **University of Bergen** (uib.no exchange-agreement pages) | Reports written in fixed sections by UiB students who went out | robots.txt allows the pages; no terms page; UiB publishes the reports for other students to read | 417 on site universities |
+| **IT University of Copenhagen** (Travel reports page) | English PDFs by ITU students who went out | robots.txt allows the PDFs; no terms page | 22 |
+| **Freie Universität Berlin** (direct-exchange Erfahrungsberichte) | Anonymised PDFs, published with the authors' consent | robots.txt allows the PDFs; the imprint says only that copyright law applies | 83 |
+| **TU Wien** (Aufenthaltsberichte) | Questionnaire-style PDFs | robots.txt allows the PDFs; the imprint gives copyright to the authors, with no clause on automated access | 6 |
+
+The scraper fetches only reports about universities on the site, at one request every 3 seconds.
+
+### Found but not scraped
+
+| Source | Reason |
+|---|---|
+| Otago (NZ) | Cloudflare challenges automated clients, even with an honest bot user agent. We don't work around bot protection. Ask copyright@otago.ac.nz. |
+| Simon Fraser (Canada) | robots.txt has `Disallow: /content/dam` for all bots, which covers every report. (The first audit missed this; the scraper's own robots check caught it.) |
+| Lund | The report endpoint returns students' names, emails and IDs, and serves unpublished reports to any ID. Ask Lund for an export. |
+| TUM | Imprint: reuse in other publications only "mit unserer Einwilligung" (with our consent). |
+| Heidelberg | Copyright page requires consent for storing or processing content in databases. |
+| Helsinki blog | robots.txt is `Disallow: /` for generic bots. |
+| UiO | `reiserapporter.json` is disallowed in robots.txt. |
+| KTH, DTU, CBS, Leiden, TU Delft, UBC, Alberta, HKUST central, HKBU | Login only. |
+| VU Amsterdam | robots.txt is `Disallow: /`. |
+| Utrecht | "Verify you are human" challenge. |
+| HKUST Business | robots.txt disallows the listing path. |
+
+### Allowed but not built yet (next candidates)
+
+| Source | Notes |
+|---|---|
+| Uppsala, Chalmers, Aalto (TECH), LMU, RWTH, Göttingen | All run on MoveON adv-pub, the same platform as AU's own report database, and robots.txt allows the report endpoint. They need a Playwright-driven adapter like `tools/download_reports.py`. LMU's link labels contain surnames, which must be dropped. Göttingen's footer says "Alle Rechte vorbehalten" (all rights reserved). |
+| Münster | One compiled PDF per partner (many reports each). Partners outside Europe only. |
+| University of Gothenburg | Only the latest year is kept online (49 PDFs), so it needs a yearly run. |
+| WUR Goes Abroad | Students' names are in the post URLs; terms not checked. |
+| Uni Hamburg WiSo | File names give the city, not the university, so matching would be unreliable. |
+| NTNU | robots.txt allows it, but the server answered 503 to our user agent. Recheck later. |
+| ESN Survey | CC BY-NC, but only Europe-wide PDF tables, nothing per university. |
+
 ## Field coverage
 
 | Field | JYU / TUNI | SLU | WU | Flinders | UGA | Abroad101 |
