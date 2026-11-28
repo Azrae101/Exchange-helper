@@ -137,6 +137,60 @@ def commons_licence(filename):
     return re.sub(r"<[^>]+>", "", lic)
 
 
+class Icon:
+    def __init__(self, name, url):
+        self.name, self.url = name, url
+
+
+def site_icon(website, stem):
+    """Fallback: the largest icon the university's own homepage declares (apple-touch-icon,
+    or an <link rel=icon> that is SVG or at least 96 px). Respects robots.txt. .ico files are
+    skipped because they're too small to look good."""
+    if not website:
+        return None
+    import urllib.robotparser
+    from urllib.parse import urljoin, urlparse
+    from bs4 import BeautifulSoup
+    try:
+        base = f"{urlparse(website).scheme}://{urlparse(website).netloc}"
+        rp = urllib.robotparser.RobotFileParser()
+        rr = S.get(base + "/robots.txt", timeout=30)
+        rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+        if not rp.can_fetch(UA, website):
+            return None
+        time.sleep(DELAY)
+        page = S.get(website, timeout=30)
+        if page.status_code != 200:
+            return None
+        soup = BeautifulSoup(page.text, "html.parser")
+        cands = []
+        for link_el in soup.find_all("link", href=True):
+            rel = " ".join(link_el.get("rel", [])).lower()
+            href = urljoin(page.url, link_el["href"])
+            if "apple-touch-icon" in rel:
+                cands.append((180, href))
+            elif "icon" in rel:
+                sizes = re.findall(r"(\d+)x\d+", link_el.get("sizes", "") or "")
+                size = max(map(int, sizes)) if sizes else (512 if href.lower().endswith(".svg") else 0)
+                if size >= 96:
+                    cands.append((size, href))
+        for _, href in sorted(cands, reverse=True):
+            if href.lower().split("?")[0].endswith(".ico") or not rp.can_fetch(UA, href):
+                continue
+            time.sleep(DELAY)
+            img = S.get(href, timeout=30)
+            ctype = img.headers.get("content-type", "")
+            if img.status_code == 200 and ctype.startswith("image/"):
+                ext = ".svg" if "svg" in ctype else ".png" if "png" in ctype else ".jpg" if "jpeg" in ctype else ".webp" if "webp" in ctype else None
+                if ext:
+                    path = stem.with_suffix(ext)
+                    path.write_bytes(img.content)
+                    return Icon(path.name, href)
+    except requests.RequestException:
+        return None
+    return None
+
+
 def slugify(s):
     import unicodedata
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -154,26 +208,41 @@ def main():
     print(f"{len(rows)} universities without a logo")
     for r in rows:
         name = r["name"]
-        if name in cache and not a.refresh:
+        entry = cache.get(name)
+        done = entry and (entry.get("file") or entry.get("tried_site") or not entry.get("qid"))
+        if done and not a.refresh:
             continue
-        qid = find(name, r["country"])
-        entry = {"qid": qid, "file": None, "commons": None, "licence": None}
-        if qid:
-            ent = entity(qid)
-            for prop in ("P154", "P8972", "P158"):
-                files = claim_values(ent, prop)
-                if files:
-                    entry.update(commons=files[0], kind={"P154": "logo", "P8972": "icon", "P158": "seal"}[prop])
-                    break
-        print(f"  {name} ({r['country']}): {qid or 'no match'} {entry.get('commons') or ''}")
-        if entry["commons"] and not a.list:
+        if not entry or a.refresh:
+            qid = find(name, r["country"])
+            entry = {"qid": qid, "file": None, "commons": None, "licence": None}
+            if qid:
+                ent = entity(qid)
+                for prop in ("P154", "P8972", "P158"):
+                    files = claim_values(ent, prop)
+                    if files:
+                        entry.update(commons=files[0], kind={"P154": "logo", "P8972": "icon", "P158": "seal"}[prop])
+                        break
+                sites = claim_values(ent, "P856")
+                entry["website"] = sites[0] if sites else None
+        print(f"  {name} ({r['country']}): {entry['qid'] or 'no match'} {entry.get('commons') or ''}")
+        if not a.list:
             fname = f"{slugify(name)}.png"
-            url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(entry["commons"]) + "?width=256"
-            img = get(url)
-            if img.headers.get("content-type", "").startswith("image/"):
-                (OUT_DIR / fname).write_bytes(img.content)
-                entry["file"] = f"img/logos/{fname}"
-                entry["licence"] = commons_licence(entry["commons"])
+            if entry["commons"]:
+                url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + quote(entry["commons"]) + "?width=256"
+                img = get(url)
+                if img.headers.get("content-type", "").startswith("image/"):
+                    (OUT_DIR / fname).write_bytes(img.content)
+                    entry["file"] = f"img/logos/{fname}"
+                    entry["licence"] = commons_licence(entry["commons"])
+            if not entry["file"] and entry["qid"]:
+                if "website" not in entry:
+                    sites = claim_values(entity(entry["qid"]), "P856")
+                    entry["website"] = sites[0] if sites else None
+                entry["tried_site"] = True
+                got = site_icon(entry.get("website"), OUT_DIR / slugify(name))
+                if got:
+                    entry.update(file=f"img/logos/{got.name}", kind="website icon", licence="university's own icon", icon_url=got.url)
+                    print(f"    website icon: {got.url}")
         cache[name] = entry
         CACHE.parent.mkdir(parents=True, exist_ok=True)
         CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -186,10 +255,13 @@ def main():
                       "const LOGOS = " + json.dumps(logos, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
     lines = ["# Logo credits", "",
              f"Built {date.today().isoformat()} by `tools/fetch_logos.py`. Logos are trademarks of their universities and are "
-             "used only to identify them. Files come from Wikimedia Commons; the licence column is Commons' own label.", "",
-             "| University | File | Commons source | Type | Licence |", "|---|---|---|---|---|"]
+             "used only to identify them. Most files come from Wikimedia Commons (the licence column is Commons' own label); "
+             "where Commons has none, the icon the university's own homepage declares is used.", "",
+             "| University | File | Source | Type | Licence |", "|---|---|---|---|---|"]
     for n, e in sorted(cache.items()):
-        if e.get("file"):
+        if e.get("file") and e.get("kind") == "website icon":
+            lines.append(f"| {n} | `{Path(e['file']).name}` | [university website]({e['icon_url']}) | website icon | {e['licence']} |")
+        elif e.get("file"):
             src = "https://commons.wikimedia.org/wiki/File:" + quote(e["commons"].replace(" ", "_"))
             lines.append(f"| {n} | `{Path(e['file']).name}` | [{e['commons']}]({src}) | {e.get('kind', 'logo')} | {e['licence']} |")
     missing = [n for n, e in sorted(cache.items()) if not e.get("file")]

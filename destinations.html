@@ -47,6 +47,26 @@
     .track { height:.55rem; background:var(--barbg); border-radius:3px; margin-top:.4rem; overflow:hidden; } .fill { height:100%; background:var(--bar); border-radius:3px; }
     .empty, .hidden-note { color:var(--muted); padding:2rem 0; }
     .nw { white-space:nowrap; }
+    .quiz { margin-top:2rem; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:clamp(1.1rem,3vw,1.75rem); }
+    .quiz h2 { font-size:clamp(1.35rem,3vw,1.75rem); font-weight:800; }
+    .quiz h2:focus { outline:none; }
+    .quiz-hint, .quiz-step { color:var(--muted); margin-top:.5rem; }
+    .quiz-step { font-size:.92rem; margin:0 0 .4rem; }
+    .quiz-progress { height:.35rem; background:var(--barbg); border-radius:3px; margin-bottom:1.1rem; overflow:hidden; }
+    .quiz-progress span { display:block; height:100%; background:var(--bar); }
+    .quiz-options { display:grid; gap:.55rem; margin-top:1.1rem; max-width:34rem; }
+    .quiz-option, .quiz-start, .quiz-back { font:inherit; font-weight:700; cursor:pointer; border-radius:8px; }
+    .quiz-option { text-align:left; padding:.8rem 1rem; border:2px solid var(--line); background:var(--paper); color:var(--ink); }
+    .quiz-option:hover { border-color:var(--ink); }
+    .quiz-start { margin-top:1rem; padding:.7rem 1.3rem; border:2px solid var(--ink); background:var(--ink); color:var(--paper); }
+    .quiz-back { margin-top:1.1rem; padding:.4rem .2rem; border:0; background:none; color:var(--muted); text-decoration:underline; text-underline-offset:4px; }
+    .quiz-actions { display:flex; gap:1.25rem; align-items:center; flex-wrap:wrap; }
+    ol.picks { list-style:none; margin:1rem 0 0; padding:0; display:grid; gap:.75rem; }
+    ol.picks li { display:grid; grid-template-columns:3rem minmax(0,1fr); gap:.9rem; align-items:center; padding:.85rem; border:1px solid var(--line); border-radius:10px; background:var(--paper); }
+    .pick-logo { width:3rem; height:3rem; border-radius:8px; background:#fff; border:1px solid var(--line); display:grid; place-items:center; overflow:hidden; font:800 .8rem "Bricolage Grotesque",sans-serif; color:#1d3557; }
+    .pick-logo img { max-width:85%; max-height:85%; object-fit:contain; }
+    .pick-name { font-weight:700; font-size:1.08rem; overflow-wrap:anywhere; }
+    @media (prefers-reduced-motion: no-preference) { .quiz-progress span { transition:width .25s ease; } }
     footer { border-top:1px solid var(--line); margin-top:3rem; padding-block:2rem 3rem; color:var(--muted); font-size:.92rem; } footer p { max-width:50rem; } footer p + p { margin-top:.6rem; }
     @media (max-width:40rem) {
       .top { padding-block:.75rem 0; gap:.25rem; }
@@ -76,6 +96,13 @@
   <main class="wrap">
     <h1>Where to go</h1>
     <p class="lede" id="lede">Pick what matters most and see which universities and countries come out on top, based on what Aarhus University students wrote after their exchange.</p>
+    <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+      <div id="quiz-body">
+        <h2 id="quiz-title">Not sure where to go?</h2>
+        <p class="quiz-hint">Answer 7 short questions and we’ll suggest universities that fit, based on the travel reports.</p>
+        <button type="button" class="quiz-start" id="quiz-start">Help me choose</button>
+      </div>
+    </section>
 
     <div class="controls">
       <div class="row" role="group" aria-label="Rank by" id="metrics"><span>Rank by</span></div>
@@ -93,12 +120,15 @@
   <footer>
    <div class="wrap">
     <p><strong>How to read this.</strong> Every figure comes from student travel reports, so places with few reports can look better or worse than they are. By default we only rank places with at least 3 reports, and ratings and problem rates are pulled toward the average for small samples, so a place with many reports can rank just above one with a slightly better raw figure.</p>
+    <p><strong>Two kinds of reports.</strong> Most reports are by AU students. Reports by outgoing students of the University of Bergen, IT University of Copenhagen, TU Wien and Freie Universität Berlin who went to the same universities count towards report numbers and social life. “Would recommend”, rent and paperwork use AU reports only: the other reports rarely give a rating, have no structured rent, and weren’t coded for paperwork at the student’s own university.</p>
     <p>Cost is typical monthly rent from the housing entries in the reports, not total living costs. “5,000+” means students reported more than 5,000 DKK, so the real figure may be higher. Check the guide and your international office before you decide.</p>
     <p><a href="home.html#exchanges">Read the full report summaries</a> · <a href="index.html">What Exchange Helper is</a></p>
    </div>
   </footer>
 
   <script src="data/reports.js"></script>
+  <script src="data/external.js"></script>
+  <script src="data/logos.js"></script>
   <script src="rankings.js"></script>
   <script>
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
@@ -138,9 +168,9 @@
     }
 
     function facts(r) {
-      const f = [`<b>${r.n}</b> ${r.n === 1 ? "report" : "reports"}`];
-      if (r.rated) f.push(`<b>${Math.round(100 * r.yes / r.rated)}%</b> recommend`);
-      f.push(`<b>${(r.paper / r.n).toFixed(1)}</b> paperwork problems each`);
+      const f = [`<b>${r.n}</b> ${r.n === 1 ? "report" : "reports"}${r.nExt ? ` <span class="nw">(${r.nExt} from other universities)</span>` : ""}`];
+      if (r.rated) f.push(`<b>${Math.round(100 * r.yes / r.rated)}%</b> of AU students recommend`);
+      if (r.paperN) f.push(`<b>${(r.paper / r.paperN).toFixed(1)}</b> paperwork problems each`);
       f.push(r.cost ? `<span class="nw">rent <b>${r.capped ? "5,000+" : "~" + fmt(r.cost)}</b> DKK</span>` : "no rent reported");
       return f.join(" · ");
     }
@@ -157,11 +187,87 @@
     }
 
     document.getElementById("lede").textContent =
-      `Pick what matters most and see which universities and countries come out on top, based on ${sum(unis, (u) => u.n)} travel reports about ${unis.length} universities in ${countries.length} countries.`;
+      `Pick what matters most and see which universities and countries come out on top, based on ${sum(unis, (u) => u.n)} travel reports (${sum(unis, (u) => u.nAU)} by AU students) about ${unis.length} universities in ${countries.length} countries.`;
     chips("metrics", Object.fromEntries(Object.entries(METRICS).map(([k, m]) => [k, m.label])), metric, (k) => { metric = k; });
     chips("views", { unis: "Universities", countries: "Countries" }, view, (k) => { view = k; });
     document.getElementById("small").addEventListener("change", (e) => { includeSmall = e.target.checked; render(); });
     render();
+
+    // ---------- Help me choose: one question at a time, then suggestions (scoring lives in rankings.js) ----------
+    const { QUESTIONS, suggest } = RANKINGS;
+    const slug = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    const initials = (name) => ((name.split(/\s+/).filter((w) => /^[A-ZÀ-Ý]/.test(w)).map((w) => w[0]).join("")) || name).slice(0, 4).toUpperCase();
+    const logoFor = (name) => (typeof LOGOS !== "undefined" && LOGOS[name]) || null;
+    const quiz = document.getElementById("quiz-body");
+    let answers = {}, step = 0;
+
+    function focusHeading() { const h = quiz.querySelector("h2"); if (h) { h.setAttribute("tabindex", "-1"); h.focus(); } }
+
+    function showQuestion() {
+      const Q = QUESTIONS[step];
+      quiz.innerHTML = `
+        <div class="quiz-progress" aria-hidden="true"><span style="width:${Math.round(100 * step / QUESTIONS.length)}%"></span></div>
+        <p class="quiz-step">Question ${step + 1} of ${QUESTIONS.length}</p>
+        <h2>${esc(Q.q)}</h2>
+        ${Q.hint ? `<p class="quiz-hint">${esc(Q.hint)}</p>` : ""}
+        <div class="quiz-options" role="group" aria-label="${esc(Q.q)}">
+          ${Q.options.map(([key, label]) => `<button type="button" class="quiz-option" data-key="${esc(key)}"${answers[Q.id] === key ? ' aria-pressed="true"' : ""}>${esc(label)}</button>`).join("")}
+        </div>
+        <button type="button" class="quiz-back">${step ? "Back" : "Cancel"}</button>`;
+      quiz.querySelectorAll(".quiz-option").forEach((b) => b.addEventListener("click", () => {
+        answers[Q.id] = b.dataset.key;
+        step += 1;
+        step < QUESTIONS.length ? showQuestion() : showResults();
+      }));
+      quiz.querySelector(".quiz-back").addEventListener("click", () => { if (step) { step -= 1; showQuestion(); } else showIntro(); });
+      focusHeading();
+    }
+
+    function reasons(r) {
+      const f = [`${r.n} ${r.n === 1 ? "report" : "reports"}`];
+      if (r.rated) f.push(`${Math.round(100 * r.yes / r.rated)}% of AU students recommend it`);
+      f.push(r.cost ? `rent ${r.capped ? "5,000+" : "~" + fmt(r.cost)} DKK` : "no rent reported");
+      f.push(`${Math.round(100 * r.housingReports / r.n)}% mention housing trouble`);
+      if (answers.language === "english") f.push(`${Math.round(100 * r.languageReports / r.n)}% mention a language barrier`);
+      if (answers.priority === "social") f.push(`${Math.round(100 * r.socialReports / r.n)}% found it hard to meet people`);
+      if (answers.priority === "paper" && r.paperN) f.push(`${(r.paper / r.paperN).toFixed(1)} paperwork problems per report`);
+      return f.join(" · ");
+    }
+
+    function showResults() {
+      const res = suggest(unis, answers);
+      const label = (id) => (QUESTIONS.find((q) => q.id === id) || {}).q || id;
+      quiz.innerHTML = `
+        <div class="quiz-progress" aria-hidden="true"><span style="width:100%"></span></div>
+        <h2>${res.picks.length ? "Suggested for you" : "Nothing matches all your answers"}</h2>
+        ${res.picks.length ? `<p class="quiz-hint">The ${res.picks.length === 1 ? "best match" : `${res.picks.length} best matches`} out of ${res.matched} ${res.matched === 1 ? "university" : "universities"} that fit your answers.
+            Ranked by overall fit, what matters most to you${answers.housing === "easy" ? ", how rarely students had housing trouble" : ""}${answers.language === "english" ? ", how rarely they hit a language barrier" : ""}.</p>
+          <ol class="picks">${res.picks.map((r) => {
+            const logo = logoFor(r.name);
+            return `<li><span class="pick-logo" data-initials="${esc(initials(r.name))}">${logo ? `<img src="${esc(logo)}" alt="">` : esc(initials(r.name))}</span>
+              <div><a class="pick-name" href="home.html#uni-${slug(r.name)}">${esc(r.name)}</a> <span class="country">${esc(r.country)}</span>
+                <p class="facts">${esc(reasons(r))}</p></div></li>`;
+          }).join("")}</ol>`
+          : `<p class="quiz-hint">No university in the reports fits once you add “${esc(label(res.relax))}”. Go back and choose a wider answer there.</p>`}
+        <p class="quiz-hint">Suggestions come from travel reports, not from the universities. Check the university page and your international office before you decide.</p>
+        <div class="quiz-actions"><button type="button" class="quiz-back" id="quiz-again">Start over</button>
+          <button type="button" class="quiz-back" id="quiz-prev">Change my last answer</button></div>`;
+      quiz.querySelectorAll(".pick-logo img").forEach((img) => {
+        const swap = () => { img.parentElement.textContent = img.parentElement.dataset.initials; };
+        if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener("error", swap);
+      });
+      document.getElementById("quiz-again").addEventListener("click", () => { answers = {}; step = 0; showQuestion(); });
+      document.getElementById("quiz-prev").addEventListener("click", () => { step = QUESTIONS.length - 1; showQuestion(); });
+      focusHeading();
+    }
+
+    function showIntro() {
+      quiz.innerHTML = `<h2 id="quiz-title">Not sure where to go?</h2>
+        <p class="quiz-hint">Answer ${QUESTIONS.length} short questions and we’ll suggest universities that fit, based on the travel reports.</p>
+        <button type="button" class="quiz-start" id="quiz-start">Help me choose</button>`;
+      document.getElementById("quiz-start").addEventListener("click", () => { answers = {}; step = 0; showQuestion(); });
+    }
+    showIntro();
   </script>
 </body>
 </html>

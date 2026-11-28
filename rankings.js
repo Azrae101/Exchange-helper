@@ -25,7 +25,8 @@
   // n = all reports (AU + other universities); nAU = AU reports, the base for recommend and paperwork.
   const uniRow = (u) => {
     const x = external(u.name);
-    const extSocial = x ? new Set(x.problems.filter((p) => p.category === "social").map((p) => p.report)).size : 0;
+    const extWith = (cat) => x ? new Set(x.problems.filter((p) => p.category === cat).map((p) => p.report)).size : 0;
+    const extSocial = extWith("social");
     const nExt = x ? x.report_count : 0;
     return {
       name: u.name, country: u.country, n: u.report_count + nExt, nAU: u.report_count, nExt,
@@ -33,6 +34,9 @@
       paper: u.paperwork_problems, paperN: u.report_count,
       socialReports: reportsWith(u, (p) => p.category === "social") + extSocial,
       praise: u.social_mentions, cost: u.monthly_cost_dkk, capped: u.rent_censored, costText: u.cost_text,
+      // Host-side, so pooled across AU and other universities' reports
+      housingReports: reportsWith(u, (p) => p.category === "housing") + extWith("housing"),
+      languageReports: reportsWith(u, (p) => p.category === "language") + extWith("language"),
     };
   };
 
@@ -87,5 +91,73 @@
     return { ranked, unranked, g };
   }
 
-  window.RANKINGS = { MIN, K, HOME_SIDE, METRICS, fmt, sum, uniRow, countryRows, priors, rank, external };
+  // ---------- "Help me choose" questionnaire on Where to go ----------
+  // Regions for the countries in the reports. Greenland sits with Europe (part of the Danish Realm).
+  const REGION = {
+    Europe: ["Austria", "Belgium", "Czech Republic", "Finland", "France", "Germany", "Greece", "Greenland", "Hungary", "Iceland",
+      "Ireland", "Italy", "Latvia", "Lithuania", "Netherlands", "Norway", "Poland", "Portugal", "Slovenia", "Spain", "Sweden",
+      "Switzerland", "Türkiye", "United Kingdom"],
+    Asia: ["China", "India", "Japan", "Kazakhstan", "South Korea", "Malaysia", "Singapore", "Taiwan", "Thailand"],
+    "North America": ["Canada", "United States"],
+    "Latin America": ["Argentina", "Brazil", "Chile", "Mexico", "Peru"],
+    "Australia and New Zealand": ["Australia", "New Zealand"],
+    "Middle East and Africa": ["Egypt", "Israel"],
+  };
+  const regionOf = (country) => Object.keys(REGION).find((r) => REGION[r].includes(country)) || "Other";
+  // EU/EEA countries and Switzerland: EU citizens can study there without a visa (free movement).
+  const NO_VISA = new Set(["Austria", "Belgium", "Czech Republic", "Finland", "France", "Germany", "Greece", "Hungary", "Iceland",
+    "Ireland", "Italy", "Latvia", "Lithuania", "Netherlands", "Norway", "Poland", "Portugal", "Slovenia", "Spain", "Sweden", "Switzerland"]);
+
+  const QUESTIONS = [
+    { id: "region", q: "Where would you like to go?", options: [["any", "Anywhere"], ...Object.keys(REGION).map((r) => [r, r])] },
+    { id: "visa", q: "Would you rather avoid applying for a visa?", hint: "For EU citizens, EU/EEA countries and Switzerland need no visa.",
+      options: [["avoid", "Yes, EU/EEA or Switzerland only"], ["fine", "No, a visa is fine"]] },
+    { id: "budget", q: "How much can you spend on rent each month?", hint: "Typical rent from AU students' reports. Total living costs are higher.",
+      options: [["3000", "Under 3,000 DKK"], ["5000", "Up to 5,000 DKK"], ["any", "Rent won't decide it"]] },
+    { id: "priority", q: "What matters most to you?",
+      options: [["rated", "That students recommend it"], ["social", "Meeting people easily"], ["paper", "Little paperwork"], ["cheap", "Low rent"]] },
+    { id: "housing", q: "How do you feel about finding housing?",
+      options: [["easy", "I want it to be easy"], ["manage", "I'll manage"]] },
+    { id: "language", q: "Do you want to get by in English in daily life?",
+      options: [["english", "Yes, please"], ["any", "I don't mind a language barrier"]] },
+    { id: "evidence", q: "How much do you want to know about a place before you go?",
+      options: [["5", "A lot: at least 5 travel reports"], ["3", "Some: at least 3 reports"], ["1", "Any amount"]] },
+  ];
+
+  // Returns { picks, matched, relax }: the 5 best universities for the answers, how many passed the filters,
+  // and (when none did) which answer to relax. Lower score is better; each criterion is a 0-1 rank among the matches.
+  function suggest(unis, a) {
+    const minN = Number(a.evidence || 1);
+    const steps = [
+      ["region", (r) => a.region === "any" || !a.region || regionOf(r.country) === a.region],
+      ["visa", (r) => a.visa !== "avoid" || NO_VISA.has(r.country)],
+      ["budget", (r) => !a.budget || a.budget === "any" || (r.cost != null && !r.capped && r.cost <= Number(a.budget))],
+      ["evidence", (r) => r.n >= minN],
+    ];
+    let pool = unis, relax = null;
+    for (const [id, test] of steps) {
+      const next = pool.filter(test);
+      if (!next.length && !relax) relax = id;
+      pool = next;
+    }
+    if (!pool.length) return { picks: [], matched: 0, relax };
+    const g = priors(unis);
+    const pct = (f) => { // rank 0 (best) .. 1 (worst) for a "lower is better" value
+      const vals = pool.map(f), sorted = [...vals].sort((x, y) => x - y);
+      return (v) => pool.length === 1 ? 0 : sorted.indexOf(v) / (pool.length - 1);
+    };
+    const share = (k) => (r) => smooth(r[k], r.n, avg(unis, (u) => u[k], (u) => u.n));
+    const crit = [[1, (r) => METRICS.overall.score(r, g)]];
+    const P = METRICS[a.priority];
+    if (P) crit.push([1.5, (r) => (P.need && !P.need(r)) ? Infinity : (P.asc ? 1 : -1) * P.score(r, g)]);
+    if (a.housing === "easy") crit.push([1, share("housingReports")]);
+    if (a.language === "english") crit.push([1, share("languageReports")]);
+    const ranks = crit.map(([w, f]) => { const rk = pct(f); return [w, (r) => rk(f(r))]; });
+    const scored = pool.map((r) => ({ r, score: ranks.reduce((t, [w, f]) => t + w * f(r), 0) }));
+    scored.sort((x, y) => x.score - y.score || y.r.n - x.r.n);
+    return { picks: scored.slice(0, 5).map((x) => x.r), matched: pool.length, relax: null };
+  }
+
+  window.RANKINGS = { MIN, K, HOME_SIDE, METRICS, fmt, sum, uniRow, countryRows, priors, rank, external,
+    REGION, regionOf, NO_VISA, QUESTIONS, suggest };
 })();

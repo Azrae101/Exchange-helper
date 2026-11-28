@@ -242,7 +242,7 @@ function destinationCard(d, opts) {
   ].join("");
   return `<li><a href="${d.href}">
     ${rank ? `<span class="rank-no" aria-label="Rank ${rank}">${rank}</span>` : ""}
-    ${d.guide ? badge(d.guide) : `<span class="stamp">${esc(initials(d.name))}</span>`}
+    ${d.guide ? badge(d.guide) : uniBadge(d.name)}
     <div><h3>${esc(d.name)}</h3>
       <p>${esc(placeOf(d))}${d.isCamp ? `<br>${esc(d.type)}` : ""}</p>
       <p class="card-summary">${esc(firstSentence(r ? r.summary : d.guide.summary))}</p>
@@ -427,7 +427,7 @@ function rankedCountries(ds, metric) {
 function renderGuides() {
   const all = exchanges();
   const reports = reportUnis();
-  const totalReports = reports.reduce((n, r) => n + r.report_count, 0);
+  const totalReports = allReports(reports), auTotal = auReports(reports);
   const countries = [...new Set(all.map((d) => d.country))].sort((a, b) => a.localeCompare(b));
   let saved = {};
   try { saved = JSON.parse(sessionStorage.getItem(HUB_KEY)) || {}; } catch {}
@@ -438,8 +438,9 @@ function renderGuides() {
 
   app.innerHTML = `
     <div class="hero dark-banner">
-      <h1>What AU students said about their exchange</h1>
-      <p class="lede">${totalReports} travel reports from AU students at ${reports.length} universities, summarised:
+      <h1>What students said about their exchange</h1>
+      <p class="lede">${totalReports} travel reports about ${reports.length} universities: ${auTotal} from AU students${totalReports > auTotal
+        ? ` and ${totalReports - auTotal} from students at other universities who went to the same places` : ""}. Summarised:
         what went well, what went wrong, housing, costs and which courses got recognised.
         Search by university, country or topic.</p>
       <p class="hint"><sup>*</sup> Some reports cover earlier exchanges, so temporary conditions and arrangements in those years may skew results.</p>
@@ -676,7 +677,7 @@ function renderUni(uniSlug, anchor) {
     ${crumbs([["#exchanges", "Exchanges"], [`#country-${slug(d.country)}`, d.country]], r.name)}
     <article class="guide">
       <div class="guide-head">
-        ${d.guide ? badge(d.guide, true) : `<span class="stamp big">${esc(initials(r.name))}</span>`}
+        ${d.guide ? badge(d.guide, true) : uniBadge(r.name, true)}
         <div><h1>${esc(r.name)}</h1><p class="lede">${esc(d.country)}<br>${esc(reportsLabel(r))}</p></div>
       </div>
       <div class="callout source-box">
@@ -845,6 +846,11 @@ function badge(g, big = false) {
   if (!g.logo) return stamp;
   return `<span class="logo-badge${big ? " big" : ""}" data-stamp="${esc(stamp)}">
     <img src="${esc(g.logo)}" alt="${esc(g.name)} logo"></span>`;
+}
+// Universities without a guide: logo from data/logos.js (tools/fetch_logos.py), otherwise the initials stamp
+function uniBadge(name, big = false) {
+  const logo = typeof LOGOS !== "undefined" ? LOGOS[name] : null;
+  return badge({ name, code: initials(name), logo }, big);
 }
 function fixMissingLogos() {
   app.querySelectorAll(".logo-badge img").forEach((img) => {

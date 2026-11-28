@@ -43,6 +43,7 @@
     .field i { aspect-ratio:1; border-radius:50%; background:var(--dot); transition:background-color .3s ease calc(var(--i) * 1.6ms), transform .3s ease calc(var(--i) * 1.6ms); }
     .field.happy i { background:var(--idle); } .field.happy i.yes { background:var(--yes); }
     .field i.on { background:var(--on); } .field i.blk { background:var(--blk); transform:scale(1.18); }
+    .field i.na { opacity:.25; }
     @media (prefers-reduced-motion:reduce) { .field i { transition:none; } }
     .key { display:flex; flex-wrap:wrap; gap:.4rem 1.4rem; color:var(--muted); font-size:.92rem; margin-top:.9rem; }
     .hero .key { color:var(--hero-muted); }
@@ -185,8 +186,10 @@
       document.getElementById("headline").insertAdjacentHTML("afterend", `<p class="wrap error">The statistics haven’t been generated yet. Run <code>python tools/top_problems.py</code> to create data/top-problems.js.</p>`);
     } else {
       const G = P.positives;
-      const pct = (n) => Math.round(100 * n / P.reports);
-      const inTen = Math.round(10 * P.serious / P.reports);
+      const auN = P.reports_au || P.reports, extN = P.reports_ext || 0;
+      const sBase = P.serious_base || P.reports;
+      const pct = (n, base = sBase) => Math.round(100 * n / base);
+      const inTen = Math.round(10 * P.serious / sBase);
       const dotsIn = (el, n) => Array.from({ length: n }, (_, i) => { const d = document.createElement("i"); d.style.setProperty("--i", i); el.appendChild(d); return d; });
 
       // ---- Act 1: why people go
@@ -201,24 +204,27 @@
       // ---- Act 2: what can spoil it
       document.getElementById("spoil-lede").textContent =
         `${inTen} in 10 students hit something that cost them money, time or courses. Much of it can be avoided with a little planning, so this is where to spend your planning time. Pick a problem to see who it hit.`;
-      document.getElementById("method").textContent = `An AI read ${P.reports} travel reports in Aarhus University’s MoveON database and coded every problem by kind and severity. “Serious” means it cost the student money or time, or blocked their plan. “Would recommend” counts the students whose report says they would recommend their exchange (${G.recommend_yes} of ${G.recommend_total}).`;
+      document.getElementById("method").textContent = `An AI read ${auN} travel reports in Aarhus University’s MoveON database${extN ? ` and ${extN} public reports by outgoing students of ${P.sources.length} other universities (${P.sources.join(", ")}) who went to the same places` : ""}, and coded every problem by kind and severity. One dot is one report. “Serious” means it cost the student money or time, or blocked their plan. ${extN ? `The other universities’ reports were coded only for problems at the host, so they count towards housing; the overall figure, courses and paperwork are out of the ${auN} AU reports, and their dots are dimmed there. ` : ""}“Would recommend” counts the AU students whose report says they would recommend their exchange (${G.recommend_yes} of ${G.recommend_total}).`;
 
       const field = document.getElementById("field"), dots = dotsIn(field, P.reports);
       const blocked = new Set(P.blocked_idx);
-      const picks = [{ id: "all", big: pct(P.serious) + "%", label: "hit something that cost money or time", idx: P.serious_idx }]
-        .concat(P.groups.map((g) => ({ id: g.id, big: g.pct + "%", label: g.label, idx: g.idx, g })));
+      const picks = [{ id: "all", big: pct(P.serious) + "%", label: "hit something that cost money or time", idx: P.serious_idx, scope: "au" }]
+        .concat(P.groups.map((g) => ({ id: g.id, big: g.pct + "%", label: g.label, idx: g.idx, g, scope: g.scope || "all" })));
       const list = document.getElementById("picks"), readout = document.getElementById("readout");
 
       function select(p) {
         const on = new Set(p.idx);
-        dots.forEach((d, i) => { d.classList.toggle("on", on.has(i)); d.classList.toggle("blk", on.has(i) && blocked.has(i)); });
+        const auOnly = p.scope === "au";
+        dots.forEach((d, i) => { d.classList.toggle("on", on.has(i)); d.classList.toggle("blk", on.has(i) && blocked.has(i)); d.classList.toggle("na", auOnly && i >= auN); });
         const nBlocked = p.idx.filter((i) => blocked.has(i)).length;
-        field.setAttribute("aria-label", `${P.reports} dots, one per student. ${p.idx.length} highlighted: ${p.label}. ${nBlocked} of them blocked completely.`);
+        const base = p.g ? p.g.base || P.reports : sBase;
+        field.setAttribute("aria-label", `${P.reports} dots, one per report. ${p.idx.length} of ${base}${auOnly && extN ? " AU reports" : ""} highlighted: ${p.label}. ${nBlocked} of them blocked completely.`);
+        const who = auOnly && extN ? "AU students" : "students";
         if (!p.g) {
-          readout.innerHTML = `<strong>${P.serious} of ${P.reports} students</strong> had a problem that cost them money or time. For <strong>${P.blocked}</strong> (${pct(P.blocked)}%) it blocked their plan completely. The other ${100 - pct(P.serious)}% had only minor hiccups.`;
+          readout.innerHTML = `<strong>${P.serious} of ${base} ${who}</strong> had a problem that cost them money or time. For <strong>${P.blocked}</strong> (${pct(P.blocked)}%) it blocked their plan completely. The other ${100 - pct(P.serious)}% had only minor hiccups.`;
         } else {
           const blockedLine = p.g.blocked ? ` This kind of problem blocked <strong>${p.g.blocked} of the ${P.blocked}</strong> plans that were stopped completely.` : "";
-          readout.innerHTML = `<strong>${p.g.students} of ${P.reports} students</strong> ${esc(SHORT[p.id])}.${blockedLine}<q>${esc(p.g.example)}</q>`;
+          readout.innerHTML = `<strong>${p.g.students} of ${base} ${who}</strong> ${esc(SHORT[p.id])}.${blockedLine}<q>${esc(p.g.example)}</q>`;
         }
       }
       picks.forEach((p, i) => {
