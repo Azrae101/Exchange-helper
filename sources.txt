@@ -1,0 +1,13 @@
+# Student exchange / travel report sources for Exchange Helper
+# Priority: official university-hosted reports first, then review platforms.
+# Check robots.txt, Terms of Use, and privacy rules before scraping.
+# Store source URL, access date, report year, and anonymised extracted fields.
+
+https://www.jyu.fi/en/for-students/instructions-for-bachelors-and-masters-students/internationalisation-and-student-exchange/student-exchange-reports-and-blogs
+https://opiskelijanopas.tuni.fi/en/tampere-university/internationalisation-during-studies/student-exchange-abroad/exchange-reports
+https://www.slu.se/en/student-web/studies/study-abroad/exchange-studies/travel-reports/
+https://exchangereports.wu.ac.at/en/pub/reports/1262
+https://blogs.flinders.edu.au/student-exchange-experiences/tag/travel/
+https://studyaway.uga.edu/index.cfm?FuseAction=Programs.AllReviews&Program_ID=12747
+https://www.studyabroad101.com/rankings/2012
+https://www.studyabroad101.com/reviews/new

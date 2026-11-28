@@ -2,3 +2,8 @@ reports/
 tools/.cache/
 travel-reports/
 tools/download.log
+
+# External scraper output: report text stays local (quality/ is committed)
+research/external/raw/
+research/external/normalised/
+research/external/logs/

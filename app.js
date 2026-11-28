@@ -44,6 +44,10 @@ const plural = (n, word, many = word + "s") => `${n} ${n === 1 ? word : many}`;
 const stageBySlug = (s) => EXCHANGE_STAGES.find((x) => slug(x) === s);
 const reportUnis = () => (typeof REPORTS !== "undefined" && REPORTS.universities) || [];
 const reportHref = (r) => `#uni-${slug(r.name)}`;
+// Other universities' outgoing students (data/external.js) and open Erasmus+ numbers (data/erasmus.js)
+const externalFor = (name) => (typeof EXTERNAL !== "undefined" && EXTERNAL.universities && EXTERNAL.universities[name]) || null;
+const erasmusFor = (name) => (typeof ERASMUS !== "undefined" && ERASMUS.universities && ERASMUS.universities[name]) || null;
+const erasmusCountry = (c) => (typeof ERASMUS !== "undefined" && ERASMUS.countries && ERASMUS.countries[c]) || null;
 const normName = (s) => String(s || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
 function crumbs(trail, current) {
@@ -609,11 +613,27 @@ function renderCountry(countrySlug) {
     <p class="lede">${plural(reports, "travel report")} from AU students at ${plural(ex.length, "university", "universities")}.</p>
     ${ex.length ? `<section class="country-group"><h2>Semester exchanges</h2><ul class="guide-list">${ex.map(destinationCard).join("")}</ul></section>` : ""}
     ${cp.length ? `<section class="country-group"><h2>Camps and summer schools</h2><ul class="guide-list">${cp.map(destinationCard).join("")}</ul></section>` : ""}
+    ${erasmusCountryBlock(country)}
     ${opps.length ? `<aside class="related"><h2>Opportunities mentioning ${esc(country)}</h2>
       <ul>${opps.slice(0, 6).map(oppLink).join("")}</ul>
       <p class="hint"><a href="#finder">See all opportunities</a></p></aside>` : ""}
     <p class="contribute-cta">Been on exchange in ${esc(country)}? <a href="#share">Share what you learned</a>.</p>`;
   fixMissingLogos();
+}
+
+function erasmusCountryBlock(country) {
+  const ec = erasmusCountry(country);
+  if (!ec) return "";
+  const [y0, y1] = ERASMUS.years;
+  const page = (name) => { const d = destinations().find((x) => x.report && x.report.name === name); return d ? d.href : null; };
+  return `<section class="country-group" id="erasmus"><h2>Where AU students went on Erasmus+</h2>
+    <p>${ec.au_students} AU study exchanges to ${plural(ec.hosts, "university", "universities")} in ${esc(country)}, ${y0} to ${y1}. The most common:</p>
+    <ol class="erasmus-top">${ec.top.map((t) => {
+      const href = t.site && page(t.site);
+      return `<li>${href ? `<a href="${href}">${esc(t.site)}</a>` : esc(t.name)} <span class="hint">${plural(t.students, "student")}</span></li>`;
+    }).join("")}</ol>
+    <p class="hint">Source: ${link(ERASMUS.source.url, "open Erasmus+ mobility data")} (European Commission, via the Mobi-Twin project), ${esc(ERASMUS.source.licence)}. ${esc(ERASMUS.note)}</p>
+  </section>`;
 }
 
 // ---------- University page from travel reports ----------
@@ -626,6 +646,7 @@ function renderUni(uniSlug, anchor) {
   const sem = r.semesters || [];
   const flags = uniFlags(r.name);
   const partFlags = (part) => flagNotes(flags.filter((f) => (f.part || "summary") === part));
+  const ext = externalFor(r.name), era = erasmusFor(r.name);
 
   app.innerHTML = `
     ${crumbs([["#exchanges", "Exchanges"], [`#country-${slug(d.country)}`, d.country]], r.name)}
@@ -651,6 +672,8 @@ function renderUni(uniSlug, anchor) {
         ${(r.problems || []).length ? `<li><a href="${reportHref(r)}/stages">What went wrong, by stage</a></li>` : ""}
         ${r.housing.length ? `<li><a href="${reportHref(r)}/housing">Housing</a></li>` : ""}
         ${r.courses.length ? `<li><a href="${reportHref(r)}/courses">Courses</a></li>` : ""}
+        ${ext ? `<li><a href="${reportHref(r)}/others">Students from other universities</a></li>` : ""}
+        ${era ? `<li><a href="${reportHref(r)}/erasmus">Erasmus+ numbers</a></li>` : ""}
       </ol></nav>
       <section id="summary"><h2>What students said</h2>${partFlags("summary")}<p>${esc(r.summary)}</p></section>
       ${r.top_tips.length ? `<section id="tips"><h2>Tips</h2>${partFlags("tips")}<ul>${r.top_tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></section>` : ""}
@@ -666,6 +689,8 @@ function renderUni(uniSlug, anchor) {
       ${r.housing.length ? `<section id="housing"><h2>Housing</h2>${partFlags("housing")}${housingTable(r.housing)}</section>` : ""}
       ${r.courses.length ? `<section id="courses"><h2>Courses taken</h2>${partFlags("courses")}${courseTable(r.courses)}
         <p class="hint"><a href="#matcher">Match host courses against your own electives</a>.</p></section>` : ""}
+      ${ext ? othersSection(r.name, ext) : ""}
+      ${era ? erasmusSection(era) : ""}
       <section class="report-flag"><h2>Something here outdated or conflicting?</h2>
         <p class="hint">Tell us what changed, ideally with a link. Say which part (summary, tips, housing or courses) it's about.</p>
         ${flagForm("u", { university: r.name, part: "summary" }, reportHref(r), `${r.name}, travel report summary`)}</section>
@@ -680,6 +705,46 @@ function renderUni(uniSlug, anchor) {
     </article>`;
   fixMissingLogos();
   scrollToAnchor(anchor);
+}
+
+// Reports by outgoing students of other universities, coded with AU's problem categories.
+// Only our own paraphrases and links are shown; the reports themselves stay on the source sites.
+function othersSection(name, x) {
+  const coded = { name: "ext:" + name, problems: x.problems };
+  const sources = Object.entries(x.sources).map(([s, n]) => {
+    const meta = (EXTERNAL.sources || {})[s] || {};
+    return `${meta.url ? link(meta.url, s) : esc(s)} (${n})`;
+  }).join(", ");
+  const years = x.years.length ? (x.years[0] === x.years[1] ? `${x.years[0]}` : `${x.years[0]} to ${x.years[1]}`) : "";
+  const stages = EXCHANGE_STAGES.map((s) => {
+    const cats = stageProblems([coded], s);
+    return cats.length ? `<div><dt>${esc(s)}</dt><dd>${cats.map((c) =>
+      `<span class="tag ${c.serious ? "tag-urgent" : ""}" title="${esc(c.examples.map((e) => e.text).join("\n"))}">${esc(c.label)}: ${c.count} of ${x.report_count}</span>`).join(" ")}</dd></div>` : "";
+  }).join("");
+  return `<section id="others"><h2>Students from other universities</h2>
+    <p>${plural(x.report_count, "report")} by students from other universities who went here on exchange: ${sources}${years ? `, ${esc(years)}` : ""}.
+      We sorted the problems they describe into the same categories as AU's reports and wrote them in our own words.</p>
+    <p class="hint"><span class="tag tag-added">Not checked by a student</span> Their situation differs from yours (other home rules, credits and grants), so read the originals before you rely on it.</p>
+    ${stages ? `<dl class="stage-problems">${stages}</dl>` : `<p class="hint">These reports describe no problems.</p>`}
+    ${x.tips.length ? `<h3>Their tips</h3><ul>${x.tips.map((t) => `<li>${esc(t.text)} <span class="hint">(${esc(t.source)})</span></li>`).join("")}</ul>` : ""}
+    <details><summary>Read the original reports (${x.reports.length})</summary>
+      <ul>${x.reports.map((rep) => `<li>${link(rep.url, `${rep.source}${rep.semester ? `, ${rep.semester}` : ""}`)}${rep.language && rep.language !== "en" && rep.language !== "unknown" ? ` <span class="hint">(${esc(rep.language)})</span>` : ""}</li>`).join("")}</ul>
+    </details></section>`;
+}
+
+function erasmusSection(e) {
+  const [y0, y1] = ERASMUS.years;
+  const months = e.median_days ? Math.max(1, Math.round(e.median_days / 30.4)) : null;
+  return `<section id="erasmus"><h2>Erasmus+ numbers</h2>
+    <dl class="facts">
+      <div><dt>AU students, ${y0} to ${y1}</dt><dd>${e.au_students}</dd></div>
+      <div><dt>Typical AU stay</dt><dd>${months ? plural(months, "month") : "Not stated"}</dd></div>
+      <div><dt>Bachelor / master</dt><dd>${e.bachelor} / ${e.master}</dd></div>
+      <div><dt>Erasmus+ students from all of Europe</dt><dd>${e.all_students.toLocaleString("en")}</dd></div>
+    </dl>
+    ${e.top_fields.length ? `<p>AU students who went here mostly studied ${esc(e.top_fields.join(", ").toLowerCase())}.</p>` : ""}
+    <p class="hint">Source: ${link(ERASMUS.source.url, "open Erasmus+ mobility data")} (European Commission, via the Mobi-Twin project), ${esc(ERASMUS.source.licence)}.
+      Erasmus+ study exchanges only. ${esc(ERASMUS.note)}</p></section>`;
 }
 
 // ---------- Stage wiki: one stage across all guides ----------
@@ -1401,6 +1466,10 @@ function renderAbout(anchor) {
           They link to that source and stay marked until a student who went confirms them.</li>
         <li><strong>Travel report pages</strong> are AI summaries of the reports AU students file in MoveON.
           No student has checked them, and they can be wrong. Each page says how many reports and which semesters it covers.</li>
+        <li><strong>Students from other universities</strong>: public travel reports by outgoing students of the University of Bergen,
+          IT University of Copenhagen, TU Wien and Freie Universität Berlin. We collect only sites that allow it, sort the problems into the same
+          categories as AU's reports, write them in our own words and link to every original. We never copy their text, names or photos.</li>
+        <li><strong>Erasmus+ numbers</strong> come from the European Commission's open Erasmus+ mobility data (CC BY 4.0), via the Mobi-Twin project.</li>
       </ul>
     </section>
 
@@ -1454,6 +1523,8 @@ function renderAbout(anchor) {
         <li>Flags are in <code>data/flags.js</code>. Flag emails include a ready-made entry to paste in. Set <code>status: "resolved"</code> and a
           <code>resolution</code> note when it's fixed, and keep the entry.</li>
         <li>Travel report pages are rebuilt from <code>research/work/</code> with <code>tools/build_research.py</code>, which also sets their date.</li>
+        <li>Other universities' reports: see <code>README_SCRAPING.md</code> (<code>tools/scrapers/</code>, then <code>tools/build_external.py</code>).
+          Erasmus+ numbers: <code>tools/erasmus_flows.py</code>.</li>
       </ul>
     </section>`;
   scrollToAnchor(anchor);
